@@ -2682,6 +2682,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 5ab4e785-769d-47ff-a9aa-4c88197b431a
+
+Question: |
+  Which of the these British physicists and mathematicians was born on a Christmas Day?
+
+Answers:
+  1: >
+    John Henry Pratt
+  2: >
+    Sir Isaac Newton
+  3: >
+    Kenneth C. Griffin
+  4: >
+    Wang Weike
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 22ed7acb-1010-42e6-add6-cfb3db3cb7bf
 
 Question: |

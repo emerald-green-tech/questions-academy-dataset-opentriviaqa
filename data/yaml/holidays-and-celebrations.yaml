@@ -943,6 +943,258 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 5be5fd53-1a3a-4459-a64d-67512a37a2ef
+
+Question: |
+  In 1644, Christmas celebrations were forbidden with an Act of the Parliament in which country?
+
+Answers:
+  1: >
+    England
+  2: >
+    France
+  3: >
+    Germany
+  4: >
+    Australia
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 66eb4b97-5221-43db-b54f-117cbf5be9cd
+
+Question: |
+  What is the origin of the tradition of putting Christmas presents in stockings?
+
+Answers:
+  1: >
+    St. Nicholas put some gold coins in stockings of three poor girls.
+  2: >
+    Santa Claus gives the dwarfs stockings every Christmas.
+  3: >
+    The Magi brought Jesus gifts in stockings.
+  4: >
+    The elves put fruit and candies in all children's stockings.
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 7cbbc7ef-2751-4414-8f21-9b30c534e07c
+
+Question: |
+  Every year, this country traditionally presents a Christmas tree to the London citizens to express appreciation for the British support during World War II.
+
+Answers:
+  1: >
+    Bulgaria
+  2: >
+    Sweden
+  3: >
+    Norway
+  4: >
+    Italy
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 2c986984-c314-463b-bbb8-9ff8c95d72e2
+
+Question: |
+  Macy's Thanksgiving Day Parade is held annually, every Thanksgiving Day, in this US city.
+
+Answers:
+  1: >
+    New York City
+  2: >
+    Dallas
+  3: >
+    Washington DC
+  4: >
+    Los Angeles
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: ecf4dab1-3a4e-4573-8e27-42501a8b0a0a
+
+Question: |
+  In 1970, a group labeled the United Native Americans of New England started a protest that is held annually on Thanksgiving Day and is called this.
+
+Answers:
+  1: >
+    National Day of Civil Rights
+  2: >
+    National Day of America
+  3: >
+    Annual Meeting of the Natives
+  4: >
+    National Day of Mourning
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: da8e0c3f-52e7-4753-88c5-fb4dbdd97dbb
+
+Question: |
+  The Thanksgiving Day Parade held in this city is regarded as the nation's first.
+
+Answers:
+  1: >
+    Philadelphia
+  2: >
+    New York City
+  3: >
+    Houston
+  4: >
+    Detroit
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 53210173-6877-4eaa-98ac-83e461717755
+
+Question: |
+  The day after Thanksgiving Day is called this in the United States.
+
+Answers:
+  1: >
+    Never Day
+  2: >
+    Betting Day
+  3: >
+    Black Friday
+  4: >
+    Red Friday
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 23173755-22c8-4c84-9898-e751b0a6e5e1
+
+Question: |
+  In Canada, Thanksgiving Day is celebrated on the second Monday in October. What holiday is celebrated on that same day in the United States?
+
+Answers:
+  1: >
+    Boxing Day
+  2: >
+    Veterans Day
+  3: >
+    Columbus Day
+  4: >
+    Memorial Day
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 167618db-2cd4-4fb6-bdf5-9333b98e616b
+
+Question: |
+  Which was the first US state to declare Christmas a legal holiday?
+
+Answers:
+  1: >
+    Oklahoma
+  2: >
+    Mississippi
+  3: >
+    Alabama
+  4: >
+    Arizona
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 44276b7a-1f39-4395-ae34-f8fcaaaf09dd
 
 Question: |
@@ -959,6 +1211,114 @@ Answers:
     Lithuania
 
 Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 4ef48b70-92f9-4687-bea6-21dc2bfc65d3
+
+Question: |
+  Most natural Christmas trees are edible.
+
+Answers:
+  1: >
+    True
+  2: >
+    False
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 1a2c5ce1-f291-4cfe-81dc-94e77f2c3dd3
+
+Question: |
+  July 7th-14th is the time when you'd better stay out of the streets in Pamplona, Spain. A herd of fighting bulls are let loose onto the streets, after a crowd of young men. A lot of injuries occur during this famous fiesta.
+
+Answers:
+  1: >
+    La Endiablada (The Disguised Devils)
+  2: >
+    Bull Running
+  3: >
+    Bullfight
+  4: >
+    April Fair
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 140a648b-21aa-430e-a518-8dde4e72b7ea
+
+Question: |
+  This celebration, observed on 26 December, is known as Boxing Day in in Britain, Australia, New Zealand and Canada.
+
+Answers:
+  1: >
+    Saint Patrick's Day
+  2: >
+    Perihelion
+  3: >
+    Candlemas
+  4: >
+    Saint Stephen's Day
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 92c6b4b8-60a0-46be-85db-93164079268f
+
+Question: |
+  What is the name of the day that marks the beginning of the Christmas shopping season in the US?
+
+Answers:
+  1: >
+    Black Friday
+  2: >
+    Blue Wednesday
+  3: >
+    Red Sunday
+  4: >
+    Green Saturday
+
+Correct: 1
 
 Explanation: |
   None

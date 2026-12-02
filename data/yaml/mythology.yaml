@@ -1938,6 +1938,58 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 5f832433-dfd0-451e-8292-b0031b1e9c5c
+
+Question: |
+  Which Nordic god was killed with a mistletoe twig, a traditional decoration for Christmas?
+
+Answers:
+  1: >
+    Odin
+  2: >
+    Loke
+  3: >
+    Thor
+  4: >
+    Baldur
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 360f7843-aaae-45e8-878a-f95213b0a960
+
+Question: |
+  Jupiter was the chief Greek God on Mount Olympus.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: c20ab5d9-1bba-4c80-a28f-1285ac83de94
 
 Question: |

@@ -1538,6 +1538,86 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 37542be0-b823-4a40-aec9-af3a6f7921ec
+
+Question: |
+  In modern warfare, which alert level of DEFCON (DEFense CONditions) signifies maximum readiness of the US Army forces?
+
+Answers:
+  1: >
+    5
+  2: >
+    6
+  3: >
+    7
+  4: >
+    1
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 38247a07-66e9-498e-b78a-6ea7c660308f
+
+Question: |
+  The United Nations Headquarters is in London, England.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 5490aecd-18c9-45ed-8715-782acb314207
+
+Question: |
+  In most countries, bicyclists differ from motorists in that they are not required to do this.
+
+Answers:
+  1: >
+    Signal all turns.
+  2: >
+    Insure the bicycle.
+  3: >
+    Obey the same traffic laws.
+  4: >
+    Report accidents resulting in serious injury.
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: c9f2806a-e6f8-40f9-9ab0-f467fd495ef0
 
 Question: |

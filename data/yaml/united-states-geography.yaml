@@ -1934,6 +1934,302 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: b5813240-445c-4f3a-bee8-781fa3f99525
+
+Question: |
+  Area code 213 is one of the original area codes in which major metropolitan area?
+
+Answers:
+  1: >
+    San Francisco
+  2: >
+    Pittsburgh
+  3: >
+    New York
+  4: >
+    Los Angeles
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 1e8ef684-25b1-4d35-b6bb-ec90397ccda4
+
+Question: |
+  312 is an area code in which major metro area?
+
+Answers:
+  1: >
+    Miami
+  2: >
+    Chicago
+  3: >
+    Detroit
+  4: >
+    Phoenix
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: a0f2dc38-2d02-4366-a5ec-dd4620e57856
+
+Question: |
+  Which of these is not a San Francisco area code?
+
+Answers:
+  1: >
+    931
+  2: >
+    415
+  3: >
+    650
+  4: >
+    510
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 0d55c020-4584-4bf1-b534-c0368044caf2
+
+Question: |
+  If I'm Sleepless in Seattle in area code 206, and I call into area code 205, I've called into the state of Kentucky.
+
+Answers:
+  1: >
+    True
+  2: >
+    False
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: c119186c-79da-4f01-ae0f-6a9e9918044f
+
+Question: |
+  What geographic feature divides the 213 area code from the 818 area code?
+
+Answers:
+  1: >
+    A body of water.
+  2: >
+    A line in the sand.
+  3: >
+    A range of Mountains.
+  4: >
+    A ravine.
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: ac959289-c450-4b36-9515-e75277061f6b
+
+Question: |
+  Was South Carolina's original area code 843?
+
+Answers:
+  1: >
+    Yes
+  2: >
+    No
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 88c9c9db-e30d-4cf9-b7b9-490dcc1148ae
+
+Question: |
+  Which area code has been variously described as The Donut around Los Angeles?
+
+Answers:
+  1: >
+    909
+  2: >
+    431
+  3: >
+    323
+  4: >
+    408
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: fb909dbc-d12c-42fb-a027-bb5c1d4b7094
+
+Question: |
+  If I make a call into the 718 area code, what general area am I calling into?
+
+Answers:
+  1: >
+    North of the Greater Miami area
+  2: >
+    The Boroughs of New York
+  3: >
+    Western suburbs of Chicago
+  4: >
+    Suburbs south of Seattle
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 4b14f244-02a0-487c-9ed4-a442263ff9a2
+
+Question: |
+  Provo, Utah is located in the same area code as Salt Lake City.
+
+Answers:
+  1: >
+    True
+  2: >
+    False
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 6d349342-610c-4119-9411-a9062a43611b
+
+Question: |
+  This state, that is home of Mount Whitney, is the third biggest state in the US.
+
+Answers:
+  1: >
+    Texas
+  2: >
+    Florida
+  3: >
+    California
+  4: >
+    Alaska
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: ef136d8e-500f-4bc9-a378-0480801e7a18
+
+Question: |
+  It is the smallest state in size, and was also the last of the original thirteen colonies to become a state.
+
+Answers:
+  1: >
+    Hawaii
+  2: >
+    Connecticut
+  3: >
+    New Jersey
+  4: >
+    Rhode Island
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 85d312c3-ef1b-4ea5-bbcf-077342a86154
 
 Question: |
@@ -1990,6 +2286,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 8ebdff2c-741b-48d6-a06b-c6ae760c5599
+
+Question: |
+  In this four-mile area known as "the strip" one can find a replica of the Statue of Liberty, gondolas floating on canals, the castles of Camelot, and a replica of the Eiffel Tower. Best of all what, happens in this city stays in this city.
+
+Answers:
+  1: >
+    Las Vegas
+  2: >
+    Los Angeles
+  3: >
+    Reno
+  4: >
+    Hollywood
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 7dc68dee-f35c-402d-932f-e3b09a7005d8
 
 Question: |
@@ -2018,6 +2342,106 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 59e3a9af-3856-438c-aa2c-af6ace0534c0
+
+Question: |
+  Detroit, Michigan was founded by a man named Cadillac.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 3e70229e-5b7f-42e0-bd29-5ee066d6d3c1
+
+Question: |
+  Chicago is known as the Windy City.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 96fabd15-26ff-4bfc-b3c9-0b03bd1bf9f3
+
+Question: |
+  The Mason-Dixon line runs parallel to the Mississippi River.
+
+Answers:
+  1: >
+    True
+  2: >
+    False
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 19cb946e-cafb-4b1b-a5ba-c7a17f38bac1
+
+Question: |
+  Which of these states does not border California?
+
+Answers:
+  1: >
+    Oregon
+  2: >
+    Arizona
+  3: >
+    Idaho
+  4: >
+    Nevada
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 588908a5-c834-4d30-a46e-cc97d19a194f
 
 Question: |
@@ -2034,6 +2458,114 @@ Answers:
     The Iodine State
 
 Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 95abeea3-c164-4149-9490-d4763c786962
+
+Question: |
+  Where would you find the only royal palace to serve as an official residence in the USA?
+
+Answers:
+  1: >
+    San Antonio, Texas
+  2: >
+    Honolulu, Hawaii
+  3: >
+    New Orleans, LA.
+  4: >
+    Fairbanks, Alaska
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: ca0dd019-26ba-4e8e-a27b-32c73d3e61f8
+
+Question: |
+  Which of these firsts did not originate in New Jersey?
+
+Answers:
+  1: >
+    First National Historical Park
+  2: >
+    First saltwater taffy
+  3: >
+    First boardwalk in USA
+  4: >
+    First US iron mine
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 6b718612-7472-4d82-b86c-e00e018a610e
+
+Question: |
+  California is the largest state in North America.
+
+Answers:
+  1: >
+    True
+  2: >
+    False
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 9d8d4724-2331-4ab7-b9fe-0dd41333b25c
+
+Question: |
+  Which state has the smallest area in North America?
+
+Answers:
+  1: >
+    Connecticut
+  2: >
+    Maryland
+  3: >
+    Rhode Island
+  4: >
+    Hawaii
+
+Correct: 3
 
 Explanation: |
   None

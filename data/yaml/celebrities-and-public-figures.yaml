@@ -5302,6 +5302,90 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 6f55df1d-0952-4d1e-a5e4-9ed0152d5101
+
+Question: |
+  What is Mel Brooks's birth name?
+
+Answers:
+  1: >
+    Melvin Brockman
+  2: >
+    Melcohm Krakouschy
+  3: >
+    Melvin Kaminsky
+  4: >
+    Melcohm Brooks
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 913f0161-f8c6-4a13-b0e9-6297fa7da6a4
+
+Question: |
+  How long was Mel Brooks married to his second wife?
+
+Answers:
+  1: >
+    1964 - 2000
+  2: >
+    1964 - 2005
+  3: >
+    1964-1965
+  4: >
+    1964 - 2009
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 76d8d05a-2be2-4837-967d-ce7c4f872f2d
+
+Question: |
+  How many children does Mel Brooks have from his two marriages?
+
+Answers:
+  1: >
+    0
+  2: >
+    4
+  3: >
+    6
+  4: >
+    2
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 72de4df8-52b7-4158-a760-da8aed6c8398
 
 Question: |
@@ -5514,6 +5598,34 @@ Answers:
     Queen Latifah
 
 Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: c5ed7ca7-320c-4367-b522-ce2d076c46a9
+
+Question: |
+  Which of these was not born in New Jersey?
+
+Answers:
+  1: >
+    Eva Marie Saint
+  2: >
+    Connie Francis
+  3: >
+    Whitney Houston
+  4: >
+    Ally Sheedy
+
+Correct: 4
 
 Explanation: |
   None

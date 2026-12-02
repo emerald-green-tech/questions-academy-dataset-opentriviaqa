@@ -1438,6 +1438,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 48f123e8-6b8a-4d9b-9171-c08a60ea9055
+
+Question: |
+  Catcher Jake Taylor, played by Tom Berenger in Major League, was a former All Star for what Major League team according to team management?
+
+Answers:
+  1: >
+    Chicago White Sox
+  2: >
+    New York Yankees
+  3: >
+    Cleveland Indians
+  4: >
+    Boston Red Sox
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 3e932f4a-adf8-4c80-be92-0bbee75d70e0
 
 Question: |

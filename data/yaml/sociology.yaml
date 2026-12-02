@@ -54,6 +54,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 038b8473-ee95-47dd-b8f1-18ff0bde92fa
+
+Question: |
+  What type of people did Jack the Ripper, who inspired many film characters, kill in 1888?
+
+Answers:
+  1: >
+    Adulterers
+  2: >
+    Drunkards
+  3: >
+    All of these
+  4: >
+    Prostitutes
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 248f0b7a-b1a7-4b9b-9869-0d03785a9271
 
 Question: |

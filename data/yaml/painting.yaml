@@ -990,6 +990,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 9cbbbedd-f886-497a-81ff-4ba526bf08bd
+
+Question: |
+  Name two styles of vase painting developed in Ancient Greece.
+
+Answers:
+  1: >
+    black and white
+  2: >
+    aquatic and pastoral
+  3: >
+    black figure and red figure
+  4: >
+    geometric and abstract
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 04da61c2-09ea-4764-9210-610dec730a4f
 
 Question: |

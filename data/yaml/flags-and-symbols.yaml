@@ -979,6 +979,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: fa78f968-041a-4c82-b7c2-6f001f8e29ff
+
+Question: |
+  What is the name of the national anthem of Ireland, adopted in 1926?
+
+Answers:
+  1: >
+    The Soldier's Song
+  2: >
+    Ol' Ireland
+  3: >
+    The Land of Green Beauty
+  4: >
+    God Bless Ireland
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 20e91273-6abd-4ec1-a9d3-6826cbfcd010
 
 Question: |

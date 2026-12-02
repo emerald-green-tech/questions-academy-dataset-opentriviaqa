@@ -2934,6 +2934,334 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: dbe12fd8-8875-418f-8f38-0eaf495205e1
+
+Question: |
+  Jerusalem is of great importance to Jews, Christians and Muslims. It is closely linked to the lives of prophets such as David, Solomon and Jesus Christ. According to the Bible, which of the following is attributed to king Solomon?
+
+Answers:
+  1: >
+    Founding the city of Jerusalem
+  2: >
+    Declaring Jerusalem capital of the Kingdom of Israel
+  3: >
+    Defending the city against a Roman siege
+  4: >
+    Building the First Jewish Temple in Jerusalem
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: bd9657a1-6f31-4fc9-9a59-195a0acc720d
+
+Question: |
+  In 571 CE the Prophet Muhammad was born in Mecca. There, he started preaching Islam and gathered some followers. However, he was persecuted in Mecca and therefore he moved to the city of Yathrib. What is the present name of Yathrib?
+
+Answers:
+  1: >
+    Najaf
+  2: >
+    Jerusalem
+  3: >
+    Medina
+  4: >
+    Nazareth
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: d2f2025c-4154-440e-ae10-d03ebe7a6b51
+
+Question: |
+  If you are a Christian, it is almost impossible to enter the city of Mecca (or Makkah, as it is known nowadays).
+
+Answers:
+  1: >
+    True
+  2: >
+    False
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 2c082ba8-8eae-4efb-a766-e8f77b44cc6c
+
+Question: |
+  Many Judaic customs and festivals take place in the city of Jerusalem. Such are the festivals Pesach Seder and Yom Kippur as well as the saddest day for all Jews, the Ninth of Av. What do Jews mourn over on the Ninth of Av?
+
+Answers:
+  1: >
+    The crucifixion of Jesus Christ
+  2: >
+    The death of king David
+  3: >
+    The destruction of the city and the loss of their holy temples
+  4: >
+    Their sins
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: d5ab0f52-53cc-4870-b38b-6514cd97c8ed
+
+Question: |
+  Buddhists have four pilgrimage sites, closely linked to the life of Siddhartha Guatama (known as Buddha). This was the city where he sat under a peepal tree, meditating for three days and three nights until he attained Enlightenment.
+
+Answers:
+  1: >
+    Lumbini
+  2: >
+    Sarnath
+  3: >
+    Bodh Gaya
+  4: >
+    Kushinagar
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: e39e9ab8-625c-405a-83d4-08254b691de3
+
+Question: |
+  Jerusalem is holy to Muslims partially because they consider that Jesus was one of the prophets of Islam.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 77d53799-d958-4a52-b24b-e959667ae35b
+
+Question: |
+  A pilgrimage to Mecca is required for every Muslim that can afford it. When a Muslim pilgrim visits the city, he has to circle the House of God (Kabah) seven times and then try to kiss or touch its cornerstone. What is the name of this cornerstone?
+
+Answers:
+  1: >
+    The Black Stone
+  2: >
+    The Last Stone
+  3: >
+    The First Stone
+  4: >
+    The Golden Stone
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: cc598f5b-30be-409d-87fe-56619cbfe538
+
+Question: |
+  The Al-Aqsa Mosque is one of the holiest places on Earth to every Muslim. It is built on the mount where Prophet Muhammad ascended to heaven and therefore the place is considered very sacred. But the place is holy to Jews too because they believe that this ancient structure once stood on the very same mount.
+
+Answers:
+  1: >
+    The Temple of Abraham
+  2: >
+    The Temple of David
+  3: >
+    The Temple of Irod
+  4: >
+    The Temple of Solomon
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  OpenTriviaQA Category was: world
+
+SchemaVersion: 1
+---
+ID: 6e3d524e-4c88-4389-be53-083c7a95602c
+
+Question: |
+  This is a ritual performed by Muslim pilgrims. It takes place in Mina (a city just outside Mecca). There, they collect a number of pebbles and throw them at the three pillars at Mina. This is what the ritual is called.
+
+Answers:
+  1: >
+    Killing of the three demons
+  2: >
+    Stoning of the devil
+  3: >
+    Building a mountain
+  4: >
+    Facing ones fears
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: fc5ea7bf-6508-49d6-873d-08da293971ad
+
+Question: |
+  According to beliefs in Poland, swallowing a willow catkin from a branch consecrated by a priest would bring good health. When does this event take place?
+
+Answers:
+  1: >
+    Easter
+  2: >
+    Summer Solstice
+  3: >
+    Christmas
+  4: >
+    1st of March
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 5a79e387-31d7-42f4-8cc4-3205dc3e21d4
+
+Question: |
+  According to the Christian Bible, where did Joseph and Mary live before Jesus was born?
+
+Answers:
+  1: >
+    Nazareth
+  2: >
+    Jerusalem
+  3: >
+    Bethlehem
+  4: >
+    Rome
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: bf67f76d-c945-4f9c-9842-0ca9e9971139
+
+Question: |
+  According to popular belief, the angels first announced Jesus Christs birth to what group of people?
+
+Answers:
+  1: >
+    Soldiers
+  2: >
+    Children
+  3: >
+    Sowers
+  4: >
+    Shepherds
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 7a8111ce-477c-4d8d-badb-b367cfde6258
 
 Question: |

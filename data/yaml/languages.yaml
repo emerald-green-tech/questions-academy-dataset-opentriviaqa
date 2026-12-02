@@ -1338,6 +1338,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: bcee3b8f-7f81-4206-8cd3-874fcbee1bae
+
+Question: |
+  Which term refers to a method of education based on inquiry and examination of key moral concepts?
+
+Answers:
+  1: >
+    the Socratic method
+  2: >
+    Direct Democracy
+  3: >
+    The Council of 500
+  4: >
+    The Assembly
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 3814af00-adf5-4ec9-a992-95f3aeccc6c7
 
 Question: |

@@ -38400,6 +38400,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 7657128a-0faa-449a-90ab-b6bfbfbc1a27
+
+Question: |
+  What do these animals have in common: badger, beaver, lynx, wolf, wolverine, coyote, fox, impala, kangaroo, rabbit, roadrunner?
+
+Answers:
+  1: >
+    They are the original animals shown when the Lincoln Park Zoo opened.
+  2: >
+    They are the original animals shown during American television show Wild Kingdoms first year on television.
+  3: >
+    They are the original animals shown when the Bronx Zoo opened.
+  4: >
+    They are all used in names of cars.
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: e33f6ba3-8f08-44ef-a876-a2ec7abef4ce
 
 Question: |

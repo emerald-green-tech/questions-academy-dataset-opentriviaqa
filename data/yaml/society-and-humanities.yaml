@@ -26,6 +26,62 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 45e47449-0ddf-43f5-8f81-6bfa4bc8af7e
+
+Question: |
+  In which subject would you come upon the word rhoticism?
+
+Answers:
+  1: >
+    Philosophy
+  2: >
+    Politics
+  3: >
+    Religion
+  4: >
+    Linguistics
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: da98f14a-7ac5-4fc9-8e3d-bdbf442c3f9b
+
+Question: |
+  13 is the lucky number of which school?
+
+Answers:
+  1: >
+    Lehigh University
+  2: >
+    Colgate University
+  3: >
+    Rochester Institute of Technology
+  4: >
+    Georgetown University
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 590a8a81-c614-4f2c-a412-a1650ee7e0c4
 
 Question: |

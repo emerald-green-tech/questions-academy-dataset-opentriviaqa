@@ -60872,7 +60872,7 @@ Answers:
   3: >
     The only similarities are Crater-Face, Principal Mcgee and Blanche.
   4: >
-    Michael is Sandy Olsson;s cousin.
+    Michael is Sandy Olsson's cousin.
 
 Correct: 4
 
@@ -68039,14 +68039,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 7ac82fd4-3a90-4ed5-9bf9-f100652288e8
 
 Question: |
-  Who is the villains gigantic steel-toothed henchman in the movie The Spy Who Loved Me?
+  Who is the villain's gigantic steel-toothed henchman in the movie The Spy Who Loved Me?
 
 Answers:
   1: >
@@ -68067,14 +68067,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 5abccbae-1539-496d-86e0-8a293c3d64c0
 
 Question: |
-  Who is the villains evil henchwoman in The Spy Who Loved Me, who chases James Bond in a helicopter?
+  Who is the villain's evil henchwoman in The Spy Who Loved Me, who chases James Bond in a helicopter?
 
 Answers:
   1: >
@@ -68095,7 +68095,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68123,7 +68123,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68179,7 +68179,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68207,7 +68207,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68235,7 +68235,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68263,42 +68263,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
-
-SchemaVersion: 1
----
-ID: 48f123e8-6b8a-4d9b-9171-c08a60ea9055
-
-Question: |
-  Catcher Jake Taylor, played by Tom Berenger in Major League, was a former All Star for what Major League team according to team management?
-
-Answers:
-  1: >
-    Chicago White Sox
-  2: >
-    New York Yankees
-  3: >
-    Cleveland Indians
-  4: >
-    Boston Red Sox
-
-Correct: 4
-
-Explanation: |
   None
-
-Active:
-  True
-
-Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
 
 SchemaVersion: 1
 ---
 ID: f1e05830-87cc-495d-8d13-cb5afcbec8e6
 
 Question: |
-  In the movie Major League, Jakes girlfriend Lynn, played by Rene Russo, is a former Olympic swimmer. What Olympics did she qualify for?
+  In the movie Major League, Jake's girlfriend Lynn, played by Rene Russo, is a former Olympic swimmer. What Olympics did she qualify for?
 
 Answers:
   1: >
@@ -68319,14 +68291,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 2aae4197-61ff-438c-82ac-2b385592489f
 
 Question: |
-  Before he was offered the Indians managerial job in the film major League, Lou was a former manager for what minor league team?
+  Before he was offered the Indians managerial job in the film Μajor League, Lou was a former manager for what minor league team?
 
 Answers:
   1: >
@@ -68347,7 +68319,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68375,7 +68347,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68403,7 +68375,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68431,7 +68403,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68459,7 +68431,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68487,14 +68459,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: d8e54cdf-472b-4cda-9fdd-e5803fe3d3aa
 
 Question: |
-  Which of these movies was not directed by Woody Allens favorite director, Ingmar Bergman?
+  Which of these movies was not directed by Woody Allen's favorite director, Ingmar Bergman?
 
 Answers:
   1: >
@@ -68515,7 +68487,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68543,7 +68515,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68571,7 +68543,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68599,7 +68571,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68627,7 +68599,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68655,7 +68627,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68683,7 +68655,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68711,7 +68683,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68739,7 +68711,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68767,7 +68739,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68795,7 +68767,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68823,7 +68795,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68834,13 +68806,13 @@ Question: |
 
 Answers:
   1: >
-    Ferris Buellers Day Off
+    Ferris Bueller's Day Off
   2: >
     Home Alone
   3: >
     3 Men and a Baby
   4: >
-    National Lampoons Vacation
+    National Lampoon's Vacation
 
 Correct: 1
 
@@ -68851,7 +68823,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68879,14 +68851,16 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: ad7473e3-1150-46d4-baac-bbbc48bb41da
 
 Question: |
-  This comedy, directed by John Landis, contains the line I know each one of you, like I know my own smell!
+  This comedy, directed by John Landis, contains the line:
+  
+  > I know each one of you, like I know my own smell!
 
 Answers:
   1: >
@@ -68896,7 +68870,7 @@ Answers:
   3: >
     The Money Pit
   4: >
-    Ferries Buellers Day Off
+    Ferries Bueller's Day Off
 
 Correct: 1
 
@@ -68907,7 +68881,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68935,7 +68909,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68963,7 +68937,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68991,7 +68965,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69019,7 +68993,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69047,7 +69021,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69082,7 +69056,7 @@ SchemaVersion: 1
 ID: b2b1139f-f319-4460-96ec-a6e005823ffc
 
 Question: |
-  Who played the female protagonists best friend in Sleepless in Seattle?
+  Who played the female protagonist's best friend in Sleepless in Seattle?
 
 Answers:
   1: >
@@ -69092,7 +69066,7 @@ Answers:
   3: >
     Penny Marshall
   4: >
-    Rosie ODonnell
+    Rosie O'Donnell
 
 Correct: 4
 
@@ -69103,7 +69077,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69114,13 +69088,13 @@ Question: |
 
 Answers:
   1: >
-    The male protagonists boss
+    The male protagonist's boss
   2: >
-    The male protagonists son
+    The male protagonist's son
   3: >
-    The female protagonists son
+    The female protagonist's son
   4: >
-    The female protagonists employee
+    The female protagonist's employee
 
 Correct: 2
 
@@ -69131,7 +69105,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69187,7 +69161,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69215,7 +69189,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69276,7 +69250,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69304,14 +69278,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 384d345e-3256-451c-951b-6b139316b061
 
 Question: |
-  Although Hillary Clinton implied in CBS 60 minutes that she did not like this song, it was on the soundtrack to Sleepless in Seattle.
+  This song was on the soundtrack to Sleepless in Seattle. Hillary Clinton implied in CBS 60 minutes that she did not like this song.
 
 Answers:
   1: >
@@ -69332,7 +69306,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69360,7 +69334,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69388,7 +69362,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69416,7 +69390,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69440,7 +69414,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69468,7 +69442,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69496,7 +69470,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69524,7 +69498,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69552,7 +69526,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69576,7 +69550,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69604,7 +69578,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69615,9 +69589,9 @@ Question: |
 
 Answers:
   1: >
-    The Devils Rejects
+    The Devil's Rejects
   2: >
-    Devils Advocate
+    Devil's Advocate
   3: >
     House of 2000 Corpses
   4: >
@@ -69632,7 +69606,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69688,15 +69662,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: e53aba7f-a083-4268-b316-a9841e0de597
 
 Question: |
-  This character may have forgotten his name but he remembered how to drive. His girlfriend,
-  played by Franka Potente, didn't realize what a ride she was in for when he advised Buckle up. What was the name of the character who drove the streets of Paris in a Austin mini?
+  This character may have forgotten his name but he remembered how to drive. His girlfriend, played by Franka Potente, didn't realize what a ride she was in for when he advised Buckle up. What was the name of the character who drove the streets of Paris in a Austin mini?
 
 Answers:
   1: >
@@ -69717,7 +69690,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69745,7 +69718,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69758,7 +69731,7 @@ Answers:
   1: >
     Hollywood
   2: >
-    Aqoura Hills
+    Agoura Hills
   3: >
     Laguna Beach
   4: >
@@ -69773,7 +69746,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69797,7 +69770,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69825,7 +69798,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69849,7 +69822,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69877,14 +69850,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 559e8523-e4f0-42ba-9774-7c0e37d17856
 
 Question: |
-  In the 1984 film Nightmare on Elm Street, Nancys house was really on Elm Street.
+  In the 1984 film Nightmare on Elm Street, Nancy's house was really on Elm Street.
 
 Answers:
   1: >
@@ -69901,7 +69874,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69929,7 +69902,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -69957,7 +69930,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70009,14 +69982,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 92653091-b0c3-4025-aaca-6f3467e56fa9
 
 Question: |
-  What bands music videos has Jackass director Jeff Tremaine also directed?
+  What band's music videos has Jackass director Jeff Tremaine also directed?
 
 Answers:
   1: >
@@ -70037,7 +70010,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70065,7 +70038,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70089,7 +70062,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70117,7 +70090,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70125,7 +70098,9 @@ ID: 022c1275-866a-4c1a-b958-26a44f3e9a7b
 
 Question: |
   Finish these lyrics from the song Karazy performed by Jackass star Chris Pontius:
-  You think you know Karate, well I know Karazy, I'm always Rockin' and Rollin' except when __________.
+  
+  > You think you know Karate, well I know Karazy,<br />
+  > I'm always Rockin' and Rollin' except when _ _ _ _ _ .
 
 Answers:
   1: >
@@ -70146,7 +70121,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70174,7 +70149,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70202,7 +70177,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70230,14 +70205,16 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: b2388a73-e3ea-462c-9c02-06150cca7784
 
 Question: |
-  What legendary Hollywood actress uttered the following lines in the 1981 movie On Golden Pond: Listen to me, mister. You're my knight in shining armor. Don't you forget it. You're going to get back on that horse, and I'm going to be right behind you, holding on tight, and away we're gonna go, go, go!?
+  What legendary Hollywood actress uttered the following lines in the 1981 movie On Golden Pond:
+  
+  > Listen to me, mister. You're my knight in shining armor. Don't you forget it. You're going to get back on that horse, and I'm going to be right behind you, holding on tight, and away we're gonna go, go, go!
 
 Answers:
   1: >
@@ -70258,7 +70235,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70286,14 +70263,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 439be513-414d-471a-a6e0-e8c5166e2e70
 
 Question: |
-  From what movie directed by Stanley Kubrick is the quote Heres Johnny!?
+  From what movie directed by Stanley Kubrick is the quote Here's Johnny!?
 
 Answers:
   1: >
@@ -70314,14 +70291,16 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: fea1fd86-0c78-4f77-8cee-b4e26b74a8cf
 
 Question: |
-  What popular movie villain uttered the words A census taker once tried to test me. I ate his liver with some fava beans and a nice Chianti?
+  What popular movie villain uttered these words:
+  
+  > A census taker once tried to test me. I ate his liver with some fava beans and a nice Chianti?
 
 Answers:
   1: >
@@ -70342,7 +70321,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70370,7 +70349,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70398,14 +70377,16 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 18048468-bb6a-4141-ac1b-a59c4accac40
 
 Question: |
-  What actor said the popular line Mama always said life was like a box of chocolates. You never know what you're gonna get in an Oscar-winning 1994 movie?
+  What actor said this popular line in an Oscar-winning 1994 movie?
+  
+  > Mama always said life was like a box of chocolates. You never know what you're gonna get.
 
 Answers:
   1: >
@@ -70426,7 +70407,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70454,7 +70435,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70482,14 +70463,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 8be13992-59af-463f-b374-ce93a335775e
 
 Question: |
-  The flip book was an early attempt at animation. It was a book of stills that, when flipped, showed motion. When was this book first patented?
+  The flip book was an early attempt at animation, a step towards animated films. It was a book of stills that, when flipped, showed motion. When was this book first patented?
 
 Answers:
   1: >
@@ -70510,7 +70491,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70538,7 +70519,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70549,7 +70530,7 @@ Question: |
 
 Answers:
   1: >
-    phyicratic  animation.
+    physiocratic animation
   2: >
     stop motion animation
   3: >
@@ -70566,7 +70547,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70618,7 +70599,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70646,7 +70627,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70674,7 +70655,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70698,7 +70679,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70713,7 +70694,7 @@ Answers:
   2: >
     Just the Mouse
   3: >
-    Charlottes Web
+    Charlotte's Web
   4: >
     The Jetsons on Vacation
 
@@ -70726,7 +70707,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70754,14 +70735,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 8cf20026-c5dc-42fe-959a-293a851e60c2
 
 Question: |
-  Steven Spielbergs wife, Kate Capshaw, provided the singing voice of Jessica, the female lead in the movie about Roger Rabbit.
+  Steven Spielberg's wife, Kate Capshaw, provided the singing voice of Jessica, the female lead in the movie about Roger Rabbit.
 
 Answers:
   1: >
@@ -70778,7 +70759,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70806,14 +70787,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: e8ef1769-a1a3-4123-9b6b-ff125a8f64b2
 
 Question: |
-  Which of these actors did not appear in Woody Allens 1977 comedy movie Annie Hall?
+  Which of these actors did not appear in Woody Allen's 1977 comedy movie Annie Hall?
 
 Answers:
   1: >
@@ -70834,7 +70815,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70862,7 +70843,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70890,7 +70871,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70918,14 +70899,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: a138f9cf-9ed7-4dd9-8ff2-327ad2a47d45
 
 Question: |
-  What is the name of Eddie Murphys character in the 1984 comedy movie Beverly Hills Cop?
+  What is the name of Eddie Murphy's character in the 1984 comedy movie Beverly Hills Cop?
 
 Answers:
   1: >
@@ -70946,7 +70927,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70974,7 +70955,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71002,7 +70983,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71030,7 +71011,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71058,7 +71039,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71086,7 +71067,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71114,7 +71095,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71142,7 +71123,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71170,7 +71151,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71198,7 +71179,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71226,7 +71207,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71254,7 +71235,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71282,7 +71263,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71310,14 +71291,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: ac094630-d93c-421b-8fd2-cdaa7d50fc27
 
 Question: |
-  Ok I'm ending it with an easier question. What was unique about the day she killed everyone in 1979?
+  In Friday the 13th, what was unique about the day Pamela Voorhees killed everyone in 1979?
 
 Answers:
   1: >
@@ -71325,7 +71306,7 @@ Answers:
   2: >
     the day Jason drowned
   3: >
-    Jasons birthday
+    Jason's birthday
   4: >
     her birthday
 
@@ -71338,7 +71319,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71394,7 +71375,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71422,7 +71403,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71450,35 +71431,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
-
-SchemaVersion: 1
----
-ID: f48bc2c1-b8fc-4bcc-8e21-14e50292a1e2
-
-Question: |
-  Alphonse Gabriel Capone, a.k.a. Al Capone, was a real American criminal who inspired many movie and book characters. How did the real Al Capone die?
-
-Answers:
-  1: >
-    Cardiac arrest
-  2: >
-    From stroke
-  3: >
-    He was shot.
-  4: >
-    He was sentenced to death.
-
-Correct: 1
-
-Explanation: |
   None
-
-Active:
-  True
-
-Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
 
 SchemaVersion: 1
 ---
@@ -71506,7 +71459,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71534,7 +71487,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71545,13 +71498,13 @@ Question: |
 
 Answers:
   1: >
-    His dead wifes
+    His dead wife's
   2: >
-    Marilyn Monroes
+    Marilyn Monroe's
   3: >
-    Sigmund Freuds
+    Sigmund Freud's
   4: >
-    His mothers
+    His mother's
 
 Correct: 4
 
@@ -71562,35 +71515,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
-
-SchemaVersion: 1
----
-ID: 038b8473-ee95-47dd-b8f1-18ff0bde92fa
-
-Question: |
-  What type of people did Jack the Ripper, who inspired many film characters, kill in 1888?
-
-Answers:
-  1: >
-    Adulterers
-  2: >
-    Drunkards
-  3: >
-    All of these
-  4: >
-    Prostitutes
-
-Correct: 4
-
-Explanation: |
   None
-
-Active:
-  True
-
-Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
 
 SchemaVersion: 1
 ---
@@ -71618,7 +71543,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71646,7 +71571,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71674,7 +71599,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71702,7 +71627,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71730,7 +71655,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71758,7 +71683,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71786,7 +71711,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71797,7 +71722,7 @@ Question: |
 
 Answers:
   1: >
-    Betty Daviss husband
+    Betty Davis's husband
   2: >
     No one knows for sure
   3: >
@@ -71814,7 +71739,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71842,7 +71767,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71855,7 +71780,7 @@ Answers:
   1: >
     Citizen Kane
   2: >
-    Schindlers List
+    Schindler's List
   3: >
     Black and White in Color
   4: >
@@ -71870,14 +71795,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 9316d4b0-e857-405e-b9f6-278abe288e47
 
 Question: |
-  Who was Marlon Brandos appointed spokesperson at the 1973 Academy Awards who went on stage to refuse his Best Actor Oscar citing Hollywoods misrepresentation of Native Americans?
+  Who was Marlon Brando's appointed spokesperson at the 1973 Academy Awards who went on stage to refuse his Best Actor Oscar citing Hollywood's misrepresentation of Native Americans?
 
 Answers:
   1: >
@@ -71898,7 +71823,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71926,7 +71851,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71950,7 +71875,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71978,7 +71903,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -72002,7 +71927,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -72026,7 +71951,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -72054,14 +71979,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 0b3011bb-f947-4197-aafc-378eb30ddeb6
 
 Question: |
-  The Discovery Channel did a real documentary based on the events surrounding The Blair Witch Project prior to the movies release.
+  The Discovery Channel did a real documentary based on the events surrounding The Blair Witch Project prior to the movie's release.
 
 Answers:
   1: >
@@ -72078,7 +72003,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -72106,7 +72031,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -72130,7 +72055,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -72158,7 +72083,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -72221,7 +72146,7 @@ SchemaVersion: 1
 ID: 5ddf1b7d-0235-4769-9167-c215cf6abbdb
 
 Question: |
-  This actress plays Vanessa Loring, the woman who wants to adopt Junos child in the movie Juno. She acted in Felicity with first husband Scott Foley but has a child with second husband, Ben Affleck.
+  This actress plays Vanessa Loring, the woman who wants to adopt Juno's child in the movie Juno. She acted in Felicity with first husband Scott Foley but has a child with second husband, Ben Affleck.
 
 Answers:
   1: >
@@ -72242,14 +72167,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 029537ba-9c1b-40ed-989c-449738a358aa
 
 Question: |
-  This actor plays Mac MacGuff in Juno. He is Spidermans boss in the Spiderman movies and a shrink on Law and Order.
+  This actor plays Mac MacGuff in Juno. He is Spiderman's boss in the Spiderman movies and a shrink on Law and Order.
 
 Answers:
   1: >
@@ -72270,7 +72195,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -72298,7 +72223,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -72326,7 +72251,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -72354,7 +72279,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -72382,7 +72307,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -72410,91 +72335,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
-
-SchemaVersion: 1
----
-ID: 6f55df1d-0952-4d1e-a5e4-9ed0152d5101
-
-Question: |
-  What is Mel Brooks birth name?
-
-Answers:
-  1: >
-    Melvin Brockman
-  2: >
-    Melcohm Krakouschy
-  3: >
-    Melvin Kaminsky
-  4: >
-    Melcohm Brooks
-
-Correct: 3
-
-Explanation: |
   None
-
-Active:
-  True
-
-Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
-
-SchemaVersion: 1
----
-ID: 913f0161-f8c6-4a13-b0e9-6297fa7da6a4
-
-Question: |
-  How long was Mel Brooks married to his second wife?
-
-Answers:
-  1: >
-    1964 - 2000
-  2: >
-    1964 - 2005
-  3: >
-    1964-1965
-  4: >
-    1964 - 2009
-
-Correct: 2
-
-Explanation: |
-  None
-
-Active:
-  True
-
-Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
-
-SchemaVersion: 1
----
-ID: 76d8d05a-2be2-4837-967d-ce7c4f872f2d
-
-Question: |
-  How many children does Mel Brooks have from his two marriages?
-
-Answers:
-  1: >
-    0
-  2: >
-    4
-  3: >
-    6
-  4: >
-    2
-
-Correct: 2
-
-Explanation: |
-  None
-
-Active:
-  True
-
-Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
 
 SchemaVersion: 1
 ---
@@ -72522,7 +72363,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -72550,14 +72391,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 5cb13117-dfff-4299-8d34-13c37a0b9d02
 
 Question: |
-  Which Mel Brooks film is not on the American Film Institutes list of 100 funniest American films?
+  Which Mel Brooks film is not on the American Film Institute's list of 100 funniest American films?
 
 Answers:
   1: >
@@ -72578,7 +72419,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -72606,7 +72447,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -72630,7 +72471,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -72658,7 +72499,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -72686,7 +72527,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -72714,14 +72555,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: eb04f38d-4b74-487e-ac5d-7e936532815d
 
 Question: |
-  What is the name of the actor who plays Kirbys boss at St. Elmos bar in the movie St. Elmos Fire?
+  What is the name of the actor who plays Kirby's boss at St. Elmo's bar in the movie St. Elmo's Fire?
 
 Answers:
   1: >
@@ -72742,14 +72583,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: a561676c-54aa-4f53-839b-53890e48678b
 
 Question: |
-  What was the full name of Demi Moores character in the film St. Elmos Fire?
+  What was the full name of Demi Moore's character in the film St. Elmo's Fire?
 
 Answers:
   1: >
@@ -72770,14 +72611,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 4b55855d-0cd4-428c-baa2-572d7f3d0fbb
 
 Question: |
-  What type of cigarettes does Kevin give Billy in St. Elmos Fire, when he boards the bus to leave D.C?
+  What type of cigarettes does Kevin give Billy in St. Elmo's Fire, when he boards the bus to leave D.C?
 
 Answers:
   1: >
@@ -72798,14 +72639,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 98fc67bb-f6cb-41b1-857a-ca13c1036e8b
 
 Question: |
-  In the film St. Elmos Fire, Wendy tells Billy that she made what type of sandwich on her first night living alone?
+  In the film St. Elmo's Fire, Wendy tells Billy that she made what type of sandwich on her first night living alone?
 
 Answers:
   1: >
@@ -72826,14 +72667,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 393a757a-d957-48ec-a298-90d1c6b2120a
 
 Question: |
-  The actor who played Jules neighbor Ron in St. Elmos Fire also played David Silvers dad on Beverly Hills 90210.
+  The actor who played Jules's neighbor Ron in St. Elmo's Fire also played David Silver's dad on Beverly Hills 90210.
 
 Answers:
   1: >
@@ -72850,14 +72691,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 1987b7f6-7b33-4f82-9d18-239098571ae7
 
 Question: |
-  In the movie St. Elmos Fire, Martin Balsam played the father of the character Leslie Hunter.
+  In the movie St. Elmo's Fire, Martin Balsam played the father of the character Leslie Hunter.
 
 Answers:
   1: >
@@ -72874,14 +72715,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 574e1fbf-1bc0-4ca8-8546-46d8df1b7f2c
 
 Question: |
-  Alec Newbary was a democrat in the beginning of the film St. Elmos Fire, but later went to work for a Republican senator.
+  Alec Newbary was a democrat in the beginning of the film St. Elmo's Fire, but later went to work for a Republican senator.
 
 Answers:
   1: >
@@ -72898,14 +72739,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: ac64d7b3-867c-42c1-95e9-1f2490165dde
 
 Question: |
-  Where was Billy from the movie St. Elmos Fire working, when Jules locked herself in her apartment?
+  Where was Billy from the movie St. Elmo's Fire working, when Jules locked herself in her apartment?
 
 Answers:
   1: >
@@ -72926,14 +72767,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 78c1f85f-5449-4692-90c8-3095f279918b
 
 Question: |
-  What was the name of Kevins first byline in the film St. Elmos Fire?
+  What was the name of Kevin's first byline in the film St. Elmo's Fire?
 
 Answers:
   1: >
@@ -72954,14 +72795,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 5c8f8a75-692c-4f60-91c9-7ba93daf940d
 
 Question: |
-  In the film St. Elmos Fire, for her marriage with Howie, Wendy received from her dad a car made by what company?
+  In the film St. Elmo's Fire, for her marriage with Howie, Wendy received from her dad a car made by what company?
 
 Answers:
   1: >
@@ -72982,14 +72823,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: f31ee105-41cc-4dc7-9c2e-f02da5d5d73f
 
 Question: |
-  Who directed the 1985 movie St. Elmos Fire?
+  Who directed the 1985 movie St. Elmo's Fire?
 
 Answers:
   1: >
@@ -73010,14 +72851,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: ac910f4b-9ddb-4dc8-8c01-143aa7ca06bb
 
 Question: |
-  Who sang the theme song to St. Elmos Fire, subtitled Man in Motion?
+  Who sang the theme song to St. Elmo's Fire, subtitled Man in Motion?
 
 Answers:
   1: >
@@ -73038,14 +72879,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: c2677263-247c-49f2-b204-e4b8189b57e5
 
 Question: |
-  In the film St. Elmos Fire, what is the major colour of Jules apartment?
+  In the film St. Elmo's Fire, what is the major colour of Jules's apartment?
 
 Answers:
   1: >
@@ -73066,14 +72907,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: dfd485b8-4ef0-444a-a284-25dbe725b83b
 
 Question: |
-  In the movie St. Elmos Fire, during the night Billy fights Felicias husband, his shirt is covered with images of what creature?
+  In the movie St. Elmo's Fire, during the night Billy fights Felicia's husband, his shirt is covered with images of what creature?
 
 Answers:
   1: >
@@ -73094,14 +72935,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 58113052-b436-4516-b5dc-8205a853eebe
 
 Question: |
-  Which actress plays the prostitute in St. Elmos Fire, who propositions Kevin outside of the apartment he shares with Kirby?
+  Which actress plays the prostitute in St. Elmo's Fire, who propositions Kevin outside of the apartment he shares with Kirby?
 
 Answers:
   1: >
@@ -73122,14 +72963,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 6a0b7977-f8bf-43fd-beea-d2a6140ec2b6
 
 Question: |
-  Wendy Beamish, a character from St. Elmos Fire, worked as a welfare counselor.
+  Wendy Beamish, a character from St. Elmo's Fire, worked as a welfare counselor.
 
 Answers:
   1: >
@@ -73146,14 +72987,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: cd42343c-37c2-4a0a-99f1-e85115c4d932
 
 Question: |
-  What was the name of the Korean gangster that both Kirby and Billy worked for in St. Elmos Fire?
+  What was the name of the Korean gangster that both Kirby and Billy worked for in St. Elmo's Fire?
 
 Answers:
   1: >
@@ -73174,14 +73015,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 19ba5a36-d2dc-4a39-a5b8-d4e4ab41a1b4
 
 Question: |
-  In the movie St. Elmos Fire, when Leslie is packing up at her and Alecs old place, Alec tells her that music by what artist is not leaving?
+  In the movie St. Elmo's Fire, when Leslie is packing up at her and Alec's old place, Alec tells her that music by what artist is not leaving?
 
 Answers:
   1: >
@@ -73202,7 +73043,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -73230,7 +73071,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -73258,7 +73099,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -73286,14 +73127,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: f81160c4-0922-4593-a3a6-f601ec8dfb63
 
 Question: |
-  What is Marys occupation in the 1998 comedy movie There's Something About Mary?
+  What is Mary's occupation in the 1998 comedy movie There's Something About Mary?
 
 Answers:
   1: >
@@ -73314,7 +73155,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -73370,14 +73211,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: f1ea8200-c4bb-468f-be48-e8cbc7e44c68
 
 Question: |
-  What famous singer and actress starred in the 1972 comedy movie What's Up, Doc??
+  What famous singer and actress starred in the 1972 comedy movie What's Up, Doc?
 
 Answers:
   1: >
@@ -73398,7 +73239,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -73426,7 +73267,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -73454,7 +73295,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -73482,7 +73323,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -73495,9 +73336,9 @@ Answers:
   1: >
     Satan
   2: >
-    Her dead fathers ghost
+    Her dead father's ghost
   3: >
-    Judas Iscariots spirit
+    Judas Iscariot's spirit
   4: >
     A legion of demons
 
@@ -73510,14 +73351,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 3b70a34b-0cd2-4727-957a-8d4dc271e1ee
 
 Question: |
-  What type of birds are the villains in Alfred Hitchcocks 1963 movie The Birds?
+  What type of birds are the villains in Alfred Hitchcock's 1963 movie The Birds?
 
 Answers:
   1: >
@@ -73538,7 +73379,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -73553,7 +73394,7 @@ Answers:
   2: >
     His baby daughter tries to kill him.
   3: >
-    A dead mans hand appears from the lake.
+    A dead man's hand appears from the lake.
   4: >
     A deer is chasing him through the woods.
 
@@ -73566,7 +73407,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -73594,14 +73435,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 279de20f-add9-4cc5-8dea-cd73a1a79347
 
 Question: |
-  During what war is Steven Spielbergs 1998 movie Saving Private Ryan set?
+  During what war is Steven Spielberg's 1998 movie Saving Private Ryan set?
 
 Answers:
   1: >
@@ -73622,7 +73463,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -73650,7 +73491,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -73678,7 +73519,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -73706,14 +73547,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 65e40c03-919d-4cae-8ddf-193511880436
 
 Question: |
-  What is the pet animal that Glenn Closes deranged character cooks in the 1987 movie Fatal Attraction?
+  What is the pet animal that Glenn Close's deranged character cooks in the 1987 movie Fatal Attraction?
 
 Answers:
   1: >
@@ -73734,7 +73575,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -73762,7 +73603,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -73790,7 +73631,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -73818,7 +73659,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -73846,14 +73687,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 23ec5537-604d-4002-88c2-ce7a54f4a5e5
 
 Question: |
-  Which of the former Cheers characters is in the movie Benny and Joon as Bennys friend Thomas?
+  Which of the former Cheers characters is in the movie Benny and Joon as Benny's friend Thomas?
 
 Answers:
   1: >
@@ -73874,7 +73715,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -73902,7 +73743,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -73930,14 +73771,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 715fac9a-1a0c-44f6-8e82-e9967ed2ce51
 
 Question: |
-  What is the occupation of Jim Carreys character in the 1997 movie Liar Liar?
+  What is the occupation of Jim Carrey's character in the 1997 movie Liar Liar?
 
 Answers:
   1: >
@@ -73958,7 +73799,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -73986,14 +73827,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 53100197-480d-4743-b6f0-2a0a8b1346a6
 
 Question: |
-  Which of these songs does Cameron Diaz perform in the 1997 romantic comedy My Best Friends Wedding?
+  Which of these songs does Cameron Diaz perform in the 1997 romantic comedy My Best Friend's Wedding?
 
 Answers:
   1: >
@@ -74014,7 +73855,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74042,14 +73883,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: a73f5fc6-1c41-4b4d-a693-0396a171e3b3
 
 Question: |
-  What statement is true about Jack Nicholsons character, Melvin Udall, in the 1997comedy movie As Good as It Gets?
+  What statement is true about Jack Nicholson's character, Melvin Udall, in the 1997comedy movie As Good as It Gets?
 
 Answers:
   1: >
@@ -74070,7 +73911,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74098,7 +73939,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74126,7 +73967,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74154,7 +73995,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74182,7 +74023,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74210,7 +74051,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74238,7 +74079,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74266,7 +74107,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74294,7 +74135,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74322,7 +74163,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74350,14 +74191,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: c1f42532-b3bd-49cf-b36e-2521eff599d1
 
 Question: |
-  Walt Disneys 1942 animated movie Bambi caused a phenomenon called the Bambi effect. What is it related to?
+  Walt Disney's 1942 animated movie Bambi caused a phenomenon called the Bambi effect. What is it related to?
 
 Answers:
   1: >
@@ -74378,7 +74219,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74406,7 +74247,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74434,14 +74275,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: d380459e-fba7-4898-8b79-111b750c0c71
 
 Question: |
-  This animated film was produced by Steven Spielbergs Amblin Entertainment. The films main character became a mascot for UNICEF.
+  This animated film was produced by Steven Spielberg's Amblin Entertainment. The films main character became a mascot for UNICEF.
 
 Answers:
   1: >
@@ -74462,7 +74303,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74490,7 +74331,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74518,7 +74359,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74546,7 +74387,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74574,7 +74415,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74602,7 +74443,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74619,7 +74460,7 @@ Answers:
   3: >
     Mona Lisa
   4: >
-    Lets Get Harry
+    Let's Get Harry
 
 Correct: 1
 
@@ -74630,7 +74471,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74658,7 +74499,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74686,7 +74527,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74714,7 +74555,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74742,7 +74583,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74770,7 +74611,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74798,7 +74639,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74826,7 +74667,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74854,7 +74695,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74882,7 +74723,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74910,7 +74751,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74938,7 +74779,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -74966,14 +74807,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: edddad89-a1c3-43b2-a324-93706dc41988
 
 Question: |
-  Who played Amy Fowler Kane, Kanes new wife in the film High Noon?
+  Who played Amy Fowler Kane, Kane's new wife in the film High Noon?
 
 Answers:
   1: >
@@ -74994,14 +74835,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: ca1d71cc-5ead-46e2-a8c1-5640cb0aa7b7
 
 Question: |
-  In the movie High Noon, Amy Fowler Kane heard rumors about Wills possible dalliances with a local woman. Which actress played this woman?
+  In the movie High Noon, Amy Fowler Kane heard rumors about Will's possible dalliances with a local woman. Which actress played this woman?
 
 Answers:
   1: >
@@ -75022,7 +74863,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75050,7 +74891,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75078,14 +74919,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 57abf47f-ad8d-44ce-9435-507ec30ef0fb
 
 Question: |
-  Which three actors played the members of Fred Millers gang in the western movie High Noon?
+  Which three actors played the members of Fred Miller's gang in the western movie High Noon?
 
 Answers:
   1: >
@@ -75106,7 +74947,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75134,7 +74975,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75190,7 +75031,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75205,7 +75046,7 @@ Answers:
   2: >
     Do Not Foresake Me Oh My Darling
   3: >
-    High Noons AWaitin
+    High Noon's Awaitin'
   4: >
     Only One Returns
 
@@ -75218,7 +75059,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75274,7 +75115,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75302,14 +75143,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: efe49210-9b26-46f1-acf0-3dc11ca085f4
 
 Question: |
-  Eric Dravens war paint in The Crow is stylized to look like the mask he and Shelly used to play with together.
+  Eric Draven's war paint in The Crow is stylized to look like the mask he and Shelly used to play with together.
 
 Answers:
   1: >
@@ -75326,7 +75167,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75343,7 +75184,7 @@ Answers:
   3: >
     The villain crew saw Shelly and followed her home to rape her and killed Eric to get him out of the way.
   4: >
-    The villain crew saw Erics performance one night and they hated guitarists.
+    The villain crew saw Eric's performance one night and they hated guitarists.
 
 Correct: 2
 
@@ -75354,7 +75195,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75382,14 +75223,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: e901ea87-336a-416c-a91c-1b8b12cff332
 
 Question: |
-  How old was Top Dollar from the movie The Crow, when his father told him that childhoods over the moment you know you're gonna die?
+  How old was Top Dollar from the movie The Crow, when his father told him that childhood's over the moment you know you're gonna die?
 
 Answers:
   1: >
@@ -75410,7 +75251,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75438,7 +75279,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75462,7 +75303,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75473,11 +75314,11 @@ Question: |
 
 Answers:
   1: >
-    The crow was actually Erics soul.
+    The crow was actually Eric's soul.
   2: >
     The crow was his familys emblem.
   3: >
-    The crow was Erics link between the land of the living and of the dead.
+    The crow was Eric's link between the land of the living and of the dead.
   4: >
     The crow was just a weird bird that followed him around.
 
@@ -75490,14 +75331,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 83645f0c-4afa-4820-8145-f83b27d5299b
 
 Question: |
-  In the film The Crow, Erics call sign is a stylized bird, presumably a crow. How did Eric make his call-sign after killing Tin-Tin?
+  In the film The Crow, Eric's call sign is a stylized bird, presumably a crow. How did Eric make his call-sign after killing Tin-Tin?
 
 Answers:
   1: >
@@ -75518,7 +75359,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75546,7 +75387,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75574,7 +75415,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75630,7 +75471,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75658,7 +75499,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75686,7 +75527,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75714,7 +75555,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75742,7 +75583,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75770,7 +75611,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75781,7 +75622,7 @@ Question: |
 
 Answers:
   1: >
-    Peter OToole
+    Peter O'Toole
   2: >
     Paul Newman
   3: >
@@ -75798,7 +75639,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75826,7 +75667,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75837,7 +75678,7 @@ Question: |
 
 Answers:
   1: >
-    One Flew Over the Cuckoos Nest
+    One Flew Over the Cuckoo's Nest
   2: >
     Terms of Endearment
   3: >
@@ -75854,7 +75695,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75882,7 +75723,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75910,7 +75751,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75938,7 +75779,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75966,7 +75807,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -75994,7 +75835,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76022,7 +75863,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76050,7 +75891,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76078,7 +75919,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76106,7 +75947,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76134,7 +75975,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76162,14 +76003,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 3494da8b-923b-416b-945e-70794cd8c3aa
 
 Question: |
-  Much of the Soylent Greens music came from classical composers. Which of these composers’ music was not used on the movie?
+  Much of the Soylent Green's music came from classical composers. Which of these composers' music was not used on the movie?
 
 Answers:
   1: >
@@ -76190,7 +76031,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76218,7 +76059,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76246,7 +76087,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76274,7 +76115,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76387,7 +76228,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76415,7 +76256,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76443,7 +76284,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76467,7 +76308,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76491,7 +76332,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76519,7 +76360,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76547,7 +76388,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76575,7 +76416,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76603,7 +76444,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76631,7 +76472,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76659,7 +76500,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76687,7 +76528,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76715,7 +76556,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76739,14 +76580,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 9d9f3e57-87da-4296-aa68-62c8420a2284
 
 Question: |
-  What was Mrs. Robinsons first name in the film The Graduate?
+  What was Mrs. Robinson's first name in the film The Graduate?
 
 Answers:
   1: >
@@ -76767,7 +76608,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76795,7 +76636,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76823,14 +76664,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 9f556c4e-9c0c-4e04-b51d-d7e9cd21a72f
 
 Question: |
-  What is written on Chad Danforths shirt in the movie High School Musical?
+  What is written on Chad Danforth's shirt in the movie High School Musical?
 
 Answers:
   1: >
@@ -76851,7 +76692,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76879,14 +76720,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: cace70ae-b050-42de-aa1e-11543e8d1550
 
 Question: |
-  What is Ryan and Sharpays last name in the film High School Musical?
+  What is Ryan and Sharpay's last name in the film High School Musical?
 
 Answers:
   1: >
@@ -76907,14 +76748,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: db2016e2-43ea-43d9-8e4e-f0c5cc26eea0
 
 Question: |
-  The lines Wildcats everywhere, raise your hands up in the air are from the song Were All in This Together.
+  The lines "Wildcats everywhere, raise your hands up in the air" are from the song Were All in This Together, from the movie High School Musical.
 
 Answers:
   1: >
@@ -76931,7 +76772,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76955,7 +76796,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77007,7 +76848,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77035,7 +76876,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77063,7 +76904,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77087,14 +76928,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 6d20fd98-e377-4819-abc4-bd59f000d08f
 
 Question: |
-  How many times does Heath Ledger ask the question, Did I ever tell you how I got these scars? in The Dark Knight?
+  How many times does Heath Ledger ask the question *Did I ever tell you how I got these scars?* in The Dark Knight?
 
 Answers:
   1: >
@@ -77115,7 +76956,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77143,7 +76984,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77171,7 +77012,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77199,7 +77040,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77251,7 +77092,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77279,7 +77120,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77335,7 +77176,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77363,7 +77204,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77391,7 +77232,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77419,7 +77260,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77447,14 +77288,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 90ffe927-90d4-46d8-89c9-535687e02435
 
 Question: |
-  In 1935, a full length cartoon version of Gullivers Travels was made. What was unusual about it?
+  In 1935, a full length cartoon version of Gulliver's Travels was made. What was unusual about it?
 
 Answers:
   1: >
@@ -77475,7 +77316,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77503,7 +77344,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77527,7 +77368,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77555,7 +77396,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77583,7 +77424,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77611,7 +77452,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77639,7 +77480,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77663,7 +77504,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77691,7 +77532,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -134080,6 +133921,58 @@ Answers:
     Philadelphia
 
 Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: be65ab6e-1f20-4420-a4ff-844d268e6bb0
+
+Question: |
+  Faith Hill sang the famous song My Heart Will Go On from the Soundtrack of the movie Titanic (1997).
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 1
+
+Explanation: |
+  It was Celine Dion.
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 8d3c02e9-3e18-47e2-8c71-fee6d1ff4a33
+
+Question: |
+  What do these American movies have in common: "The Running Man", "Predator", and "Batman and Robin" (1997)?
+
+Answers:
+  1: >
+    They have one and the same executive producer and director.
+  2: >
+    They have one and the same writers and director.
+  3: >
+    They have two governors in their cast.
+  4: >
+    They each set box office records on their opening day.
+
+Correct: 3
 
 Explanation: |
   None

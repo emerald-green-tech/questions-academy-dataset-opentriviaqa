@@ -4466,6 +4466,862 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 76e7c17c-1ea7-4715-b177-3b5c4d60e1f9
+
+Question: |
+  The Official Post Office of Santa Claus is situated in which city in Finland?
+
+Answers:
+  1: >
+    Helsinki
+  2: >
+    Turku
+  3: >
+    Tampere
+  4: >
+    Rovaniemi
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 33f3c5f5-e2be-4178-a9ea-cd8d4b3b8ab6
+
+Question: |
+  What is the most common religion in the Republic of Ireland?
+
+Answers:
+  1: >
+    Presbyterian
+  2: >
+    Protestant
+  3: >
+    Jewish
+  4: >
+    Catholic
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: d40a79e8-deea-4ab5-9d5d-32ce62283cec
+
+Question: |
+  Ireland is the second largest island in Europe.
+
+Answers:
+  1: >
+    True
+  2: >
+    False
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: b79d879c-15e9-4dae-b8c9-f2f67dbdaf42
+
+Question: |
+  Is English an official language of the Republic of Ireland?
+
+Answers:
+  1: >
+    Yes
+  2: >
+    No
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 8365aaed-8fcb-4804-a8e7-48185bb005a6
+
+Question: |
+  How many counties are there in the Republic of Ireland?
+
+Answers:
+  1: >
+    104
+  2: >
+    3
+  3: >
+    26
+  4: >
+    85
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 048bb0cc-c9b3-4053-b6cf-c7acd0b91ca7
+
+Question: |
+  Before the Spanish arrived, this country was home to various Pre-Inca cultures and later, to the Inca Empire. Francisco Pizarro landed on its coast in 1532.
+
+Answers:
+  1: >
+    Brazil
+  2: >
+    Bolivia
+  3: >
+    Peru
+  4: >
+    Argentina
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: c52e8367-3d14-4caa-bc67-fc854012e0e6
+
+Question: |
+  The name of this small African country means lioness mountains. Its written history begins in 1462 when Portuguese explorers first landed there.
+
+Answers:
+  1: >
+    Cote dIvoire
+  2: >
+    Uganda
+  3: >
+    Sierra Leone
+  4: >
+    Guine-Bissau
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 10135be6-cf44-4304-9ead-68483a04f183
+
+Question: |
+  In which Central European country will you find Munich (Muenchen)?
+
+Answers:
+  1: >
+    Austria
+  2: >
+    Switzerland
+  3: >
+    Germany
+  4: >
+    Poland
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 97e2511c-d843-40e2-8d7a-ed8f123cd32a
+
+Question: |
+  Where is the city of Brno located?
+
+Answers:
+  1: >
+    In Serbia
+  2: >
+    In Croatia
+  3: >
+    In Switzerland
+  4: >
+    In the Czech Republic
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: e7853e08-b883-417c-89b9-3d1f56d43792
+
+Question: |
+  Aalborg is the main city of the region of North Jutland which is located in this country.
+
+Answers:
+  1: >
+    Germany
+  2: >
+    Sweden
+  3: >
+    Norway
+  4: >
+    Denmark
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 7c5c0c29-27bb-47f0-ba66-b70751de1a90
+
+Question: |
+  In which German-speaking country will you find the city of Linz?
+
+Answers:
+  1: >
+    Germany
+  2: >
+    Austria
+  3: >
+    Liechtenstein
+  4: >
+    Switzerland
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 12252944-be0e-47d2-b0d4-d93ce4a92d00
+
+Question: |
+  In which Baltic country will you find the city of Kaunas?
+
+Answers:
+  1: >
+    Lithuania
+  2: >
+    Poland
+  3: >
+    Latvia
+  4: >
+    Estonia
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: b4d511db-64f6-48ac-9f80-a1f07c7c3ff4
+
+Question: |
+  In what country is Lviv located?
+
+Answers:
+  1: >
+    Poland
+  2: >
+    Lithuania
+  3: >
+    Hungary
+  4: >
+    Ukraine
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 527c5167-078a-4ea7-a1de-3a270efe46e8
+
+Question: |
+  In what country will you find the Adriatic town of Trieste (Trst, Triest)?
+
+Answers:
+  1: >
+    Croatia
+  2: >
+    Slovenia
+  3: >
+    Serbia
+  4: >
+    Italy
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 9fa207bd-cfa5-4016-be75-cfde43322838
+
+Question: |
+  Turku is one of the largest ports in which country?
+
+Answers:
+  1: >
+    Finland
+  2: >
+    Sweden
+  3: >
+    Turkey
+  4: >
+    Moldavia
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: eba3f57c-36c9-4819-868f-ad5665970691
+
+Question: |
+  Where is Kosice (Košice)?
+
+Answers:
+  1: >
+    In Slovenia
+  2: >
+    In Poland
+  3: >
+    In Slovakia
+  4: >
+    In Hungary
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 612ce10a-5418-42cd-b826-4995f0b12a45
+
+Question: |
+  Is Geneva (Genève) located within the EU territory?
+
+Answers:
+  1: >
+    No, it is in Switzerland which is outside of the EU
+  2: >
+    No, it is a self-governed city (like Monaco) which is outside of the EU
+  3: >
+    Yes, it is an Italian city.
+  4: >
+    Yes, it is in France
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: a36afb54-0b95-4072-9b7e-ebc537b72c5f
+
+Question: |
+  In what country will you find the city of Narvik?
+
+Answers:
+  1: >
+    Norway
+  2: >
+    Denmark
+  3: >
+    Sweden
+  4: >
+    UK
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: e71c0048-83ab-4b7b-a933-a007e62b89b4
+
+Question: |
+  Which country’s name is derived from silver?
+
+Answers:
+  1: >
+    Samoa
+  2: >
+    Argentina
+  3: >
+    Switzerland
+  4: >
+    Zimbabwe
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: cbad92ef-55f6-46da-8091-224aafbf6d49
+
+Question: |
+  What is the meaning of the name of China in the native language of the country?
+
+Answers:
+  1: >
+    Empire of Gods
+  2: >
+    Middle Kingdom
+  3: >
+    The Great Nation
+  4: >
+    Land Behind the Wall
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 6dc515c4-f90f-4b59-9637-e8da4c575d13
+
+Question: |
+  What is the origin of the name of Australia?
+
+Answers:
+  1: >
+    Austral parakeet, a parrot native to the continent
+  2: >
+    Bigger Austria (German)
+  3: >
+    Southern (Latin)
+  4: >
+    It refers to the multitude of stars that can be observed from there (astral land)
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 5368a5b1-b755-4303-9e57-de82f7be81bb
+
+Question: |
+  Which country’s name means rich harbour?
+
+Answers:
+  1: >
+    Thailand
+  2: >
+    Cape Verde
+  3: >
+    Sierra Leone
+  4: >
+    Puerto Rico
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: d6fc962c-981f-4b26-bb6c-e400466f8889
+
+Question: |
+  Belarus is a country in Eastern Europe. The name relates to Russia. What is the proper translation?
+
+Answers:
+  1: >
+    Red Russia
+  2: >
+    Lower Russia
+  3: >
+    West Russia
+  4: >
+    White Russia
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 904e181e-d980-4ebb-9c5e-f2166b09ea86
+
+Question: |
+  Which country's name can be translated as "God fights"?
+
+Answers:
+  1: >
+    Germany
+  2: >
+    Israel
+  3: >
+    Iran
+  4: >
+    Turkey
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: a096b6a6-80d9-403b-bd31-2753cfbb58ea
+
+Question: |
+  Which country has a lion in its name?
+
+Answers:
+  1: >
+    Sudan
+  2: >
+    Kiribati
+  3: >
+    Cape Verde
+  4: >
+    Sierra Leone
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 67464205-9181-4702-92cc-67c45dd53a6a
+
+Question: |
+  Many Central Asian countries' names end with *-stan*. What does the suffix mean?
+
+Answers:
+  1: >
+    Empire
+  2: >
+    Mountain
+  3: >
+    Land
+  4: >
+    Kingdom
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 57fd01b2-abfd-46e4-a6d4-7647c4027dee
+
+Question: |
+  Which country name does NOT contain a color?
+
+Answers:
+  1: >
+    Belarus
+  2: >
+    Montenegro
+  3: >
+    Sri Lanka
+  4: >
+    Cape Verde
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 6ea31e30-4a4e-4d5c-a6fb-a2231b516d00
+
+Question: |
+  What is the origin of the name of Tanzania?
+
+Answers:
+  1: >
+    It comes from Latin stanza, meaning poetry.
+  2: >
+    Tanzan, a Buddhist monk who was the legendary founder of the country
+  3: >
+    Land of the Proud in Swahili
+  4: >
+    Its a combination of TANganyika and ZANzibar, the two main parts of the country.
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 7dc457ab-22d5-4038-9997-13a043748c1e
+
+Question: |
+  Many Caribbean nations are named after a saint. Which saint country is fictional?
+
+Answers:
+  1: >
+    Saint Martin
+  2: >
+    Saint George
+  3: >
+    Saint Lucia
+  4: >
+    Saint Kitts and Nevis
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 7807fcb2-f259-44c2-8324-77c0f4bc6bef
+
+Question: |
+  Which African nation is country of the blacks?
+
+Answers:
+  1: >
+    Montenegro
+  2: >
+    Senegal
+  3: >
+    Zimbabwe
+  4: >
+    Sudan
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 2e7dc43b-d345-4f27-8500-23e5da53eea1
+
+Question: |
+  There are 7 oceans in the world.
+
+Answers:
+  1: >
+    True
+  2: >
+    False
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 03c811a0-4a8a-469c-8027-b9f451596cb1
 
 Question: |
@@ -4616,6 +5472,166 @@ Answers:
     Mexica
   4: >
     Spain
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 41cd836f-d73a-4736-aea5-403bf15eda13
+
+Question: |
+  The Great Lakes are located in South America.
+
+Answers:
+  1: >
+    True
+  2: >
+    False
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: f3df30a2-2709-4f1b-9d77-45366e3bcdb0
+
+Question: |
+  How many continents are there?
+
+Answers:
+  1: >
+    5
+  2: >
+    8
+  3: >
+    7
+  4: >
+    6
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: db445c55-59eb-4ffb-af83-12a02e055bb3
+
+Question: |
+  On what continent is Mexico?
+
+Answers:
+  1: >
+    Asia
+  2: >
+    Russia
+  3: >
+    North America
+  4: >
+    South America
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: e3604e0c-0253-49c5-9145-2cf767920682
+
+Question: |
+  Name the mountain chain that runs through British Columbia all the way down to New Mexico.
+
+Answers:
+  1: >
+    Blue Ridge
+  2: >
+    Appalachian
+  3: >
+    Rocky Mountains
+  4: >
+    Himalayas
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 88945ec6-6de5-45af-a949-c6d313d9a57b
+
+Question: |
+  Africa is located east of North America.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: be614ae0-258f-431a-af74-9e2a9c6fb15f
+
+Question: |
+  Which of the following is not a real ocean?
+
+Answers:
+  1: >
+    Atlantic
+  2: >
+    Red
+  3: >
+    Pacific
+  4: >
+    Indian
 
 Correct: 2
 

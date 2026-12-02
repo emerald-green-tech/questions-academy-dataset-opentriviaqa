@@ -13538,6 +13538,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 832474b9-a753-4964-ade7-b57f30a6833f
+
+Question: |
+  The story in which Santa Claus Rudolph the Red-Nosed Reindeer was first mentioned, was written in which year?
+
+Answers:
+  1: >
+    1878
+  2: >
+    1939
+  3: >
+    1987
+  4: >
+    1993
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 83ddf2d6-2b37-485c-ae6c-6df3b14a69f6
 
 Question: |
@@ -13554,6 +13582,34 @@ Answers:
     Midnight in the Garden of Good and Evil
 
 Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 4f9a2686-0731-467a-bc31-527359f6e511
+
+Question: |
+  Which of these authors was not born in California?
+
+Answers:
+  1: >
+    Robert Frost
+  2: >
+    John Steinbeck
+  3: >
+    Mark Twain
+  4: >
+    Jack London
+
+Correct: 3
 
 Explanation: |
   None

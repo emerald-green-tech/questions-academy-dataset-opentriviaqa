@@ -147386,6 +147386,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: ab2e73d1-ef47-4f15-8a7b-90f4ec949efc
+
+Question: |
+  In which US city was the children's show Mr. Roger's Neighbourhood produced?
+
+Answers:
+  1: >
+    Pittsburgh
+  2: >
+    Burbank
+  3: >
+    Boston
+  4: >
+    Chicago
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 613d909d-4a9e-4f18-827f-7b039809dd6c
 
 Question: |

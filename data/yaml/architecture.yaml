@@ -402,6 +402,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 3448c06e-3783-42e2-95fe-047c288fb19d
+
+Question: |
+  Which American building was the world's first building to have air conditioning installed for comfort?
+
+Answers:
+  1: >
+    The Chicago Stock Exchange
+  2: >
+    Madison Square Garden
+  3: >
+    The Smithsonian Institute
+  4: >
+    The New York Stock Exchange
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: f818cb9e-3cd2-4e7c-bfbd-61d87f88fa23
 
 Question: |

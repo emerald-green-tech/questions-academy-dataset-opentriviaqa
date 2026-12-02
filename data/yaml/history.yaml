@@ -11120,6 +11120,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: f48bc2c1-b8fc-4bcc-8e21-14e50292a1e2
+
+Question: |
+  Alphonse Gabriel Capone, a.k.a. Al Capone, was a real American criminal who inspired many movie and book characters. How did the real Al Capone die?
+
+Answers:
+  1: >
+    Cardiac arrest
+  2: >
+    From stroke
+  3: >
+    He was shot.
+  4: >
+    He was sentenced to death.
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: eb7c402c-bca1-4c5b-8fa1-26f671af0eaa
 
 Question: |
@@ -12552,6 +12580,258 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 911a5358-e2bd-4f89-b3c5-bfad25fbb1e5
+
+Question: |
+  What were the two leading city-states of Ancient Greece?
+
+Answers:
+  1: >
+    Piraeus and Corinth
+  2: >
+    Corinth and Sparta
+  3: >
+    Athens and Sparta
+  4: >
+    Mycenae and Athens
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: eec36cf0-02cf-42c1-acfd-8da8b0c717bc
+
+Question: |
+  Which empire was the historical enemy of Ancient Greece?
+
+Answers:
+  1: >
+    Troy
+  2: >
+    Turkey
+  3: >
+    Persia
+  4: >
+    Rome
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 4cec64a6-4df2-4056-af1f-77c8fb570f28
+
+Question: |
+  How did Socrates die?
+
+Answers:
+  1: >
+    He died of old age.
+  2: >
+    He was exiled to Ithaca.
+  3: >
+    He was killed during the war.
+  4: >
+    He was poisoned.
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 35dc9fdb-224a-4c43-be25-9f38dd8fc99a
+
+Question: |
+  What did Pericles call the School of Hellas?
+
+Answers:
+  1: >
+    Sparta
+  2: >
+    the Lyceum
+  3: >
+    Athens
+  4: >
+    Plato's Academy
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: dc26475a-edfa-40e7-9c2a-a33b57415c13
+
+Question: |
+  When did the Irish Civil War end?
+
+Answers:
+  1: >
+    There was no Civil War.
+  2: >
+    1824
+  3: >
+    1965
+  4: >
+    1923
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: ac44e0ff-5180-4737-85f9-760530a1598f
+
+Question: |
+  About how long has the island of Ireland been inhabited?
+
+Answers:
+  1: >
+    about 9,000 years
+  2: >
+    All of these
+  3: >
+    about 90 centuries
+  4: >
+    about 900 decades
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: d620234d-b531-4086-a052-220788590f21
+
+Question: |
+  In the year 1620, this ship carried 102 Pilgrims from Plymouth, England to the shores of North America.
+
+Answers:
+  1: >
+    Pinta
+  2: >
+    Mayflower
+  3: >
+    Nina
+  4: >
+    Santa Maria
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 4440af60-f5be-4322-b3f7-662de6237967
+
+Question: |
+  Тhe first Thanksgiving celebration is said to have taken place in the autumn of 1619 in this US state.
+
+Answers:
+  1: >
+    Florida
+  2: >
+    Texas
+  3: >
+    Mississippi
+  4: >
+    Virginia
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 4af76327-9445-40d8-9f81-831006bf60bb
+
+Question: |
+  The Crusades were military campaigns, originally meant to free Jerusalem (the Holy Land) from the Muslims. Although the crusaders seemed to be men of valor, the Eastern Orthodox Church considered their journeys as attacks of the West. This was the name of the Pope who called for the First Crusade in 1095.
+
+Answers:
+  1: >
+    Pope Urban II
+  2: >
+    Pope John XII
+  3: >
+    Pope Benedict VII
+  4: >
+    Pope Leo IX
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: e3d060d7-9ef2-49fa-8d08-7a7e48dacdbb
 
 Question: |
@@ -12566,6 +12846,322 @@ Answers:
     10 April 1912
   4: >
     12 May 1913
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: abfe50f3-e9bc-4be2-9df7-30f2e1b5f178
+
+Question: |
+  After the ship departed from Southampton, it stopped at Cherbourg, France and Queenstown, Ireland, to disembark and board some additional passengers. Then, it continued its voyage with over 1,300 passengers on-board, who were segregated in this many class sections.
+
+Answers:
+  1: >
+    Two
+  2: >
+    Three
+  3: >
+    Five
+  4: >
+    Four
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 41d6cb9b-756a-4492-acfc-05c49c63ff86
+
+Question: |
+  On the fatal day of the disaster, the Titanic received many iceberg warnings. The last one was received at 9:40 PM from this ship.
+
+Answers:
+  1: >
+    Amerika
+  2: >
+    Caronia
+  3: >
+    Mesaba
+  4: >
+    Baltic
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: d988b72f-c1a6-40e5-841b-a00bf25236c4
+
+Question: |
+  The White Star Lines managing director, who also came up with the idea of building ship, was on-board the Titanic (this is true). However, the ships builder didn't board the ship, because he was afraid of sailing.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: cca9c76c-5e3c-46ee-87af-69df4a9d550b
+
+Question: |
+  At 11:40 PM, the fatal iceberg was spotted by the lookouts - Fredrick Fleet and Reginald Lee, and the bridge was warned. An abrupt turn to port (left) and full speed astern were the orders of First Officer Murdoch, but the collision was still inevitable. How did the iceberg collide with Titanic?
+
+Answers:
+  1: >
+    It brushed its right side
+  2: >
+    It brushed its left side
+  3: >
+    It hit the ships right side directly
+  4: >
+    It hit the ships head directly
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 323714cb-1668-4416-b642-85250f4fb0e4
+
+Question: |
+  After it became clear that the Titanic could not stay afloat, safety measures to save the crew and the passengers were taken. At 12:40 AM the first lifeboat, boat 7, was lowered. How many of these boats did Titanic have?
+
+Answers:
+  1: >
+    20
+  2: >
+    30
+  3: >
+    40
+  4: >
+    60
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 3e523a60-38e4-449f-9818-63d75a004a07
+
+Question: |
+  The Titanic broke into two sections and by 2:20 AM they had both sunk into the ocean. About two hours later, this ship arrived and began rescuing the survivors.
+
+Answers:
+  1: >
+    Carpathia
+  2: >
+    Mesaba
+  3: >
+    MacKay-Bennett
+  4: >
+    Caronia
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: b20ae290-ab61-4c71-bcf5-9d0a664595fe
+
+Question: |
+  Prior to Titanic's fatal incident, the distress signal SOS had never been used.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: d532faba-3772-4b23-973b-1f43e826999b
+
+Question: |
+  When on 1 September, 1985 the wreck of the Titanic was discovered by a team of scientists, it became clear that the two sections had sunk one on top of the other.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: c3b0e999-4cab-4a49-b6f9-2ba1075945b8
+
+Question: |
+  Who was the first United States President to decorate an official White House Christmas tree?
+
+Answers:
+  1: >
+    Franklin Pierce
+  2: >
+    Abraham Lincoln
+  3: >
+    John F. Kennedy
+  4: >
+    Millard Fillmore
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: cbc62713-9b00-499d-b77f-58f593f6d0e5
+
+Question: |
+  Christopher Columbus is credited with discovering America. His ship the Mayflower actually made 12 trips back and forth across the Atlantic.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 4337816b-269e-41a4-b777-981f5f851e98
+
+Question: |
+  Both Frederick Cook and Robert Peary are credited with discovering the North Pole.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 0a94cb7b-6b12-4763-9d15-4eaec0cac7b6
+
+Question: |
+  The key to the notorious prison in France, the Bastille, is in the USA. Where is it kept?
+
+Answers:
+  1: >
+    in the Smithsonian Institute
+  2: >
+    in the White House
+  3: >
+    in George Washington's home
+  4: >
+    in Monticello
 
 Correct: 3
 
@@ -12608,6 +13204,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 2f9f6a4a-3fcd-4238-82cd-f716669e79b7
+
+Question: |
+  This Nobel peace prize winner went from Governor of New Jersey to the President of the USA.
+
+Answers:
+  1: >
+    Woodrow Wilson
+  2: >
+    William McKinley
+  3: >
+    Calvin Coolidge
+  4: >
+    Teddy Roosevelt
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: c8a74590-78ed-40c8-8947-be49795dc384
 
 Question: |
@@ -12624,6 +13248,34 @@ Answers:
     James Garfield
 
 Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 3b715d19-93fc-47b0-b788-451173d0691e
+
+Question: |
+  New Jersey was settled first by this nation in the early 1630s.
+
+Answers:
+  1: >
+    Spain
+  2: >
+    England
+  3: >
+    Portugal
+  4: >
+    Netherlands
+
+Correct: 4
 
 Explanation: |
   None

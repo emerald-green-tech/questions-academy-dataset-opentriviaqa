@@ -18148,6 +18148,118 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: d52f4720-3dc9-4a91-bc52-5e18ea016be3
+
+Question: |
+  Turducken is sometimes served in place of the Thanksgiving turkey. Do you know what it is?
+
+Answers:
+  1: >
+    A pig stuffed with vegetables
+  2: >
+    White cabbage fermented by Lactobacillus bacteria
+  3: >
+    A deep fried turkey
+  4: >
+    A turkey stuffed with a duck stuffed with a chicken
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 9862db34-7986-43c2-bd23-b1be6f618b93
+
+Question: |
+  It is obvious that vegetarians and vegans don't eat turkey on Thanksgiving day. This meal is a meatless imitation of turkey.
+
+Answers:
+  1: >
+    Hiyayakko
+  2: >
+    Tofurkey
+  3: >
+    Andouille
+  4: >
+    Sauerkraut
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 0fe0860f-6c36-42a4-9f1c-8b572dce7821
+
+Question: |
+  The roasted turkey is a traditional meal on Thanksgiving Day in the US and Canada. It is also a traditional meal on this holiday in the United Kingdom.
+
+Answers:
+  1: >
+    Good Friday
+  2: >
+    Christmas
+  3: >
+    Commonwealth Day
+  4: >
+    Easter
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 6ff54c4e-235c-4b1d-9762-d37f5b631590
+
+Question: |
+  Which of these was a traditional Christmas dinner in early England?
+
+Answers:
+  1: >
+    Shepherds pie
+  2: >
+    Stuffed turkey
+  3: >
+    Pig head
+  4: >
+    Fried fish
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: da5b0a34-f2b3-4431-abd9-05b74ec7fa5a
 
 Question: |

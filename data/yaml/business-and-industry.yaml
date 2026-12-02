@@ -3402,6 +3402,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: deb4cbcc-52da-4c4c-95a3-496b08faf589
+
+Question: |
+  The Titanic was the second of a trio of giant liners, designed to dominate the transatlantic travel business. It was owned by the White Star Line. Where was the Titanic built?
+
+Answers:
+  1: >
+    Netherlands
+  2: >
+    Ireland
+  3: >
+    Poland
+  4: >
+    Finland
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: daa3f3b9-0806-4e21-9393-6c46d11bdad8
 
 Question: |
@@ -3414,6 +3442,118 @@ Answers:
     True
 
 Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 11859ac8-8067-4c38-9abd-ec48dbf9c270
+
+Question: |
+  Which of these is the biggest retail wine store in the USA?
+
+Answers:
+  1: >
+    Gallo Wine Store of California
+  2: >
+    Costco of New York
+  3: >
+    The New Yorker Wine and Liquor Pavilion
+  4: >
+    Sam's Wine and Spirits of Chicago
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 2df38b3e-8825-435a-a9ef-cd0ff597ee3e
+
+Question: |
+  Which event happened for the first time on 3 April 1973 on Lexington Avenue in New York City?
+
+Answers:
+  1: >
+    The first commercial sale of a microwave oven was done.
+  2: >
+    The first anabolic steroid was formed.
+  3: >
+    The first cell phone call was made.
+  4: >
+    The first tablet computer was sold.
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 4d682de3-c536-4f6c-891f-7962d9664832
+
+Question: |
+  Who won the Orteig Prize in 1927?
+
+Answers:
+  1: >
+    Albert Einstein
+  2: >
+    Charles Lindbergh
+  3: >
+    Ross Perot
+  4: >
+    Bill Gates
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 3e9b7448-3a6d-4299-91a1-c78556dca1a0
+
+Question: |
+  Which one of the following was not invented in New Jersey?
+
+Answers:
+  1: >
+    The Solid Body Electric Guitar
+  2: >
+    Condensed soup
+  3: >
+    The Sewing Machine
+  4: >
+    Cranberry Sauce
+
+Correct: 3
 
 Explanation: |
   None

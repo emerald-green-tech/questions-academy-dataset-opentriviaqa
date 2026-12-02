@@ -1686,6 +1686,146 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 265d3fee-6102-452a-9c21-707be39134b4
+
+Question: |
+  The Irish are considered lucky because Ireland has none of what creature?
+
+Answers:
+  1: >
+    snails
+  2: >
+    mice
+  3: >
+    snakes
+  4: >
+    geese
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 74fd0993-466a-4611-beee-228895893b63
+
+Question: |
+  You wouldn't want to be a bride in this country - the honey moon lasts three months and according to custom, the bride covers all expenses.
+
+Answers:
+  1: >
+    Morocco
+  2: >
+    Algeria
+  3: >
+    Thailand
+  4: >
+    India
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 28853ab8-d489-482b-8249-b44942eab904
+
+Question: |
+  This peculiar tradition takes place in Spain. Right at the peak of the tomato season a wild tomato battle develops as people pelt each other with ripe tomatoes. Rivers of tomato sauce run down the streets.
+
+Answers:
+  1: >
+    The Bull Running
+  2: >
+    La Tomatina
+  3: >
+    Cinco De Mayo
+  4: >
+    El Perro
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 91ab921a-cd4f-4584-b60d-8f256c5fc0b6
+
+Question: |
+  Sending these items for Christmas is considered bad manners in Japan.
+
+Answers:
+  1: >
+    Party invitations
+  2: >
+    Red Christmas cards
+  3: >
+    Greetings
+  4: >
+    Presents
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 8b58661c-f614-4604-904a-c19b13ceb971
+
+Question: |
+  It is customary in this country to put an artificial spider and a web on the Christmas tree.
+
+Answers:
+  1: >
+    Ukraine
+  2: >
+    Bulgaria
+  3: >
+    Iran
+  4: >
+    Russia
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: da175213-dfe2-4f7a-8ee2-fae21fb60ec4
 
 Question: |
@@ -1730,6 +1870,342 @@ Answers:
     A man falls
 
 Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 5146f930-7d8e-469a-9d4a-a7c933e150b0
+
+Question: |
+  According to tradition, passengers of the train passing over the Jamuna river in India, should give tribute to the river by throwing this in it.
+
+Answers:
+  1: >
+    A shoe
+  2: >
+    A silver ring
+  3: >
+    Coins
+  4: >
+    A piece of their clothing
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 88b4240c-4377-4cd8-aa26-aa443cc4bf19
+
+Question: |
+  Folk hero Santa Claus is a variant of a European folk tale based on the historical figure of Saint Nicholas, who lived on the territory of what present-day country?
+
+Answers:
+  1: >
+    England
+  2: >
+    Turkey
+  3: >
+    Germany
+  4: >
+    Netherlands
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: a82af826-12ed-4921-9a0b-f7b0730d5af9
+
+Question: |
+  According to the myth, what do the children on Santas bad list often receive, instead of presents?
+
+Answers:
+  1: >
+    A book with proverbs and morals
+  2: >
+    A box of rocks
+  3: >
+    A piece of coal
+  4: >
+    Rotten fruit
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: a09f818a-dd26-4323-b453-f1924e11c4b9
+
+Question: |
+  In what major European city was the first commercial Christmas card introduced?
+
+Answers:
+  1: >
+    Copenhagen, Denmark
+  2: >
+    Zurich, Switzerland
+  3: >
+    London, United Kingdom
+  4: >
+    Berlin, Germany
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 2b3d50a6-1c38-4bf6-a165-a446db837846
+
+Question: |
+  At Christmas, Christians in the tropical areas of this country decorate banana or mango trees .
+
+Answers:
+  1: >
+    Chile
+  2: >
+    India
+  3: >
+    Iraq
+  4: >
+    Japan
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 15615153-9d5e-4170-bc02-dff759086584
+
+Question: |
+  This country's Christmas tree decorations traditionally include an artificial spider web.
+
+Answers:
+  1: >
+    Romania
+  2: >
+    Ukraine
+  3: >
+    Portugal
+  4: >
+    Estonia
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 54b4692e-00ff-47dd-8af9-9e368ad21e04
+
+Question: |
+  In which of of the following countries, Christmas presents are brought by a kindly witch and not by Santa?
+
+Answers:
+  1: >
+    Japan
+  2: >
+    Italy
+  3: >
+    Bulgaria
+  4: >
+    Russia
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: c5ab0bec-32ee-41d3-bca3-a313e33f21ee
+
+Question: |
+  Where does the earliest evidence of Christmas celebrations come from?
+
+Answers:
+  1: >
+    Rome
+  2: >
+    Jerusalem
+  3: >
+    Mesopotamia
+  4: >
+    Egypt
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: da6f56bb-05c5-423a-866f-4d827760ba3d
+
+Question: |
+  Christmas, a Christian holiday celebrated all over the world, is known under what name in the Netherlands?
+
+Answers:
+  1: >
+    Dies Natalis
+  2: >
+    Noël
+  3: >
+    Kerstmis
+  4: >
+    Weihnachtsfest
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 8345ab26-888d-42fb-b4af-1e2bc13bd5b1
+
+Question: |
+  The myth of Santa Claus was inspired by the story of which real person?
+
+Answers:
+  1: >
+    Saint Louis
+  2: >
+    Saint Nicholas
+  3: >
+    Saint Joseph
+  4: >
+    Saint Paul
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 1cb30ddb-0de0-42c6-8800-de9c5cac1a6c
+
+Question: |
+  Which of Santa Claus's nine flying reindeer is known as The Red-Nosed Reindeer?
+
+Answers:
+  1: >
+    Rudolf
+  2: >
+    Cupid
+  3: >
+    Comet
+  4: >
+    Blitzen
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 0259c54a-3fc1-4767-be4c-04c9799ed3b1
+
+Question: |
+  The tradition of the Christmas tree, which can be traced back to the 16th century, comes from which country?
+
+Answers:
+  1: >
+    France
+  2: >
+    Russia
+  3: >
+    Germany
+  4: >
+    Romania
+
+Correct: 3
 
 Explanation: |
   None

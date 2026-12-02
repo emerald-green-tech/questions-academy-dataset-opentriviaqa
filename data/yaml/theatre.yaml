@@ -618,6 +618,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 9fbb095d-4b4f-47fe-a15e-61de44c174ac
+
+Question: |
+  The song, Have Yourself a Merry Little Christmas was introduced in which Broadway musical?
+
+Answers:
+  1: >
+    The Barkleys of Broadway
+  2: >
+    West Side Story
+  3: >
+    Meet Me in St. Louis
+  4: >
+    The sound of Music
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 110bd4ac-c251-4fab-a97b-4cbceb5e4fd7
 
 Question: |

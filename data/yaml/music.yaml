@@ -155520,6 +155520,174 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 22e6bc5f-f564-4e38-992f-d11588582374
+
+Question: |
+  Which of the following is a popular Christmas song?
+
+Answers:
+  1: >
+    Jingle Bells
+  2: >
+    All of these
+  3: >
+    O Tannenbaum
+  4: >
+    We Wish You A Merry Christmas
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 2dacc978-9ef2-41c3-ba5b-fa0007a086fc
+
+Question: |
+  The original version of the popular Christmas song *Silent night* was in what language?
+
+Answers:
+  1: >
+    German
+  2: >
+    French
+  3: >
+    Swedish
+  4: >
+    Dutch
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: de8db418-8a0a-46d4-a258-0bee79d3ad1e
+
+Question: |
+  Composed in 1857 by James Pierpont, this is the original name of the popular Christmas song, Jingle Bells.
+
+Answers:
+  1: >
+    Oer the Hills
+  2: >
+    Dashing Through the Snow
+  3: >
+    A Sleighing Song
+  4: >
+    One-Horse Open Sleigh
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 6928505c-59f8-439c-8e2c-7fbc80b2afe1
+
+Question: |
+  Which of the following songs is not a Christmas carol?
+
+Answers:
+  1: >
+    O Tannenbaum
+  2: >
+    Deck The Halls
+  3: >
+    Winter Wonderland
+  4: >
+    Modest Maid
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: e956c870-19e4-4814-832c-fc644e1c2c5f
+
+Question: |
+  This famous singer from Hoboken became Chairman of the Board.
+
+Answers:
+  1: >
+    Dean Martin
+  2: >
+    Johnny Ray
+  3: >
+    Jimmy Rosselli
+  4: >
+    Frank Sinatra
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 955bc679-821c-43e6-a2c0-cf78a0c12697
+
+Question: |
+  Which one of these singers was not born in New Jersey?
+
+Answers:
+  1: >
+    Bruce Springsteen
+  2: >
+    Alice Cooper
+  3: >
+    Jon Bon Jovi
+  4: >
+    Dionne Warwick
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 7c869887-0468-4f09-88e6-4323a1b98ca6
 
 Question: |
