@@ -82,6 +82,194 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: dd95a701-2f16-4ea4-ae2e-c7d9d397432c
+
+Question: |
+  Which are the colors of Purdue University?
+
+Answers:
+  1: >
+    Green and brown
+  2: >
+    Old gold and black
+  3: >
+    Blue and silver
+  4: >
+    Red and yellow
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 85584163-9612-43d9-8590-7179d1b5184d
+
+Question: |
+  Boston University is the largest private university in the U.S.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: a46de7cf-1831-44fa-b08f-711785caa72d
+
+Question: |
+  Harvard University was the most highly selective college/university in the U.S. in 2004.
+
+Answers:
+  1: >
+    True
+  2: >
+    False
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 4e67644f-3952-4232-9e0d-5eb79a5affb8
+
+Question: |
+  Which university is prominent for its botanical garden, which is one of the biggest in the U.S.?
+
+Answers:
+  1: >
+    University of California, Berkeley
+  2: >
+    S.U.N.Y. Brockport
+  3: >
+    Miami University
+  4: >
+    Fordham University
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 0db89e13-9b25-4ae3-a4e5-bca503cb008e
+
+Question: |
+  Which college/university is the first to own a dinosaur egg?
+
+Answers:
+  1: >
+    Claremont Mc Kenna College
+  2: >
+    Brown University
+  3: >
+    Colgate University
+  4: >
+    Princeton University
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 83da0998-1116-423c-a85b-46bc22989393
+
+Question: |
+  What is true about University of Pennsylvania, Cornell University and Brown University?
+
+Answers:
+  1: >
+    They all admit about 55% of their applicants
+  2: >
+    They all have filials in both Asia and Europe
+  3: >
+    They are all in one and the same state
+  4: >
+    They are all members of the Ivy League
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 6538cb5f-7f35-46f3-9417-bbe78b08db52
+
+Question: |
+  Which of these schools is not famous for its Medicine Department?
+
+Answers:
+  1: >
+    University of Pennsylvania
+  2: >
+    Rochester Institute of Technology
+  3: >
+    Johns Hopkins University
+  4: >
+    Tufts University
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 590a8a81-c614-4f2c-a412-a1650ee7e0c4
 
 Question: |

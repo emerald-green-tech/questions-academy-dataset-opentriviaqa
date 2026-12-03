@@ -1366,6 +1366,146 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: cf295019-8e98-4ac3-871b-eabb3894ec27
+
+Question: |
+  This word means shelter. In England and Scotland, these are usually free for use by anyone, found in remote mountain areas.
+
+Answers:
+  1: >
+    County
+  2: >
+    Barracks
+  3: >
+    Bothy
+  4: >
+    Camper
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: ec67d90e-c1d8-400a-9864-6ee02da04b44
+
+Question: |
+  This is a traditional Japanese inn dating back to the 17th century, nowadays often situated along highways.
+
+Answers:
+  1: >
+    Washi
+  2: >
+    Ryokan
+  3: >
+    Tatami
+  4: >
+    Yokata
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 437ac4f9-97a8-472e-a7cd-80a17664a83f
+
+Question: |
+  What is the word for the snow houses traditionally constructed in the northern hemisphere?
+
+Answers:
+  1: >
+    Igloo
+  2: >
+    Gasthaus
+  3: >
+    Trailer
+  4: >
+    Bothy
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 3d7d0000-aa3e-43c7-b240-96e5d0cc0b2f
+
+Question: |
+  What is the word for the portable dwelling structure used by nomads during their constant travels in Central Asia?
+
+Answers:
+  1: >
+    Yurt
+  2: >
+    Minshuku
+  3: >
+    Tipi
+  4: >
+    Tent
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: df36c37e-97a5-456f-b386-49b5789f8d65
+
+Question: |
+  What word is used for hotels along highways which became popular in the early twentieth century?
+
+Answers:
+  1: >
+    Hiretel
+  2: >
+    Cabin
+  3: >
+    Kotel
+  4: >
+    Motel
+
+Correct: 4
+
+Explanation: |
+  Short for Motorist Hotel.
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 3814af00-adf5-4ec9-a992-95f3aeccc6c7
 
 Question: |

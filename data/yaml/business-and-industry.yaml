@@ -3566,6 +3566,230 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: ab623775-89b6-4154-9052-eefc9e356238
+
+Question: |
+  McDonalds is named after its founders. Burger King is self-explanatory. Do you know what KFC stands for?
+
+Answers:
+  1: >
+    Kenneth Fitzgerald Carrington (the founder)
+  2: >
+    Kentucky Fried Chicken
+  3: >
+    Keller, Ferguson, Colins (the founders)
+  4: >
+    Kansas, Fort Cheenook (the place where it was established)
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 5e04be79-7d57-4889-96e0-7ef68b07e193
+
+Question: |
+  While surfing the Internet you may be using Cisco networking equipment without even knowing it. But do you know the origin of the name Cisco?
+
+Answers:
+  1: >
+    The founders where from Colorado, Indiana, South Carolina and Oregon
+  2: >
+    It was named for San FranCISCO
+  3: >
+    The founders were named Alain CISse and Erwin COfalka
+  4: >
+    It stands for Communication and Information Systems COrporation
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: e80c0bff-c26c-4760-827f-227abf531782
+
+Question: |
+  What is the origin of the name 3M, the company that makes almost everything?
+
+Answers:
+  1: >
+    Minnesota Mining and Manufacturing
+  2: >
+    McGonagle, McKnight, McNemey were the founders
+  3: >
+    Me and My Mom (the company was established by a mother and son duo)
+  4: >
+    Machines, Materials and Mobiles
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: c6a49b72-e5c2-4c91-897c-8fba88f7bfaf
+
+Question: |
+  Google is not just a search engine. It is a multinational company. What is the origin of the name?
+
+Answers:
+  1: >
+    To google means to do research, to obtain information.
+  2: >
+    Goo glen is a suburb of Palo Alto, where the company is located.
+  3: >
+    Gogol is village in Russia, where one of the founders was born.
+  4: >
+    It's a misspelling of googol - a number written as 1 followed by one-hundred zeros.
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: abdda3e7-caaf-4f44-9065-1a7a78e7624e
+
+Question: |
+  Iona is a small island from which Christianity was spread to Scotland and northern England. The island gave name to a company. What does Iona make?
+
+Answers:
+  1: >
+    Electronical translation devices
+  2: >
+    It's a Christian printing house
+  3: >
+    Trekking shoes
+  4: >
+    Integration software
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 31774afa-ab75-401a-afce-24f25977b28a
+
+Question: |
+  Lufthansa is a German air carrier. What is the meaning of the name?
+
+Answers:
+  1: >
+    It means German Airlines.
+  2: >
+    Luft = air; Hanse = guild (or union.)
+  3: >
+    It used to be named Luftwaffe, but after the WW II it was changed to erase war associations.
+  4: >
+    The founders were Gustav LUFTig and HANS von Junkers.
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 91267b7e-6ecc-4164-8910-a2bee7bb685e
+
+Question: |
+  AXA is a French insurance group. What does the name mean?
+
+Answers:
+  1: >
+    Nothing! It was chosen deliberately as AXA is not a word in any known language and is easy to pronounce.
+  2: >
+    Axa was a Belgian comic book hero who had many accidents, but always came out safe.
+  3: >
+    Antoine Xavier Ancienne was the founder.
+  4: >
+    It comes from Latin word laxo, meaning to liberate or to relieve.
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 2c4ba9f0-4d5d-4161-a2e8-b8e116e42316
+
+Question: |
+  What is the origin of the name FIAT?
+
+Answers:
+  1: >
+    Abbreviation of Fabbrica Italiana Automobili Torino
+  2: >
+    Fiat in Latin means let it be.
+  3: >
+    Enzo FIATtori was the founder.
+  4: >
+    Trattieni il fiato means to hold your breath in Italian - a reference to the beauty of the first model.
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 8e3b19d9-7ffd-4b87-87c5-8115c437b5f3
 
 Question: |

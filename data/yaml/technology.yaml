@@ -154,6 +154,118 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: d8d983b6-42ff-4b1e-8ca2-225c005633ac
+
+Question: |
+  Nokia is widely known for their mobile phones. What does Nokia mean?
+
+Answers:
+  1: >
+    The first mobile phones were made by Kia, so NoKia was meant to hurt the market pioneer.
+  2: >
+    It doesn't have any meaning, just sounds good.
+  3: >
+    It means mobile in Swedish.
+  4: >
+    It's a name of a town in Finland where the company used to have HQ.
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 6507a940-504b-4837-8586-4b8d33d1070b
+
+Question: |
+  IBM is a computer hardware and software giant. What does its name stand for?
+
+Answers:
+  1: >
+    International Business Machines
+  2: >
+    Information Brokering Media
+  3: >
+    Idaho Brewage Mogul
+  4: >
+    Informatio Bene Mentis (Latin, loosely: (new) concepts are good for the intellect)
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 88476b56-99be-4df6-bad1-914119f3b9cd
+
+Question: |
+  Which Far East company name can be translated as three stars?
+
+Answers:
+  1: >
+    Sony
+  2: >
+    Samsung
+  3: >
+    Daewoo
+  4: >
+    Mitsubishi
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 27d2b056-6f8d-4c3d-828b-6d79e1613ee3
+
+Question: |
+  You probably have heard of software and hardware. Can you tell what Compuware makes?
+
+Answers:
+  1: >
+    High-end computers
+  2: >
+    High-tech components for aircraft
+  3: >
+    Software that ease the life of IT managers and practitioners
+  4: >
+    Hand-held devices
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: a5867fb2-4082-43d1-babb-e59ac222a4e3
 
 Question: |

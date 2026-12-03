@@ -1590,6 +1590,142 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: d98f9c71-4964-4f86-a970-615f1c65d25b
+
+Question: |
+  The White House is the home of the US head of government.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 740e2e17-b559-4cb3-9241-cc541f48d9ad
+
+Question: |
+  Just one of these states has a minimum driving age of exactly sixteen.
+
+Answers:
+  1: >
+    South Dakota
+  2: >
+    Montana
+  3: >
+    Connecticut
+  4: >
+    Texas
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: c37753cc-d96c-42bc-8570-ddc34ff73d37
+
+Question: |
+  Parking is not allowed in one of these cases.
+
+Answers:
+  1: >
+    In front of a driveway.
+  2: >
+    Parking is not allowed in any of these cases.
+  3: >
+    Within 20 feet (6 m) of a crosswalk at an intersection.
+  4: >
+    Along a curb that has been cut down, lowered or constructed for access to the sidewalk.
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: d292bc8f-57b2-4d3b-bb09-4f22af5a4e77
+
+Question: |
+  When a school bus is stopped and its red lights are flashing (or stop signs are extended), it means this.
+
+Answers:
+  1: >
+    You may pass if no children are on the road.
+  2: >
+    You may pass if you are facing the front of the bus.
+  3: >
+    You may pass if it is on the other side of a divided highway.
+  4: >
+    You may not pass.
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 9480d2ce-eadf-4b8d-895b-c18cb90d3303
+
+Question: |
+  On a New York State highway where there is no posted speed limit, the fastest speed at which you may legally drive is this.
+
+Answers:
+  1: >
+    50 mph
+  2: >
+    60 mph
+  3: >
+    65 mph
+  4: >
+    55 mph
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 5490aecd-18c9-45ed-8715-782acb314207
 
 Question: |
@@ -1604,6 +1740,246 @@ Answers:
     Obey the same traffic laws.
   4: >
     Report accidents resulting in serious injury.
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: b2f87489-72b5-4247-bc4a-816e5a91df7c
+
+Question: |
+  In the USA Conservatives are more likely to want gun control than Liberals.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 7d3deb06-2a0d-4a2e-9305-908b6075416f
+
+Question: |
+  Conservatives in the USA are more likely to favor prayer in school than Liberals.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 7d94e336-8e2b-4dcb-a1e6-896d82847639
+
+Question: |
+  Liberals in the USA are more concerned about Internet porn distribution than Conservatives.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 739e76b7-6024-4543-8a9a-febcc7f87eb8
+
+Question: |
+  Conservatives in the USA are pro-choice when it comes to the abortion issue.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 760279c8-3968-4f47-863d-d182fe4cb3c9
+
+Question: |
+  Liberals are likely to spend more money on the military than Conservatives.
+
+Answers:
+  1: >
+    True
+  2: >
+    False
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 125028d8-bf4d-48a0-bda3-d39b7fb8a9e1
+
+Question: |
+  In the USA, Liberals favor welfare initiatives, such as aid to families with dependent children.
+
+Answers:
+  1: >
+    True
+  2: >
+    False
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: c8324625-7ec5-4735-98d3-c137dbe03242
+
+Question: |
+  Liberals in the USA are more likely to spend money on education than Conservatives.
+
+Answers:
+  1: >
+    True
+  2: >
+    False
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 9b5df1c7-c0f6-4aa1-a6d3-bd8d85517049
+
+Question: |
+  Conservatives in the USA believe that local problems, which are common to all states, should be solved at the national level.
+
+Answers:
+  1: >
+    True
+  2: >
+    False
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 8e0b8114-8b29-4938-b640-b4dda470d574
+
+Question: |
+  Conservatives in the USA are more likely to pass a law cutting taxes to the wealthy than Liberals.
+
+Answers:
+  1: >
+    True
+  2: >
+    False
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: dc710644-7a8c-4c70-9baa-0ea0938f5ea7
+
+Question: |
+  In the USA, Conservatives favor school vouchers.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
 
 Correct: 2
 

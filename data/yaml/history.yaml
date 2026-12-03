@@ -13288,6 +13288,62 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: cd369b54-0d35-4ac0-a42c-501fa4b7718c
+
+Question: |
+  Which country used to rule vast areas from South America through Africa to East Asia?
+
+Answers:
+  1: >
+    Poland
+  2: >
+    Portugal
+  3: >
+    Peru
+  4: >
+    Panama
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 64b60d37-44ca-47e7-8a5d-863e759c3b60
+
+Question: |
+  Which of these countries doesn't exist anymore, but was very powerful in the XVIII and XIX centuries, dominating much of Central Europe?
+
+Answers:
+  1: >
+    Persia
+  2: >
+    Poland
+  3: >
+    Prussia
+  4: >
+    Portugal
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 4c5bd29c-e608-42f2-8ef6-ee3f8b70d095
 
 Question: |
@@ -13344,6 +13400,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 8b17d873-3a62-48ff-86f8-ad6c3ef67de6
+
+Question: |
+  Which was the 14th US state admitted to the Union?
+
+Answers:
+  1: >
+    Ohio
+  2: >
+    Washington, D.C.
+  3: >
+    Vermont
+  4: >
+    Florida
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: f1814d0a-618e-4acf-b655-c0e2e6bf1ade
 
 Question: |
@@ -13360,6 +13444,34 @@ Answers:
     He was the first American killed in World War I.
 
 Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 6132b7c9-68c8-4d82-8aeb-2e637f50cbfc
+
+Question: |
+  Which US President occupied every major non-judicial elected office in the American political system?
+
+Answers:
+  1: >
+    Lyndon Baines Johnson
+  2: >
+    Andrew Jackson
+  3: >
+    Andrew Johnson
+  4: >
+    Howard Taft
+
+Correct: 3
 
 Explanation: |
   None

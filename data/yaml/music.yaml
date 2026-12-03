@@ -4839,6 +4839,90 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 22c43305-d2c4-4922-81d9-047897731ba7
+
+Question: |
+  This group has a song, arguably their best known one, with vivid references to death. It would be hard to find a song more dark and haunting. Which group recorded this hit back in 1976?
+
+Answers:
+  1: >
+    Santana
+  2: >
+    Blue Öyster Cult
+  3: >
+    Steely Dan
+  4: >
+    Foghat
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: b5bbaf40-91c9-44f9-83d0-afa2caf95944
+
+Question: |
+  The name of the group Gojira is the result of combining two Japanese words. What do these two words mean in English?
+
+Answers:
+  1: >
+    Whale and Ape
+  2: >
+    Swim and Stomp
+  3: >
+    King and Monster
+  4: >
+    Lizard and Demon
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: e4cca748-24af-4749-a156-f84dac8c505f
+
+Question: |
+  Which jazz musician sang We've Got All The Time In The World, in On Her Majesty's Secret Service?
+
+Answers:
+  1: >
+    Louis Armstrong
+  2: >
+    Nat King Cole
+  3: >
+    Perry Como
+  4: >
+    Smokey Robinson
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: d0013ee2-0608-40b1-a4b3-6dbd7a1b4164
 
 Question: |
@@ -5628,7 +5712,7 @@ SchemaVersion: 1
 ID: 12859855-a7d7-40a1-bf5a-eb868241a9f4
 
 Question: |
-  This song was the top single in 1981.  This song broke the US Top 100 chart longevity record by spending 106 weeks on it.
+  This song was the top single in 1981, and it broke the US Top 100 chart longevity record by spending 106 weeks on it.
 
 Answers:
   1: >
@@ -5649,7 +5733,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -6593,7 +6677,7 @@ SchemaVersion: 1
 ID: 0eb7bbed-8666-4a33-9d50-4f7c3b773e88
 
 Question: |
-  This country singer played in the 2004 remake of  the 1975 movie, The Stepford Wives, a story about 1950s housewives.
+  This country singer played in the 2004 remake of the 1975 movie, The Stepford Wives, a story about 1950s housewives.
 
 Answers:
   1: >
@@ -6614,7 +6698,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -7182,7 +7266,7 @@ SchemaVersion: 1
 ID: fa5a7d9c-60f7-4f7e-8639-43472fec259e
 
 Question: |
-  This pop singer and songwriter, born in Montreal, Canada performed Rock Me Gently, a  #1 hit single on the American charts in 1974.
+  This pop singer and songwriter, born in Montreal, Canada performed Rock Me Gently, a #1 hit single on the American charts in 1974.
 
 Answers:
   1: >
@@ -7203,7 +7287,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -7765,7 +7849,7 @@ SchemaVersion: 1
 ID: e8420c8b-f986-4be6-9801-29bad5588887
 
 Question: |
-  This American-born singer had a #1 hit in the U.S  with The Loco-Motion.
+  This American-born singer had a #1 hit in the U.S with The Loco-Motion.
 
 Answers:
   1: >
@@ -7786,7 +7870,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -7961,17 +8045,17 @@ SchemaVersion: 1
 ID: 2f114522-59c2-4d24-8388-cd7116dac489
 
 Question: |
-  This American one-hit wonder duo struck it rich in 1969 with their U.S  #1 hit In the Year 2525.
+  This American one-hit wonder duo struck it rich in 1969 with their U.S #1 hit *In the Year 2525*.
 
 Answers:
   1: >
-    Chad  Jeremy
+    Chad & Jeremy
   2: >
-    Zager  Evans
+    Zager & Evans
   3: >
-    Peter  Gordon
+    Peter & Gordon
   4: >
-    Proctor  Gamble
+    Proctor & Gamble
 
 Correct: 2
 
@@ -7982,7 +8066,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -8185,7 +8269,7 @@ SchemaVersion: 1
 ID: 7ad1f0b2-d104-4f53-b7ba-69d71f5ca782
 
 Question: |
-  This RB and dance music singer recorded her first album at the age of 12. The album, produced and arranged by  Van McCoy featured the disco tune When You're Young and in Love.
+  This R&B and dance music singer recorded her first album at the age of 12. The album, produced and arranged by Van McCoy featured the disco tune When You're Young and in Love.
 
 Answers:
   1: >
@@ -8206,7 +8290,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -8325,7 +8409,7 @@ SchemaVersion: 1
 ID: 6833bc3b-925e-4138-bb09-a7efdfb5e51b
 
 Question: |
-  Although Limahl  was later fired after a disagreement, this group went to number 1 on the UK charts with his help.
+  Although Limahl was later fired after a disagreement, this group went to number 1 on the UK charts with his help.
 
 Answers:
   1: >
@@ -8346,7 +8430,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -8909,7 +8993,7 @@ SchemaVersion: 1
 ID: 09adf721-cc25-4424-b310-143837ead7f0
 
 Question: |
-  The Mothers of Invention were a rock and roll band active from the 1960s to the 1990s, that originally consisted of drummer Jimmy Carl Black, bassist Roy Estrada, saxophonist Davy Coronado, guitarist Ray Hunt, and singer Ray Collins.  After Ray Hunt left the group in 1964, what  famous American composer, guitarist, singer and satirist took his spot?
+  The Mothers of Invention were a rock and roll band active from the 1960s to the 1990s, that originally consisted of drummer Jimmy Carl Black, bassist Roy Estrada, saxophonist Davy Coronado, guitarist Ray Hunt, and singer Ray Collins. After Ray Hunt left the group in 1964, what famous American composer, guitarist, singer and satirist took his spot?
 
 Answers:
   1: >
@@ -8930,7 +9014,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -9077,7 +9161,7 @@ SchemaVersion: 1
 ID: 66a068c5-80cf-4c81-85b8-e9bea83a608f
 
 Question: |
-  Which song recorded by Simon  Garfunkel was a # 1 song in 1970?
+  Which song recorded by Simon & Garfunkel was a #1 song in 1970?
 
 Answers:
   1: >
@@ -9098,7 +9182,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -9273,7 +9357,7 @@ SchemaVersion: 1
 ID: c2969b1d-b30e-4aa6-8c48-9854c008de58
 
 Question: |
-  What song by Don McLean became a #1 song in  the U.S in 1972?
+  What song by Don McLean became a #1 song in the U.S in 1972?
 
 Answers:
   1: >
@@ -9294,7 +9378,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -9329,7 +9413,7 @@ SchemaVersion: 1
 ID: f1a1508f-eaa3-4487-855c-66f4716208f8
 
 Question: |
-  Who sang How Long,  a single with significant chart success, achieving a place in the top 20 UK Singles Chart, and reaching number 3 USA charts?
+  Who sang How Long, a single with significant chart success, achieving a place in the top 20 UK Singles Chart, and reaching number 3 USA charts?
 
 Answers:
   1: >
@@ -9350,7 +9434,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -9497,7 +9581,7 @@ SchemaVersion: 1
 ID: 24555544-a33e-488e-8b90-658dfa1f082d
 
 Question: |
-  Their career took off in 1971 with Hey You Love, after which two number one hits followed --  Hello-A and How Do You Do, in 1972.
+  Their career took off in 1971 with Hey You Love, after which two number one hits followed -- Hello-A and How Do You Do, in 1972.
 
 Answers:
   1: >
@@ -9518,7 +9602,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -9801,7 +9885,7 @@ SchemaVersion: 1
 ID: d6e3b230-5c64-41c9-9611-fe7eaa3c58ef
 
 Question: |
-  Is there really  a Heartbreak Hotel down at the end of Lonely Street as the famous Elvis song goes?
+  Is there really a Heartbreak Hotel down at the end of Lonely Street as the famous Elvis song goes?
 
 Answers:
   1: >
@@ -9818,7 +9902,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -9937,7 +10021,7 @@ SchemaVersion: 1
 ID: 14a9f982-736c-4c93-9ef0-cf5589bf45dc
 
 Question: |
-  Eddie Rabbitt  Crystal Gayle joined forces in 1983 and had a massive hit in the United States. What was the name of their song that reached #5 on the Billboard charts?
+  Eddie Rabbitt and Crystal Gayle joined forces in 1983 and had a massive hit in the United States. What was the name of their song that reached #5 on the Billboard charts?
 
 Answers:
   1: >
@@ -9958,7 +10042,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -9993,7 +10077,7 @@ SchemaVersion: 1
 ID: a55edc92-56c4-424b-91ae-311e54ae2a3b
 
 Question: |
-  In 1980 US pop music duo Captain  Tennille reached #1 charts with what song?
+  In 1980 US pop music duo Captain & Tennille reached #1 charts with what song?
 
 Answers:
   1: >
@@ -10014,7 +10098,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -10217,7 +10301,7 @@ SchemaVersion: 1
 ID: 83159aef-cdf6-4235-93d8-7b93362641aa
 
 Question: |
-  What is the name of the song which was a #1 hit  on the U.S charts for The Byrds in 1965?
+  What is the name of the song which was a #1 hit on the U.S charts for The Byrds in 1965?
 
 Answers:
   1: >
@@ -10238,7 +10322,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -10301,7 +10385,7 @@ SchemaVersion: 1
 ID: 4752b2fb-d9c1-4351-a5cb-50ff9106a882
 
 Question: |
-  What Simon  Garfunkel song was a #1 hit on the U.S charts in 1966?
+  What Simon & Garfunkel song was a #1 hit on the U.S charts in 1966?
 
 Answers:
   1: >
@@ -10322,14 +10406,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: fbda42e7-ce30-4a4d-b958-984d2f5c117b
 
 Question: |
-  What song was a #1 hit on the U.S charts  for The Doors in 1967?
+  What song was a #1 hit on the U.S charts for The Doors in 1967?
 
 Answers:
   1: >
@@ -10350,7 +10434,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -10385,7 +10469,7 @@ SchemaVersion: 1
 ID: 8e9d2a86-1829-46a9-8aa9-455afc36a276
 
 Question: |
-  What is the name of The Rolling Stones song which was a #1 hit  on the U. S charts in 1969?
+  What is the name of The Rolling Stones song which was a #1 hit on the US charts in 1969?
 
 Answers:
   1: >
@@ -10406,7 +10490,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -10441,7 +10525,7 @@ SchemaVersion: 1
 ID: 7154ad4a-53c1-4a9e-a4f4-a678fada9914
 
 Question: |
-  What song performed by Simon  Garfunkel was a #1 hit on the U. S charts in 1968?
+  What song performed by Simon & Garfunkel was a #1 hit on the US charts in 1968?
 
 Answers:
   1: >
@@ -10462,7 +10546,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -11126,7 +11210,7 @@ SchemaVersion: 1
 ID: b828e557-01b7-46ea-8833-3442e896dd06
 
 Question: |
-  This female singer was pretty much down and out on her luck due to poor album sales in the 1970s. She had a resurgence in 1989,  just in a Nick of Time. In 1991 she had a smash hit song (#5 in the U.S. ) called Something to Talk About.
+  This female singer was pretty much down and out on her luck due to poor album sales in the 1970s. She had a resurgence in 1989, just in a Nick of Time. In 1991 she had a smash hit song (#5 in the U.S.) called Something to Talk About.
 
 Answers:
   1: >
@@ -11147,7 +11231,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -11430,7 +11514,7 @@ SchemaVersion: 1
 ID: 5d5bc069-f092-41de-8169-96ca1e0f8f10
 
 Question: |
-  What was the name of the first  American television show, on which the popular rock group The Beatles appeared?
+  What was the name of the first American television show, on which the popular rock group The Beatles appeared?
 
 Answers:
   1: >
@@ -11451,7 +11535,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -12371,13 +12455,13 @@ SchemaVersion: 1
 ID: bc7f8002-024b-4a13-b490-8712b0e74adc
 
 Question: |
-  Kevin Bacon and his brother, Michael, are well respected musicians. Their band has played with Hall  Oates and opened for The Band at Carnegie Hall. What is the name of their band?
+  Kevin Bacon and his brother, Michael, are well respected musicians. Their band has played with Hall & Oates and opened for The Band at Carnegie Hall. What is the name of their band?
 
 Answers:
   1: >
     Bacon Bits
   2: >
-    Bacon  Eggs
+    Bacon & Eggs
   3: >
     Sizzlin Bacon
   4: >
@@ -12392,7 +12476,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -13011,7 +13095,7 @@ SchemaVersion: 1
 ID: afd541d3-2bac-49db-ac1b-31ffbfdb7e5b
 
 Question: |
-  What #1 song from 1987 was featured in the smash hit movie  Dirty Dancing ?
+  What #1 song from 1987 was featured in the smash hit movie Dirty Dancing ?
 
 Answers:
   1: >
@@ -13032,7 +13116,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -13427,7 +13511,7 @@ SchemaVersion: 1
 ID: 0239f992-e550-4854-b07d-b9e9b6c63350
 
 Question: |
-  This R  B singer has starred in Queen of the Damned and Romeo Must Die and was originally scheduled to play in the sequel to The Matrix.
+  This R & B singer has starred in Queen of the Damned and Romeo Must Die and was originally scheduled to play in the sequel to The Matrix.
 
 Answers:
   1: >
@@ -13448,7 +13532,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -13875,7 +13959,7 @@ SchemaVersion: 1
 ID: d7adfd05-68e5-45ce-94b1-f82e781a498b
 
 Question: |
-  Which singer performed the hit  To Sir With Love that reached  #1 in 1967?
+  Which singer performed the hit To Sir With Love that reached #1 in 1967?
 
 Answers:
   1: >
@@ -13896,14 +13980,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 9fc7541e-ac02-4ef9-b584-82dc0b9e6627
 
 Question: |
-  This singer had a #3 hit in 1987 with  Shouldve Known Better, who is this singer?
+  This singer had a #3 hit in 1987 with Should've Known Better, who is this singer?
 
 Answers:
   1: >
@@ -13924,7 +14008,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -14043,7 +14127,7 @@ SchemaVersion: 1
 ID: cb3b05e8-6669-416c-989b-f44d0abce4c1
 
 Question: |
-  This singer was Thanking God That He Was a Country Boy  in the year 1975. He was probably also thanking God for this song reaching  #1 on the charts. What singer are we talking about?
+  This singer was Thanking God That He Was a Country Boy in the year 1975. He was probably also thanking God for this song reaching #1 on the charts. What singer are we talking about?
 
 Answers:
   1: >
@@ -14064,7 +14148,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -14711,11 +14795,11 @@ SchemaVersion: 1
 ID: 5531532e-ee7f-4948-8703-c8f4b1beb222
 
 Question: |
-  Which singer was airing out his Dirty Laundry  in 1983?
+  Which singer was airing out his Dirty Laundry in 1983?
 
 Answers:
   1: >
-    Tom  Atoman
+    Tom Atoman
   2: >
     Bryan Adams
   3: >
@@ -14732,14 +14816,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 92199eb9-7c9e-471b-86d6-f557fcf1cd96
 
 Question: |
-  What singer had a hit in 1983 with the song  Human Nature?
+  What singer had a hit in 1983 with the song Human Nature?
 
 Answers:
   1: >
@@ -14760,7 +14844,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -15131,7 +15215,7 @@ SchemaVersion: 1
 ID: 748ab6d1-ad02-4ca5-a2f4-2d5a7d401d65
 
 Question: |
-  What  female singer had a #1 song  (Then Came You) in the U.S. with the RB group The Spinners?
+  What female singer had a #1 song (Then Came You) in the U.S. with the R&B group The Spinners?
 
 Answers:
   1: >
@@ -15152,14 +15236,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: df157b8d-3ce1-4b09-915d-aacaaa14eebc
 
 Question: |
-  This Grammy Award-winning female singer was in a band called Rufus and had a monster hit  in 1974 with Tell Me Something Good.
+  This Grammy Award-winning female singer was in a band called Rufus and had a monster hit in 1974 with Tell Me Something Good.
 
 Answers:
   1: >
@@ -15180,7 +15264,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -15742,7 +15826,7 @@ SchemaVersion: 1
 ID: 67bf87b0-01ae-4a39-aa32-96d0adbe2770
 
 Question: |
-  This two-hit wonder came into the business with a big splash. His Wishing Well song,  shot straight up to #1.
+  This two-hit wonder came into the business with a big splash. His Wishing Well song, shot straight up to #1.
 
 Answers:
   1: >
@@ -15763,7 +15847,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -15854,7 +15938,7 @@ SchemaVersion: 1
 ID: 9032ed43-38b5-4388-83dc-0a4236dcea23
 
 Question: |
-  Conga was a massive hit  for this band in 1986.
+  Conga was a massive hit for this band in 1986.
 
 Answers:
   1: >
@@ -15875,14 +15959,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: a7adf388-37dd-4b77-a961-b68004600607
 
 Question: |
-  This  classic rock band had a huge hit with a re-make of their own hit with the group Run-D.M.C. in 1986.
+  This classic rock band had a huge hit with a re-make of their own hit with the group Run-D.M.C. in 1986.
 
 Answers:
   1: >
@@ -15903,7 +15987,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -15938,7 +16022,7 @@ SchemaVersion: 1
 ID: 4c721d67-140c-4e00-b8d2-3f27c592814e
 
 Question: |
-  This singer was  Slip Slidin Away in 1978.
+  This singer was Slip Slidin' Away in 1978.
 
 Answers:
   1: >
@@ -15959,7 +16043,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -15994,7 +16078,7 @@ SchemaVersion: 1
 ID: 4799a0f2-c70b-40b9-8b38-5ffc019ff7a4
 
 Question: |
-  The Bee Gees provided the  background vocals for  the song  Emotion. Who sang  lead vocals and had a smash hit from 1978?
+  The Bee Gees provided the background vocals for the song Emotion. Who sang lead vocals and had a smash hit from 1978?
 
 Answers:
   1: >
@@ -16015,7 +16099,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -16345,7 +16429,7 @@ SchemaVersion: 1
 ID: 5fa62b74-73fc-4fef-94a5-565749a87466
 
 Question: |
-  Name the song and artist of  the opening title music in the film Fast Times at Ridgemont High?
+  Name the song and artist of the opening title music in the film Fast Times at Ridgemont High?
 
 Answers:
   1: >
@@ -16355,7 +16439,7 @@ Answers:
   3: >
     Venus by Bananarama
   4: >
-    We Got the Beat! by the  GO - GOs
+    We Got the Beat! by the GO - GOs
 
 Correct: 4
 
@@ -16366,7 +16450,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -16459,7 +16543,7 @@ SchemaVersion: 1
 ID: 486d4daa-7fbf-4a3c-ba0e-f40adf6f70db
 
 Question: |
-  What is the name of the only album produced by a grunge supergroup of the same name,  made up of members from Pearl Jam and Soundgarden?
+  What is the name of the only album produced by a grunge supergroup of the same name, made up of members from Pearl Jam and Soundgarden?
 
 Answers:
   1: >
@@ -16480,7 +16564,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -16767,13 +16851,13 @@ SchemaVersion: 1
 ID: 0046edb5-6176-4519-b5d6-8f1e3686d413
 
 Question: |
-  What is the name of the singer who had a  #1 smash hit single in 1977 with Undercover Angel?
+  What is the name of the singer who had a #1 smash hit single in 1977 with Undercover Angel?
 
 Answers:
   1: >
     The Four Seasons
   2: >
-    Alan ODay
+    Alan O'Day
   3: >
     Clint Holmes
   4: >
@@ -16788,7 +16872,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -16879,7 +16963,7 @@ SchemaVersion: 1
 ID: 64ae0b12-226f-4792-80f0-49072af04599
 
 Question: |
-  This singer was Torn Between Two Lovers and feeling like a fool in 1977.  What is the name of the female singer that penned this #1 song?
+  This singer was Torn Between Two Lovers and feeling like a fool in 1977. What is the name of the female singer that penned this #1 song?
 
 Answers:
   1: >
@@ -16900,7 +16984,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -17019,7 +17103,7 @@ SchemaVersion: 1
 ID: 3c877199-dff9-486f-b764-18e87fcd7540
 
 Question: |
-  This group was singing about a  Heart Of Glass in 1979.
+  This group was singing about a Heart Of Glass in 1979.
 
 Answers:
   1: >
@@ -17040,7 +17124,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -17351,7 +17435,7 @@ SchemaVersion: 1
 ID: d07ec88b-30cc-4476-917a-709d30a8f098
 
 Question: |
-  Early members of this band, famous for the hit  Itchykoo Park, went on to play with The Who and Humble Pie.
+  Early members of this band, famous for the hit Itchykoo Park, went on to play with The Who and Humble Pie.
 
 Answers:
   1: >
@@ -17372,7 +17456,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -17407,7 +17491,7 @@ SchemaVersion: 1
 ID: 4574c881-2cde-4980-824b-4f8847a951e5
 
 Question: |
-  Peter Asher  Gordon Waller - known as Peter  Gordon - had a string of hits such as World Without Love and Nobody I Know.  In addition to recording a few Lennon/McCartney songs, Peter Asher knew Paul McCartney well for another reason. What was it?
+  Peter Asher and Gordon Waller - known as Peter & Gordon - had a string of hits such as World Without Love and Nobody I Know. In addition to recording a few Lennon/McCartney songs, Peter Asher knew Paul McCartney well for another reason. What was it?
 
 Answers:
   1: >
@@ -17417,7 +17501,7 @@ Answers:
   3: >
     They grew up on the same street.
   4: >
-    Paul was dating Peters sister.
+    Paul was dating Peter's sister.
 
 Correct: 4
 
@@ -17428,7 +17512,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -18699,7 +18783,7 @@ SchemaVersion: 1
 ID: 6ff54a51-1046-4601-99da-fbde8dc8b34f
 
 Question: |
-  The song  Can't You See was released in 1973 by which Southern rock band?
+  The song Can't You See was released in 1973 by which Southern rock band?
 
 Answers:
   1: >
@@ -18720,7 +18804,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -19140,7 +19224,7 @@ SchemaVersion: 1
 ID: d43b7d86-3922-4ed7-a34b-d317dbd05eff
 
 Question: |
-  In the 1978 musical, Grease, Betty Rizzo sings a song called There Are Worse Things I Could Do.  What does she consider to be the worst thing she could do?
+  In the 1978 musical Grease, Betty Rizzo sings a song called There Are Worse Things I Could Do. What does she consider to be the worst thing she could do?
 
 Answers:
   1: >
@@ -19161,7 +19245,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -19203,34 +19287,6 @@ Answers:
     My Favorite Things
   4: >
     The Lonely Goatherd
-
-Correct: 1
-
-Explanation: |
-  None
-
-Active:
-  True
-
-Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
-
-SchemaVersion: 1
----
-ID: d9f1cb3b-9d26-4aaf-9144-8402f7ab9f24
-
-Question: |
-  In the musical Wicked, which premiered on Broadway in October 2003, Elphaba sings in all of the following numbers except one.  Which one is it?
-
-Answers:
-  1: >
-    Thank Goodness
-  2: >
-    For Good
-  3: >
-    Something Bad
-  4: >
-    What Is This Feeling (Loathing)
 
 Correct: 1
 
@@ -20102,7 +20158,7 @@ SchemaVersion: 1
 ID: 48286ece-5fd4-4668-9d03-fbeee36fa624
 
 Question: |
-  This singer went straight up the charts with the smash hit song  Straight Up .
+  This singer went straight up the charts with the smash hit song Straight Up .
 
 Answers:
   1: >
@@ -20123,7 +20179,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -20850,7 +20906,7 @@ SchemaVersion: 1
 ID: 013a8fe2-9db6-457b-92a8-939cb63e1775
 
 Question: |
-  What was the title of  Madonnas controversial book, published in 1992?
+  What was the title of Madonna's controversial book, published in 1992?
 
 Answers:
   1: >
@@ -20871,7 +20927,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -20962,7 +21018,7 @@ SchemaVersion: 1
 ID: 97362e38-365c-4ecd-a977-515cb3bb8163
 
 Question: |
-  Which one of these white rappers/groups reached # 1 on the  Billboard Hot 100 with the song Informer?
+  Which one of these white rappers/groups reached #1 on the Billboard Hot 100 with the song Informer?
 
 Answers:
   1: >
@@ -20983,7 +21039,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -21459,7 +21515,7 @@ SchemaVersion: 1
 ID: 44dbcd8f-c982-4898-9638-ae87af92bc5a
 
 Question: |
-  In 1986 Tupac and his family moved to Baltimore. There, he enrolled in the Baltimore School of Arts, where he studied ballet and acting, and was really happy for a while.  In Baltimore, he also started rapping and became known under this name.
+  In 1986 Tupac and his family moved to Baltimore. There, he enrolled in the Baltimore School of Arts, where he studied ballet and acting, and was really happy for a while. In Baltimore, he also started rapping and became known under this name.
 
 Answers:
   1: >
@@ -21480,7 +21536,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -21515,7 +21571,7 @@ SchemaVersion: 1
 ID: 3653d0aa-c741-40ed-8090-95680ef987e6
 
 Question: |
-  Tupacs solo-debut album was released in 1991. This album included songs such as Violent and Brendas Got A Baby.  Do you know the name of this album?
+  Tupac's solo-debut album was released in 1991. This album included songs such as Violent and Brenda's Got A Baby. Do you know the name of this album?
 
 Answers:
   1: >
@@ -21536,7 +21592,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -21619,7 +21675,7 @@ SchemaVersion: 1
 ID: f918f368-dfe3-4354-9f26-4a7f94a86715
 
 Question: |
-  There are many theories about the death of this rap legend. However, two things are certain - firstly,  he was shot on 7 September 1996 and secondly, he was pronounced dead at 4:03 PM on this date.
+  There are many theories about Tupak's death. However, two things are certain - firstly, he was shot on 7 September 1996 and secondly, he was pronounced dead at 4:03 PM on this date.
 
 Answers:
   1: >
@@ -21640,7 +21696,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -21741,9 +21797,10 @@ SchemaVersion: 1
 ID: a379ff50-fa6d-44a1-902e-6e005485483f
 
 Question: |
-  Complete these lyrics from  Led Zeppelins, Dancing Days:
-  Dancing days are here again as the summer evenings grow
-  I got my flower, I got my power....
+  Complete these lyrics from Led Zeppelin's, Dancing Days:
+  
+  > Dancing days are here again as the summer evenings grow<br />
+  > I got my flower, I got my power...
 
 Answers:
   1: >
@@ -21764,7 +21821,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -23084,7 +23141,7 @@ SchemaVersion: 1
 ID: 67933a8c-c8e3-4e86-8ae0-d9d09e3b1809
 
 Question: |
-  Which 1969 album by The Doors included  the single Touch Me, written by Robbie Krieger?
+  Which 1969 album by The Doors included the single Touch Me, written by Robbie Krieger?
 
 Answers:
   1: >
@@ -23105,7 +23162,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -23181,30 +23238,6 @@ Answers:
     Val Kilmer
 
 Correct: 4
-
-Explanation: |
-  None
-
-Active:
-  True
-
-Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
-
-SchemaVersion: 1
----
-ID: cee53265-79f5-4854-acd4-1523175c89f4
-
-Question: |
-  Director Oliver Stone appeared  in his own movie, entitled The Doors.
-
-Answers:
-  1: >
-    False
-  2: >
-    True
-
-Correct: 2
 
 Explanation: |
   None
@@ -23528,7 +23561,7 @@ SchemaVersion: 1
 ID: 793d679a-97c7-4600-b0ea-f66acdc12813
 
 Question: |
-  The song   The Warrior was a big hit for which group in 1984?
+  The song The Warrior was a big hit for which group in 1984?
 
 Answers:
   1: >
@@ -23549,7 +23582,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -23612,7 +23645,7 @@ SchemaVersion: 1
 ID: a01eb951-b73c-443e-bc71-bc873a05ecdc
 
 Question: |
-  Todd Rundgren has had a successful career as a solo artist with hits like I Saw the Light, Hello Its Me, and Bang the Drum All Day." He's also been a successful producer, working with bands ranging from Hall  Oates to Grand Funk Railroad to XTC.  Todd left what Beatlesque garage-rock band in 1969 to go at it solo?
+  Todd Rundgren has had a successful career as a solo artist with hits like I Saw the Light, Hello It's Me, and Bang the Drum All Day. He's also been a successful producer, working with bands ranging from Hall & Oates to Grand Funk Railroad to XTC. Todd left what Beatlesque garage-rock band in 1969 to go at it solo?
 
 Answers:
   1: >
@@ -23633,7 +23666,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -23752,17 +23785,17 @@ SchemaVersion: 1
 ID: b610ce0c-994e-4a3a-9630-2ed741ee6c06
 
 Question: |
-  Famous musical duos such as Hall  Oates, Ike  Tina, Sonny  Cher, and Simon  Garfunkle don't last forever.  Often one or both will seek solo fame, leaving the duo behind.  The singer-songwriter Kenny Loggins had a number of hits for the movies Caddyshack, Footloose, and Top Gun - but before all that, he was a member of a fairly popular duo called what?
+  Famous musical duos such as Hall & Oates, Ike & Tina, Sonny & Cher, and Simon & Garfunkle don't last forever. Often one or both will seek solo fame, leaving the duo behind. The singer-songwriter Kenny Loggins had a number of hits for the movies Caddyshack, Footloose, and Top Gun - but before all that, he was a member of a fairly popular duo called what?
 
 Answers:
   1: >
-    Loggins  Bellamy
+    Loggins & Bellamy
   2: >
-    Loggins  Godley
+    Loggins & Godley
   3: >
-    Loggins  Simpson
+    Loggins & Simpson
   4: >
-    Loggins  Messina
+    Loggins & Messina
 
 Correct: 4
 
@@ -23773,14 +23806,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 4d3e93f8-6954-405e-85c1-148d431a1c46
 
 Question: |
-  Eric Clapton is one of the most successful musicians of the 20th century.  His career has spanned several decades, and is often considered the greatest guitarist of all time. What band was Clapton not a member of before going solo?
+  Eric Clapton is one of the most successful musicians of the 20th century. His career has spanned several decades, and is often considered the greatest guitarist of all time. What band was Clapton not a member of before going solo?
 
 Answers:
   1: >
@@ -23801,7 +23834,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -23920,7 +23953,7 @@ SchemaVersion: 1
 ID: c10b0b3e-2cf4-4847-a5ac-31c79385962e
 
 Question: |
-  Danny Elfman is one of the leading film composers in the world with acclaimed compositions for dozens of movies including Charlie and the Chocolate Factory, Beetlejuice, Batman, Spiderman, and Charlottes Web.  Before his incredible success scoring films, Danny was a member of which new wave rock band?
+  Danny Elfman is one of the leading film composers in the world with acclaimed compositions for dozens of movies including Charlie and the Chocolate Factory, Beetlejuice, Batman, Spiderman, and Charlotte's Web. Before his incredible success scoring films, Danny was a member of which new wave rock band?
 
 Answers:
   1: >
@@ -23941,7 +23974,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -24356,11 +24389,11 @@ SchemaVersion: 1
 ID: 17c8f470-f4b5-473e-aa15-efcff6b68e9c
 
 Question: |
-  What RB group had a huge  #2 hit song with Neither One of Us (Wants to be the First to Say Goodbye)?
+  What R&B group had a huge #2 hit song with Neither One of Us (Wants to be the First to Say Goodbye)?
 
 Answers:
   1: >
-    Gladys Knight  the Pips
+    Gladys Knight & the Pips
   2: >
     The Ohio Players
   3: >
@@ -24377,7 +24410,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -24661,7 +24694,7 @@ SchemaVersion: 1
 ID: 8723e908-2bf4-4840-8dbe-d4631fed4580
 
 Question: |
-  This 1973 song by Kool  the Gang was featured in the Quentin Tarantino movie Pulp Fiction (1994).
+  This 1973 song by Kool & the Gang was featured in the Quentin Tarantino movie Pulp Fiction (1994).
 
 Answers:
   1: >
@@ -24682,7 +24715,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -24745,7 +24778,7 @@ SchemaVersion: 1
 ID: 89eff3e9-36f4-4e87-8279-12b33872bfa9
 
 Question: |
-  George Clinton and Bootsy Collins led this influential funk music group through the 1970s.  They were elected into the Rock and Roll Hall of Fame in 1997.
+  George Clinton and Bootsy Collins led this influential funk music group through the 1970s. They were elected into the Rock and Roll Hall of Fame in 1997.
 
 Answers:
   1: >
@@ -24766,14 +24799,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 63e0ec96-e254-468b-a5c6-7521ab34ed9e
 
 Question: |
-  Tell Me Something Good was a big hit in 1974 for the funk band Rufus.  What female singer featured on this song would experience greater success as a solo artist?
+  Tell Me Something Good was a big hit in 1974 for the funk band Rufus. What female singer featured on this song would experience greater success as a solo artist?
 
 Answers:
   1: >
@@ -24794,7 +24827,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -24857,7 +24890,7 @@ SchemaVersion: 1
 ID: bf9e042e-0170-4275-a4c6-966192fb28a4
 
 Question: |
-  This popular funk group began at Tuskegee Institute in Alabama.  Songs like Brick House, Say Yeah, and Too Hot Ta Trot definitely had serious funk, but it was their softer ballads that gave them the hits.
+  This popular funk group began at Tuskegee Institute in Alabama. Songs like Brick House, Say Yeah, and Too Hot Ta Trot definitely had serious funk, but it was their softer ballads that gave them the hits.
 
 Answers:
   1: >
@@ -24878,7 +24911,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -24969,7 +25002,7 @@ SchemaVersion: 1
 ID: d7f253ef-fa37-4d26-a07c-580129924fe9
 
 Question: |
-  Baby One More Time was a huge hit for Britney Spears. However, this comedic punk band made a version of the song on their 2005 LP called _____________________ Goes to the Movies.  Who is the band?
+  Baby One More Time was a huge hit for Britney Spears. However, this comedic punk band made a version of the song on their 2005 LP called "_ _ _ _ _ _ _ Goes to the Movies". Who is the band?
 
 Answers:
   1: >
@@ -24990,7 +25023,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -25525,7 +25558,7 @@ SchemaVersion: 1
 ID: b0d358a3-e157-491d-bdda-f68575ebf458
 
 Question: |
-  Bob Marleys other passion was football. As a result of a neglected football injury, Bob Marley got melanoma cancer in the big toe of his right foot.  Doctors wanted to remove his toe in order to save his life, but Bob refused due to his religious beliefs. What was his religion?
+  Bob Marley's other passion was football. As a result of a neglected football injury, Bob Marley got melanoma cancer in the big toe of his right foot. Doctors wanted to remove his toe in order to save his life, but Bob refused due to his religious beliefs. What was his religion?
 
 Answers:
   1: >
@@ -25546,7 +25579,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -25581,7 +25614,7 @@ SchemaVersion: 1
 ID: 1b438d8f-725a-4ca7-afbb-86144813db87
 
 Question: |
-  In 1980 Bob Marley collapsed while jogging and doctors told him that the cancer had spread through his body. Despite that, he performed his last concert in Pittsburgh on 22 September 1980. Then Bob and his wife flew to Germany, where he was treated by the unconventional Dr. Issels.  His condition improved at first, but Bob Marley later died, on this date.
+  In 1980 Bob Marley collapsed while jogging and doctors told him that the cancer had spread through his body. Despite that, he performed his last concert in Pittsburgh on 22 September 1980. Then Bob and his wife flew to Germany, where he was treated by the unconventional Dr. Issels. His condition improved at first, but Bob Marley later died, on this date.
 
 Answers:
   1: >
@@ -25602,7 +25635,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -26057,7 +26090,7 @@ SchemaVersion: 1
 ID: 77fa8588-cd9d-405e-9c1d-09ae52c9a618
 
 Question: |
-  What were the names of  the two songs on the record Elvis recorded for his mom?
+  What were the names of the two songs on the record Elvis recorded for his mom?
 
 Answers:
   1: >
@@ -26078,7 +26111,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -26333,7 +26366,7 @@ SchemaVersion: 1
 ID: ae4530f5-a5d6-4a04-afeb-95b0a494bb44
 
 Question: |
-  Blowin In The Wind is a premier example of a protest song by Bob Dylan.  It was released in this year.
+  Blowin' In The Wind is a premier example of a protest song by Bob Dylan. It was released in this year.
 
 Answers:
   1: >
@@ -26354,7 +26387,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -26826,7 +26859,7 @@ SchemaVersion: 1
 ID: 089d9a81-ee81-41b2-961f-ca7ea9cbe855
 
 Question: |
-  Van Halen is known for the drama surrounding the departure of their lead singer, David Lee Roth, and his replacement, Sammy Hagar.  Which of the following albums was recorded with Hagar and not Diamond Dave?
+  Van Halen is known for the drama surrounding the departure of their lead singer, David Lee Roth, and his replacement, Sammy Hagar. Which of the following albums was recorded with Hagar and not Diamond Dave?
 
 Answers:
   1: >
@@ -26847,14 +26880,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 9bc3fed1-5c8a-44a5-a4a8-b310ac3fbeb2
 
 Question: |
-  This group can proudly say they never succumbed to the hairspray, glitter and lipstick as many of their contemporaries did in the 1980s.  Their albums Kill Em All, Ride the Lightning, Master of Puppets, and And Justice for All earned them a loyal following without having to sell out.
+  This group can proudly say they never succumbed to the hairspray, glitter and lipstick as many of their contemporaries did in the 1980s. Their albums Kill Em All, Ride the Lightning, Master of Puppets, and And Justice for All earned them a loyal following without having to sell out.
 
 Answers:
   1: >
@@ -26875,7 +26908,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -27190,7 +27223,7 @@ SchemaVersion: 1
 ID: f45ef5cd-d42f-4918-83a8-9524b0e8e008
 
 Question: |
-  Although this girl group began in 1963,  they wouldn't reach real chart success until 1974 with the song When Will I See You Again (sound clip) which reached #2 in the US.
+  Although this girl group began in 1963, they wouldn't reach real chart success until 1974 with the song When Will I See You Again which reached #2 in the US.
 
 Answers:
   1: >
@@ -27211,7 +27244,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -27246,7 +27279,7 @@ SchemaVersion: 1
 ID: 1089ba78-021b-4645-b47a-213d90bc5064
 
 Question: |
-  In 1966, Mas Que Nada was recorded by Sergio Mendes  _________ (fill in the blank)
+  In 1966, Mas Que Nada was recorded by Sergio Mendes _ _ _ _ _ (fill in the blank).
 
 Answers:
   1: >
@@ -27267,7 +27300,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -27386,9 +27419,9 @@ SchemaVersion: 1
 ID: 6bcaedae-f8b5-4859-8be1-47c2502ebc86
 
 Question: |
-  Often considered nothing more than an elevator music cliche, the bossa nova classic The Girl from Ipanema is actually a worldwide phenomenon.  The number of artists who have covered it is endless, and the song is truly recognized around the world.
-  Finish the lyric: When she walks she's like a ______ that, swings so cool and sways so gentle, that when she passes
-  each one she passes goes a-a-ah!
+  Often considered nothing more than an elevator music cliche, the bossa nova classic The Girl from Ipanema is actually a worldwide phenomenon. The number of artists who have covered it is endless, and the song is truly recognized around the world. Finish the lyric:
+  
+  > When she walks she's like a _ _ _ _ _ that, swings so cool and sways so gentle, that when she passes each one she passes goes a-a-ah!
 
 Answers:
   1: >
@@ -27409,7 +27442,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -27632,7 +27665,7 @@ SchemaVersion: 1
 ID: a91c4063-583e-4313-a303-600301dcaec9
 
 Question: |
-  Continuing with this same song: Donald Fagan sings about a train that will transport people between New York and Paris.  In this song, how long does this futuristic train take to complete the journey?
+  In *I.G.Y. (What a Beautiful World)*, Donald Fagan sings about a train that will transport people between New York and Paris. How long does this futuristic train take to complete the journey?
 
 Answers:
   1: >
@@ -27653,7 +27686,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -27740,7 +27773,7 @@ SchemaVersion: 1
 ID: 6d0f8b9b-dc95-4be1-88f9-2afa01f1b362
 
 Question: |
-  In Steely Dans  2003 album, Everything Must Go, Donald Fagan advises us that its our last call to:
+  In Steely Dan's 2003 album Everything Must Go, Donald Fagan advises us that its our last call to:
 
 Answers:
   1: >
@@ -27761,7 +27794,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -27961,7 +27994,7 @@ SchemaVersion: 1
 ID: 053139df-35bb-4435-9c84-30565fb55d6b
 
 Question: |
-  Hey, and FINALLY a Bonus Round for having played so well thus far!  The phrase, You were laid in Bayside, is an often misheard lyric from which Steely Dan song?
+  The phrase *You were laid in Bayside* is an often misheard lyric from which Steely Dan song?
 
 Answers:
   1: >
@@ -27982,7 +28015,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -28637,7 +28670,7 @@ SchemaVersion: 1
 ID: f5e5cf6c-7520-4276-b4c9-f0f2563a8ca7
 
 Question: |
-  Before the release of well-known albums, such as Slim Shady LP and Encore, he launched a not-so-popular debut album.  What was its name?
+  Before the release of well-known albums, such as Slim Shady LP and Encore, he launched a not-so-popular debut album. What was its name?
 
 Answers:
   1: >
@@ -28658,14 +28691,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: b0320964-b1f5-4be2-b3f0-eeee31f9cbb4
 
 Question: |
-  When he became popular in Detroit, due to his Freestyle Battles, he started working with some of the local rap groups. Then, he formed a six-member group, together with Proof, Bizarre, Kon Artis, Kuniva and Swift.  What is the name of this band?
+  When Eminem became popular in Detroit, due to his Freestyle Battles, he started working with some of the local rap groups. Then, he formed a six-member group, together with Proof, Bizarre, Kon Artis, Kuniva and Swift. What is the name of this band?
 
 Answers:
   1: >
@@ -28686,7 +28719,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -28833,7 +28866,7 @@ SchemaVersion: 1
 ID: afe9bcbd-19a8-484b-9fc1-a0bafe74905f
 
 Question: |
-  The video of one of his songs features Triumph The Insult Comic Dog.  Which song?
+  The video of one of these songs features Triumph The Insult Comic Dog. Which song?
 
 Answers:
   1: >
@@ -28854,7 +28887,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -29405,10 +29438,11 @@ SchemaVersion: 1
 ID: 113a6dc6-e781-4191-a204-cd25e9ea94ef
 
 Question: |
-  Arrange the following albums according to the year of their release, starting with the earliest release.
-  1) Let It Be by The Replacements
-  2) Power, Corruption  Lies by New Order
-  3) Thriller by Michael Jackson
+  Arrange the following albums according to the year of their release, starting with the earliest release:
+  
+  1) Let It Be by The Replacements<br />
+  2) Power, Corruption & Lies by New Order<br />
+  3) Thriller by Michael Jackson<br />
   4) The Perfect Prescription by Spacemen 3
 
 Answers:
@@ -29430,7 +29464,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -29845,7 +29879,7 @@ SchemaVersion: 1
 ID: 6d5ffd61-49c4-4b5e-8af9-95e2ac0236ec
 
 Question: |
-  You Make Me Feel Brand New  was a monster hit for this band in 1974.
+  You Make Me Feel Brand New was a monster hit for this band in 1974.
 
 Answers:
   1: >
@@ -29866,7 +29900,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -29985,7 +30019,7 @@ SchemaVersion: 1
 ID: 416b39ee-cbb6-40df-9ad8-b35b41541045
 
 Question: |
-  I started my career in country music in the late 80s and I am best known for my song Friends in Low Places.  Do you know who I am?
+  I started my career in country music in the late '80s and I am best known for my song Friends in Low Places. Do you know who I am?
 
 Answers:
   1: >
@@ -30006,7 +30040,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -30891,7 +30925,7 @@ SchemaVersion: 1
 ID: 42a058b0-2cc1-4002-bf05-ce651eb30caa
 
 Question: |
-  Who recorded the 1970s hit song Rock  Roll Hoochie Koo?
+  Who recorded the 1970s hit song Rock & Roll Hoochie Koo?
 
 Answers:
   1: >
@@ -30912,7 +30946,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -31167,7 +31201,7 @@ SchemaVersion: 1
 ID: 53f98ab5-72cc-4199-be52-680eb32f6dab
 
 Question: |
-  She has issued 29 albums and had over 60 million records sold as of 2006.  She is regarded as the Queen of Country Music and did a remake of the Vickie Lawrence tune The Night the Lights Went Out in Georgia.
+  She has issued 29 albums and had over 60 million records sold as of 2006. She is regarded as the Queen of Country Music and did a remake of the Vickie Lawrence tune The Night the Lights Went Out in Georgia.
 
 Answers:
   1: >
@@ -31188,14 +31222,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 9050a9bb-bb49-4a35-898a-3a871eeb179f
 
 Question: |
-  Born in 1929 in Sherman, Texas, he had twenty plus #1 hits with his band the Buckaroos (so named by his friend, Merle Haggard).  One of his more noted songs was Tiger By the Tail.
+  Born in 1929 in Sherman, Texas, he had twenty plus #1 hits with his band the Buckaroos (so named by his friend, Merle Haggard). One of his more noted songs was Tiger By the Tail.
 
 Answers:
   1: >
@@ -31216,14 +31250,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 62cbc5f5-c3e4-4b43-9c50-75eb94e17c99
 
 Question: |
-  She died at the age of 30 in 1963, but not before creating some of the most influential country music hits including:  Walking After Midnight, I Fall to Pieces and Crazy.
+  She died at the age of 30 in 1963, but not before creating some of the most influential country music hits including: Walking After Midnight, I Fall to Pieces and Crazy.
 
 Answers:
   1: >
@@ -31244,14 +31278,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 24a08f2c-04d9-43d4-a019-472e28276b66
 
 Question: |
-  Public Enemy, the first rap group on the list of Immortals published by Rolling Stone Magazine, won the 44th position.  What song from Public Enemys album Fear of a Black Planet  was used in Spike Lees movie Do the Right Thing?
+  Public Enemy, the first rap group on the list of Immortals published by Rolling Stone Magazine, won the 44th position. What song from Public Enemy's album Fear of a Black Planet  was used in Spike Lee's movie Do the Right Thing?
 
 Answers:
   1: >
@@ -31259,7 +31293,7 @@ Answers:
   2: >
     Always into Something
   3: >
-    Rappers Delight
+    Rapper's Delight
   4: >
     Walk This Way
 
@@ -31272,7 +31306,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -31363,7 +31397,7 @@ SchemaVersion: 1
 ID: cc6ac736-c097-4660-896e-4b536d6392c5
 
 Question: |
-  The group at # 50 on Rolling Stone Magazines list of Immortals was the backup band for Bob Dylan when Dylan plugged up his guitar and shocked the folk purist at the 1965 Newport Folk Festival. Their first album  Music from Big Pink  included the songs The Weight and I Shall be Released. Can you name this group that starred in Martin Scorsese film, The Last Waltz?
+  The group at #50 on Rolling Stone Magazine's list of Immortals was the backup band for Bob Dylan when Dylan plugged up his guitar and shocked the folk purist at the 1965 Newport Folk Festival. Their first album Music from Big Pink included the songs The Weight and I Shall be Released. Can you name this group that starred in Martin Scorsese film, The Last Waltz?
 
 Answers:
   1: >
@@ -31384,7 +31418,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -31480,41 +31514,12 @@ Notes: >
 
 SchemaVersion: 1
 ---
-ID: 55abaa53-26c0-4cb0-a2f1-60cdc0d631c7
-
-Question: |
-  What a ________what a doer, what a dream come a truer was he.  This line is about which
-  famous American frontiersman?
-
-Answers:
-  1: >
-    Bat Masterson
-  2: >
-    Daniel Boone
-  3: >
-    Davy Crockett
-  4: >
-    Wyatt Earp
-
-Correct: 2
-
-Explanation: |
-  None
-
-Active:
-  True
-
-Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
-
-SchemaVersion: 1
----
 ID: e693afc8-42c0-4dac-bd50-b1e9fea83b0f
 
 Question: |
-  The following lines are from a ballad dedicated to what famous frontier marshall:
-  ....Brave courageous and bold.  Long live his fame and long
-  live his glory and long may his story be told?
+  The following lyrics are from a ballad dedicated to what famous frontier marshall:
+  
+  > Brave courageous and bold. Long live his fame and long live his glory and long may his story be told.
 
 Answers:
   1: >
@@ -31535,7 +31540,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -31704,7 +31709,7 @@ SchemaVersion: 1
 ID: f7350817-9573-414c-b77a-1bf7ab01d763
 
 Question: |
-  What is the name of this B band from the 80s that wanted to fight for their right to party  in 1986?
+  What is the name of this band from the '80s that wanted to fight for their right to party in 1986?
 
 Answers:
   1: >
@@ -31725,7 +31730,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -31760,7 +31765,7 @@ SchemaVersion: 1
 ID: 56add8c7-d594-4509-9c92-45333044328b
 
 Question: |
-  The  name  Bee Gees stands for Brothers Gibb.
+  The name Bee Gees stands for Brothers Gibb.
 
 Answers:
   1: >
@@ -31777,14 +31782,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 6fbf468f-90c4-4c22-bc8a-2cd971507d50
 
 Question: |
-  These three guys, who were all former members of the group New Edition, released an album  called Poison in 1990. What is the name of their band?
+  These three guys, who were all former members of the group New Edition, released an album called Poison in 1990. What is the name of their band?
 
 Answers:
   1: >
@@ -31805,7 +31810,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -32480,8 +32485,7 @@ SchemaVersion: 1
 ID: 184cc73c-a19c-465a-a041-e64f97156b8f
 
 Question: |
-  Shania Twain cut two versions of her song Party for Two.  One she recorded with country singer Billy Currington. The rocking version was made with the lead singer of Shrinky Dinx
-  who was voted one of People Magazines Sexiest Rocker. What is this rocker’s name?
+  Shania Twain cut two versions of her song Party for Two. One she recorded with country singer Billy Currington. The rocking version was made with the lead singer of Shrinky Dinx who was voted one of People Magazine's Sexiest Rocker. What is this rocker’s name?
 
 Answers:
   1: >
@@ -32502,7 +32506,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -32633,12 +32637,12 @@ SchemaVersion: 1
 ID: 99a20112-7098-4749-b12b-7ba1e6918aae
 
 Question: |
-  The following lyrics are taken from Oliver and Company:
-  But when all the world says Yes
-  Who am I to say No
-  Don't ask a mutt to strut like a show girl, darling
-  No, girl, you need a pro
-  What divine  performer sang Perfect Isn't Easy?
+  What divine performer sang Perfect Isn't Easy from the animated film Oliver & Company, which contains the following lyrics?
+  
+  > But when all the world says Yes<br />
+  > Who am I to say No<br />
+  > Don't ask a mutt to strut like a show girl, darling<br />
+  > No, girl, you need a pro
 
 Answers:
   1: >
@@ -32659,7 +32663,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -32781,7 +32785,7 @@ SchemaVersion: 1
 ID: bd6d92f9-aad8-4fcc-bedb-f754207770d0
 
 Question: |
-  They couldve been contenders.  This group has gained a reputation as one of the great lost missing links of 60s rock: massive talent unaccountably caught in a dead-end.  The most successful UK indie record label of the 90s takes its name from this band.
+  This group has gained a reputation as one of the great lost missing links of '60s rock: massive talent unaccountably caught in a dead-end. The most successful UK indie record label of the '90s takes its name from this band.
 
 Answers:
   1: >
@@ -32802,7 +32806,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -32893,7 +32897,7 @@ SchemaVersion: 1
 ID: 2bffab5a-3ba3-46fd-89c5-7e5bedc8e870
 
 Question: |
-  Although hardly remembered in the U.S., this band was one of the most influential bands to come out of the British Invasion.  Their record S. F. Sorrow is arguably the first rock opera, and their 1970 album Parachute was named Rolling Stone Magazines Album of the Year.
+  Although hardly remembered in the U.S., this band was one of the most influential bands to come out of the British Invasion. Their record S. F. Sorrow is arguably the first rock opera, and their 1970 album Parachute was named Rolling Stone Magazine's Album of the Year.
 
 Answers:
   1: >
@@ -32914,14 +32918,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: fc16debf-bc7e-450d-a806-230216c4fbff
 
 Question: |
-  They were the first Scottish group to ever top the UK chart.  Their song Reflections Of My Life (1969) made the U.S. top 10.
+  They were the first Scottish group to ever top the UK chart. Their song Reflections Of My Life (1969) made the U.S. top 10.
 
 Answers:
   1: >
@@ -32942,7 +32946,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -33141,7 +33145,7 @@ SchemaVersion: 1
 ID: 508ca828-c306-464d-8b96-98e6f429b635
 
 Question: |
-  The 1967 song Shilo is an about an imaginary friend.  What Brooklyn born singer recorded this song?
+  The 1967 song Shilo is an about an imaginary friend. What Brooklyn born singer recorded this song?
 
 Answers:
   1: >
@@ -33162,7 +33166,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -33197,7 +33201,7 @@ SchemaVersion: 1
 ID: d715f374-4c60-435f-bab1-b48f8776604a
 
 Question: |
-  The song featured in the sound clip was a hit for both Dion and Smokey Robinson  the Miracles in 1968,   Which of the following individuals is not referenced in the songs title?
+  A hit song for both Dion and Smokey Robinson & the Miracles in 1968 mentions three individuals in its title. Which of the following is not referenced in the song's title?
 
 Answers:
   1: >
@@ -33218,7 +33222,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -33393,7 +33397,7 @@ SchemaVersion: 1
 ID: 88478ded-b56f-4b1a-b756-2273f919780d
 
 Question: |
-  My Maria was originally a top ten hit for this artist in 1973 before it went to #1 in 1996 for country artists Brooks  Dunn.
+  My Maria was originally a top ten hit for this artist in 1973 before it went to #1 in 1996 for country artists Brooks & Dunn.
 
 Answers:
   1: >
@@ -33414,7 +33418,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -33841,7 +33845,7 @@ SchemaVersion: 1
 ID: b73c2873-c9d9-47b5-82e5-fd625cd9b06f
 
 Question: |
-  The song Ms. Jackson was a successful track from the  album Stankonia, which has been certified quadruple platinum.  Which hip hop group released this profitable record in 2000?
+  The song Ms. Jackson was a successful track from the album Stankonia, which has been certified quadruple platinum. Which hip hop group released this profitable record in 2000?
 
 Answers:
   1: >
@@ -33862,14 +33866,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: ef0a02fa-7ddf-4e8a-9b7e-5bc9a63d7c7b
 
 Question: |
-  The 2006 single Grace Kelly was a top 5 hit in seemingly every country in the world including Argentina, Croatia, Italy, Ireland, and the U. K.; however, in the U.S. it didn't even crack the top 40.  Which artist(s) released this track?
+  The 2006 single Grace Kelly was a top 5 hit in seemingly every country in the world including Argentina, Croatia, Italy, Ireland, and the U. K.; however, in the U.S. it didn't even crack the top 40. Which artist(s) released this track?
 
 Answers:
   1: >
@@ -33890,7 +33894,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -34037,8 +34041,7 @@ SchemaVersion: 1
 ID: ea878251-5865-48cd-bb5b-5d3450674594
 
 Question: |
-  An encounter at a Soho bar made it to #442 on Rolling Stones 500 Greatest Songs list.
-  What was the name of the fetching person in The Kinks song who  walked like a woman and talked like a man?
+  An encounter at a Soho bar made it to #442 on Rolling Stones 500 Greatest Songs list. What was the name of the fetching person in The Kinks song who walked like a woman and talked like a man?
 
 Answers:
   1: >
@@ -34059,14 +34062,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: d2c73414-5376-450f-a50a-0d994ed3c5cd
 
 Question: |
-  Steve Nicks sings She is like a cat in the dark. And then she is the darkness.  Who is the mystical woman who is taken by the wind?
+  Steve Nicks sings She is like a cat in the dark. And then she is the darkness. Who is the mystical woman who is taken by the wind?
 
 Answers:
   1: >
@@ -34087,14 +34090,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 2e15c85e-087e-45c8-bc1a-2e346101e181
 
 Question: |
-  Wilson Pickett bought his lady a new car but now all she wants to do is ride around.  Who is the lady that is in danger of having her flat feet on the ground.
+  Wilson Pickett bought his lady a new car but now all she wants to do is ride around. Who is the lady that is in danger of having her flat feet on the ground?
 
 Answers:
   1: >
@@ -34115,14 +34118,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 5034bd2e-c9fa-47cc-82a8-2b793b96c355
 
 Question: |
-  In the song On the Cover of Rolling Stone Dr Hook has  teenage blue eyed groupies, an Indian guru, and his dad who drives his limousine. What's the name of his freaky ole lady who embroiders on his jeans?
+  In the song On the Cover of Rolling Stone, Dr Hook has teenage blue eyed groupies, an Indian guru, and his dad who drives his limousine. What's the name of his freaky ole lady who embroiders on his jeans?
 
 Answers:
   1: >
@@ -34143,7 +34146,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -34206,7 +34209,7 @@ SchemaVersion: 1
 ID: 513e572c-f961-4bc1-9079-e9825b1f3712
 
 Question: |
-  Neil Young sings Dreamer of Pictures, I run in the night. You see us together chasing the moonlight.  Who could Neil Young live with for the rest of his life?
+  Neil Young sings Dreamer of Pictures, I run in the night. You see us together chasing the moonlight. Who could Neil Young live with for the rest of his life?
 
 Answers:
   1: >
@@ -34227,7 +34230,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -34290,7 +34293,7 @@ SchemaVersion: 1
 ID: 38ee217d-ec7a-4a3d-8515-c93a23a3aba6
 
 Question: |
-  Which of the following bands are known for the songs Slide It In,  Slow and Easy, and Love Ain't No Stranger?
+  Which of the following bands are known for the songs Slide It In, Slow and Easy, and Love Ain't No Stranger?
 
 Answers:
   1: >
@@ -34311,7 +34314,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -34370,7 +34373,7 @@ SchemaVersion: 1
 ID: 8a0e7305-ac0d-464f-91cc-1ac870a3d267
 
 Question: |
-  Who was the lead vocalist for the band Winger, known for the 1988  song Seventeen?
+  Who was the lead vocalist for the band Winger, known for the 1988 song Seventeen?
 
 Answers:
   1: >
@@ -34391,15 +34394,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 206dbfe1-8572-4775-a177-322ecdf66896
 
 Question: |
-  Like Bing Crosby and Frank Sinatra before him, Elvis Presley became the newest heartthrob at the microphone.  This time, however, the teen idol brought a new form of music to the mainstream - rock and roll.
-  This 1954 hit by Elvis is arguably the first rock and roll record.
+  Like Bing Crosby and Frank Sinatra before him, Elvis Presley became the newest heartthrob at the microphone. This time, however, the teen idol brought a new form of music to the mainstream - rock and roll. This 1954 hit by Elvis is arguably the first rock and roll record.
 
 Answers:
   1: >
@@ -34420,15 +34422,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: a4d09c33-e07e-4a36-9c01-684d76b66412
 
 Question: |
-  By the early 1960s this new form of music had started to get watered down.  The rawness and rough edges were gone, and rock and roll seemed destined for blandness.
-  This artist released such radio friendly songs as Roses Are Red (My Love), Blue on Blue and Blue Velvet.
+  By the early 1960s this new form of music had started to get watered down. The rawness and rough edges were gone, and rock and roll seemed destined for blandness. This artist released such radio friendly songs as Roses Are Red (My Love), Blue on Blue and Blue Velvet.
 
 Answers:
   1: >
@@ -34449,15 +34450,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 859c9454-fadd-4045-81f9-95fcfdb1f67a
 
 Question: |
-  A second era in rock music began with the arrival of the Fab Four.  The Beatles would breathe new life into rock  roll and become the most successful and influential band of all time.
-  Which of the following bands were NOT part of the so-called British Invasion?
+  A second era in rock music began with the arrival of the Fab Four. The Beatles would breathe new life into rock & roll and become the most successful and influential band of all time. Which of the following bands were NOT part of the so-called British Invasion?
 
 Answers:
   1: >
@@ -34478,15 +34478,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: e32383d0-ffb6-4de5-b674-082b2b705259
 
 Question: |
-  By the late 1960s, rock music started to get adventurous.  Even the Monkees were releasing psychedelic music, and The Beatles made the LP into an art form with Revolver and Sgt. Pepper.
-  Which psychedelic pioneer released the influential album, Piper at the Gates of Dawn, in 1967?
+  By the late 1960s, rock music started to get adventurous. Even the Monkees were releasing psychedelic music, and The Beatles made the LP into an art form with Revolver and Sgt. Pepper. Which psychedelic pioneer released the influential album, Piper at the Gates of Dawn, in 1967?
 
 Answers:
   1: >
@@ -34507,15 +34506,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: c919e84e-813a-4973-86fe-7bef31435c24
 
 Question: |
-  In the early 1970s, there was a reaction against the over-the-top excesses of psychedelic music.  The singer-songwriter movement was psychedelic musics polar opposite, and often nothing more than a musician and his or her acoustic guitar.
-  This singer-songwriter released You've Got a Friend in 1971.
+  In the early 1970s, there was a reaction against the over-the-top excesses of psychedelic music. The singer-songwriter movement was psychedelic music's polar opposite, and often nothing more than a musician and his or her acoustic guitar. This singer-songwriter released You've Got a Friend in 1971.
 
 Answers:
   1: >
@@ -34536,15 +34534,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 85a339a0-1e52-4b93-836b-fbc0becb15c2
 
 Question: |
-  In the early 1970s, bands like Led Zeppelin and Grand Funk Railroad initiated a form of rock devised specifically for large concert venues.  By mid-decade, stadium or arena rock was in full swing, and bands with big sounds like Boston and Queen dominated the music scene until the 1980s.
-  Which of the following arena-rock bands released the singles Come Sail Away, Babe, and Lady?
+  In the early 1970s, bands like Led Zeppelin and Grand Funk Railroad initiated a form of rock devised specifically for large concert venues. By mid-decade, stadium or arena rock was in full swing, and bands with big sounds like Boston and Queen dominated the music scene until the 1980s. Which of the following arena-rock bands released the singles Come Sail Away, Babe, and Lady?
 
 Answers:
   1: >
@@ -34565,15 +34562,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 49bbed5c-2c5c-4e62-becc-532ec73b8175
 
 Question: |
-  Punk rock was largely a reaction against stadium filling bands like Pink Floyd and other so-called pretentious rock acts.  Punk songs were short and raw, and would never dream of containing long guitar solos or complex themed albums like their arena rock enemies.
-  What was the name of the Sex Pistols controversial lead singer?
+  Punk rock was largely a reaction against stadium filling bands like Pink Floyd and other so-called pretentious rock acts. Punk songs were short and raw, and would never dream of containing long guitar solos or complex themed albums like their arena rock enemies. What was the name of the Sex Pistols controversial lead singer?
 
 Answers:
   1: >
@@ -34594,15 +34590,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: d7e90ef0-0d28-42cb-8824-b1a9a330b9ff
 
 Question: |
-  Punk rock was, by its very nature, destined to self-destruct.  Many punk bands like Blondie began to morph into a friendlier brand of music called New Wave. This shift coincided with a new television channel called MTV that suited their aristic style perfectly.
-  Which of the following former punk musicians became New Wave with the release of the albums: Kings of the Wild Frontier and Prince Charming?
+  Punk rock was, by its very nature, destined to self-destruct. Many punk bands like Blondie began to morph into a friendlier brand of music called New Wave. This shift coincided with a new television channel called MTV that suited their artistic style perfectly. Which of the following former punk musicians became New Wave with the release of the albums: Kings of the Wild Frontier and Prince Charming?
 
 Answers:
   1: >
@@ -34623,14 +34618,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 14659a6a-b456-467c-8f75-6fa165553bee
 
 Question: |
-  Heavy metal had its origins with Black Sabbath back in 1970, but it was this bands 1980 heavy metal masterpiece, British Steel, that sent metal on its path to world domination.  By the latter half of the 1980s, bands like Ratt, Def Leppard, and Motley Crue would emerge that were perfectly suited for the excesses that characterized the 80s.
+  Heavy metal had its origins with Black Sabbath back in 1970, but it was this bands 1980 heavy metal masterpiece, British Steel, that sent metal on its path to world domination. By the latter half of the 1980s, bands like Ratt, Def Leppard, and Motley Crue would emerge that were perfectly suited for the excesses that characterized the 80s.
 
 Answers:
   1: >
@@ -34651,7 +34646,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -34686,8 +34681,7 @@ SchemaVersion: 1
 ID: 5d28fbf7-52ed-42cd-aa22-e00b3ba8d9a6
 
 Question: |
-  The 2000s so far (2008) find rock music in a definite downward slope.  Hip Hop and RB dominate the charts, and rock music seems to be unable to produce any bands that can create much of an impact.   Most rock bands are either a hybrid (like rap-metal or pop-punk) or a revival of something old (like garage rock).
-  Which garage rock revival band consists of only two members, and began their career in Detroit?
+  The 2000s find rock music in a downward slope. Hip Hop and R&B dominate the charts, and rock music seems to be unable to produce any bands that can create much of an impact. Most rock bands are either a hybrid (like rap-metal or pop-punk) or a revival of something old (like garage rock). Which garage rock revival band consists of only two members, and began their career in Detroit?
 
 Answers:
   1: >
@@ -34708,7 +34702,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -34743,7 +34737,7 @@ SchemaVersion: 1
 ID: 3a9dc5e5-b177-494e-b9ce-9231ecdffd42
 
 Question: |
-  Its common knowledge among Eric Clapton fans that his song, Tears in Heaven was written about his son who died from a fall from a window screen.  What was the boys name?
+  It's common knowledge among Eric Clapton fans that his song Tears in Heaven was written about his son who died from a fall from a window screen. What was the boy's name?
 
 Answers:
   1: >
@@ -34764,7 +34758,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -34827,7 +34821,7 @@ SchemaVersion: 1
 ID: 53c23857-716b-4fd9-a323-88ed95a8d0b8
 
 Question: |
-  J.J. Cale wrote Cocaine, which Eric Clapton made a hit.  Which song, made famous by Lynyrd Skynyrd was also written by J.J. Cale?
+  J.J. Cale wrote Cocaine, which Eric Clapton made a hit. Which song, made famous by Lynyrd Skynyrd was also written by J.J. Cale?
 
 Answers:
   1: >
@@ -34848,7 +34842,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -34883,7 +34877,7 @@ SchemaVersion: 1
 ID: 0820f12b-bb24-4d6b-9ccb-df2cedab48f8
 
 Question: |
-  In June 2004, Eric Clapton had a fundraiser in Dallas, TX, for his Crossroads Centre in Antigua.  What is the Crossroads Centre?
+  In June 2004, Eric Clapton had a fundraiser in Dallas, TX, for his Crossroads Centre in Antigua. What is the Crossroads Centre?
 
 Answers:
   1: >
@@ -34904,7 +34898,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -35504,7 +35498,7 @@ SchemaVersion: 1
 ID: 79bb7e30-17f1-4860-91dc-66295848d526
 
 Question: |
-  What rock band performed  the song Machinehead?
+  What rock band performed the song Machinehead?
 
 Answers:
   1: >
@@ -35525,7 +35519,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -36000,7 +35994,7 @@ SchemaVersion: 1
 ID: 807f8b2e-d4e1-4f73-923c-e592b448271c
 
 Question: |
-  Which of these completes the lyric from the song,  Long Cool Woman by The Hollies: She was a long cool woman ......?
+  Which of these completes the lyric from the song, Long Cool Woman by The Hollies: She was a long cool woman ......?
 
 Answers:
   1: >
@@ -36021,7 +36015,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -36108,7 +36102,7 @@ SchemaVersion: 1
 ID: 53d87a58-4778-461a-8667-24cb1c35927a
 
 Question: |
-  During this period composers began to seek beauty through simplicity in music with only one music line.  Mozart and Beethoven created their masterpieces.
+  During this period composers began to seek beauty through simplicity in music with only one music line. Mozart and Beethoven created their masterpieces.
 
 Answers:
   1: >
@@ -36129,7 +36123,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -36164,7 +36158,7 @@ SchemaVersion: 1
 ID: 161161cc-8b67-496f-9cf0-4fad0ad4af7a
 
 Question: |
-  It was typical for the music of this period to create atmosphere or a mood, describing nothing definite.  Lîsle Joyeuse (The Island of Joy) by Claude Debussy is a typical example of that, due to  the lack of characteristic themes.
+  It was typical for the music of this period to create atmosphere or a mood, describing nothing definite. Lîsle Joyeuse (The Island of Joy) by Claude Debussy is a typical example of that, due to the lack of characteristic themes.
 
 Answers:
   1: >
@@ -36185,7 +36179,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -36556,7 +36550,7 @@ SchemaVersion: 1
 ID: 59f9a45d-db01-47ee-b5a1-c88ccf79213a
 
 Question: |
-  The theme music for 2001 A Space Odyssey  was composed by this man.
+  The theme music for 2001 A Space Odyssey was composed by this man.
 
 Answers:
   1: >
@@ -36577,7 +36571,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -36804,7 +36798,7 @@ SchemaVersion: 1
 ID: 5f9b4643-48d0-4dba-acfd-0bc53fe7ae25
 
 Question: |
-  This group was among the first artists to abandon punk in favor of the new wave.  Notable hits include Friend or Foe, Kings of the Wild Frontier and Goody Two Shoes.
+  This group was among the first artists to abandon punk in favor of the new wave. Notable hits include Friend or Foe, Kings of the Wild Frontier and Goody Two Shoes.
 
 Answers:
   1: >
@@ -36812,7 +36806,7 @@ Answers:
   2: >
     The Jam
   3: >
-    Adam  the Ants
+    Adam & the Ants
   4: >
     Roxy Music
 
@@ -36825,7 +36819,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -36972,7 +36966,7 @@ SchemaVersion: 1
 ID: 323b2544-581b-47b6-b0f3-116039a6969f
 
 Question: |
-  This groups 1982 album, The Hurting, contained the U.K. top 5 hits Mad World, Pale Shelter, and Change.  Their 1984 follow up LP was a much bigger success, going quintuple-platinum.
+  This group's 1982 album The Hurting contained the U.K. top 5 hits Mad World, Pale Shelter, and Change. Their 1984 follow up LP was a much bigger success, going quintuple-platinum.
 
 Answers:
   1: >
@@ -36993,7 +36987,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -37196,7 +37190,7 @@ SchemaVersion: 1
 ID: 99f555c9-5eda-4d06-9b2e-e6bc0911234e
 
 Question: |
-  The song featured in the sound clip was released by this artist in 1982 from their album After the Snow.  The song was included in the movie Valley Girl (1983).
+  This group releases a song in 1982 in their album After the Snow, which was included in the movie Valley Girl (1983).
 
 Answers:
   1: >
@@ -37217,7 +37211,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -37364,7 +37358,7 @@ SchemaVersion: 1
 ID: 4e57b0d6-b767-4c80-9ee4-4166de5a1242
 
 Question: |
-  In the 70s and early 80s, heavy metal was gritty and hard-hitting (see AC/DC and Black Sabbath).  By the mid to late 80s, it had mutated into what is now called hair metal (see Warrant and Winger).  Which hair band released the song featured in the audio clip, easily recognizable by its keyboard intro?
+  In the '70s and early '80s, heavy metal was gritty and hard-hitting; think AC/DC and Black Sabbath. By the mid to late '80s, it had mutated into what is now called hair metal; think Warrant and Winger. Which hair band released a song easily recognizable by its keyboard intro?
 
 Answers:
   1: >
@@ -37385,7 +37379,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -38177,7 +38171,7 @@ SchemaVersion: 1
 ID: 3b2a95e8-9746-4877-b2a3-0a167f762713
 
 Question: |
-  The lyrics of  Ramble On, a song from Led Zeppelins 1969 album Led Zeppelin II, are influenced by which epic high fantasy saga?
+  The lyrics of Ramble On, a song from Led Zeppelin's 1969 album Led Zeppelin II, are influenced by which epic high fantasy saga?
 
 Answers:
   1: >
@@ -38198,7 +38192,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---

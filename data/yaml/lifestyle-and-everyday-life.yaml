@@ -166,6 +166,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 09ceca63-b3f8-4fbf-ad04-ce6c2c7422b8
+
+Question: |
+  If your car starts to skid on a slippery road, you should do this.
+
+Answers:
+  1: >
+    Lock your brakes until you come to a full stop.
+  2: >
+    Steer toward the side of the road to get off the wet pavement.
+  3: >
+    Brake quickly and keep the wheel straight.
+  4: >
+    Steer in the direction you want the front wheels to go.
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: c39fd4c1-14cf-4cdc-b74e-0a5f049c373f
 
 Question: |

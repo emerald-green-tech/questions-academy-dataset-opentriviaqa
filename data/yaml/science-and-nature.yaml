@@ -2710,6 +2710,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 4f47c592-dd5f-4fe2-8a72-8e61443a6876
+
+Question: |
+  On May 22, 1960, an earthquake with magnitude of 9.5 was recorded in which country?
+
+Answers:
+  1: >
+    Taiwan
+  2: >
+    Japan
+  3: >
+    Chile
+  4: >
+    China
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 22ed7acb-1010-42e6-add6-cfb3db3cb7bf
 
 Question: |

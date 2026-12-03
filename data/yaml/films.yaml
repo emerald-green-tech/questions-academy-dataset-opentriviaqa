@@ -100426,7 +100426,7 @@ SchemaVersion: 1
 ID: 8cac43a4-f117-4178-ae5f-612c4a11d910
 
 Question: |
-  Where did JB and KG stop to eat in the movie Tenacious D, while they were on their way to the Rock  Roll History Museum?
+  Where did JB and KG stop to eat in the movie Tenacious D, while they were on their way to the Rock & Roll History Museum?
 
 Answers:
   1: >
@@ -100447,7 +100447,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -105169,7 +105169,7 @@ SchemaVersion: 1
 ID: 75f9ef95-51fd-4c5c-b4d9-a5bf13694ff0
 
 Question: |
-  Danny Zuko, one of the main characters in the movie Grease, received a lettermans sweater  for which sport?
+  Danny Zuko, one of the main characters in the movie Grease, received a letterman's sweater for which sport?
 
 Answers:
   1: >
@@ -105190,7 +105190,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -106112,7 +106112,7 @@ SchemaVersion: 1
 ID: 9da47665-9a10-4a9b-b179-fd31809ac980
 
 Question: |
-  What 1960 movie, directed by John Sturges, is an American remake of the Japanese movie  Shichinin no samurai?
+  What 1960 movie, directed by John Sturges, is an American remake of the Japanese movie Shichinin no samurai?
 
 Answers:
   1: >
@@ -106133,7 +106133,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -106273,7 +106273,7 @@ SchemaVersion: 1
 ID: 15278a09-29b4-4ed6-86e3-e232376fbf8c
 
 Question: |
-  During the Bonnie Situation act in Pulp Fiction, Vincent and Jules have to wear Jimmys clothes after they clean up.  What is the name of the school on Vincents t-shirt?
+  During the Bonnie Situation act in Pulp Fiction, Vincent and Jules have to wear Jimmy's clothes after they clean up. What is the name of the school on Vincent's t-shirt?
 
 Answers:
   1: >
@@ -106294,7 +106294,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -106827,7 +106827,7 @@ SchemaVersion: 1
 ID: ae2e8a7f-cfc9-4aeb-b127-43ce2bec15b5
 
 Question: |
-  This actor played William Munny the 1992 movie Unforgiven.  William was an old  bounty hunter, who had turned into a widowed pig farmer with two kids.
+  This actor played William Munny the 1992 movie Unforgiven. William was an old bounty hunter, who had turned into a widowed pig farmer with two kids.
 
 Answers:
   1: >
@@ -106848,7 +106848,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -106939,13 +106939,13 @@ SchemaVersion: 1
 ID: 08985b8e-d54d-415b-8a95-93282f27054c
 
 Question: |
-  Toward the end of this movie, the sheriff and a gang of train robbers are shooting at each other on a moving train.  Stuntman Bob Morgan was playing one of the robbers, when suddenly the chains holding some logs together snapped and he was crushed. Morgan was badly injured and almost died.
+  Toward the end of this movie, the sheriff and a gang of train robbers are shooting at each other on a moving train. Stuntman Bob Morgan was playing one of the robbers, when suddenly the chains holding some logs together snapped and he was crushed. Morgan was badly injured and almost died.
 
 Answers:
   1: >
     How the West Was Won
   2: >
-    Devils Canyon
+    Devil's Canyon
   3: >
     Gun Fury
   4: >
@@ -106960,14 +106960,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: ab5e4be8-40f0-4bfd-95fb-528bcde1815d
 
 Question: |
-  Blazing Saddles was a comedy western about  the first Black sheriff in the west. Do you know who played the role of Sheriff Bart?
+  Blazing Saddles was a comedy western about the first Black sheriff in the west. Do you know who played the role of Sheriff Bart?
 
 Answers:
   1: >
@@ -106988,7 +106988,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -107603,7 +107603,9 @@ SchemaVersion: 1
 ID: b9ef7921-43b2-4a7e-b742-185b4194fec5
 
 Question: |
-  Which movie is the following tag line from:  Fear can hold you prisoner. Hope can set you free.
+  Which movie is the following tag line from?
+  
+  > Fear can hold you prisoner. Hope can set you free.
 
 Answers:
   1: >
@@ -107624,7 +107626,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -107911,7 +107913,7 @@ SchemaVersion: 1
 ID: a7b71165-0277-4ab0-997f-515550ba3b90
 
 Question: |
-  The setting is a campfire. Gathered around are Captain America, Billy, and the lawyer, George Hanson.  The lawyer looks around and says, Nic-nic-nic. What cult movie are you watching?
+  The setting is a campfire. Gathered around are Captain America, Billy, and the lawyer, George Hanson. The lawyer looks around and says, Nic-nic-nic. What cult movie are you watching?
 
 Answers:
   1: >
@@ -107932,7 +107934,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -108704,7 +108706,7 @@ SchemaVersion: 1
 ID: d3684af2-59b8-43d9-a531-69032fa3482a
 
 Question: |
-  In Return of the Jedi, Luke severs one of Darth Vaders body parts in a lightsaber fight.  What part does Vader lose?
+  In Return of the Jedi, Luke severs one of Darth Vader's body parts in a lightsaber fight. What part does Vader lose?
 
 Answers:
   1: >
@@ -108725,7 +108727,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -108784,8 +108786,7 @@ SchemaVersion: 1
 ID: 97cb7c30-5b4a-4cf6-ac19-adc607ebbf26
 
 Question: |
-  Cute little Gertie from E. T.  was no where in evidence when this actress played a evil Lolita
-  who seduces her friends dad, kills the mother and tries to frame her  friend  for murder.  What actress is  Poison Ivy?
+  Cute little Gertie from E. T. was no where in evidence when this actress played an evil Lolita who seduces her friend's dad, kills the mother and tries to frame her friend for murder. What actress is Poison Ivy?
 
 Answers:
   1: >
@@ -108806,7 +108807,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -108981,7 +108982,7 @@ SchemaVersion: 1
 ID: 9509b64f-0753-48ea-baeb-e4917c4fca23
 
 Question: |
-  Who plays the  suicidal uncle Frank in the movie Little Miss Sunshine?
+  Who plays the suicidal uncle Frank in the movie Little Miss Sunshine?
 
 Answers:
   1: >
@@ -109002,7 +109003,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -109065,7 +109066,7 @@ SchemaVersion: 1
 ID: ef324e3a-3dbf-45ba-9b5f-92bd2f19ce51
 
 Question: |
-  This actress, better known as Chloe on the TV show 24,  plays the helpful Pageant  Assistant, Pam, in Little Miss Sunshine.
+  This actress, better known as Chloe on the TV show 24, plays the helpful Pageant Assistant, Pam, in Little Miss Sunshine.
 
 Answers:
   1: >
@@ -109086,7 +109087,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -109121,7 +109122,7 @@ SchemaVersion: 1
 ID: 65713cc0-ea88-436c-93e8-f39f5b0a12b4
 
 Question: |
-  This actor, who played the brother, Dwayne, in Little Miss Sunshine, won rave reviews for his  role in L.I.E.
+  This actor, who played the brother, Dwayne, in Little Miss Sunshine, won rave reviews for his role in L.I.E.
 
 Answers:
   1: >
@@ -109142,7 +109143,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -109581,7 +109582,7 @@ SchemaVersion: 1
 ID: f1584641-f078-4253-aaef-37b2be0af874
 
 Question: |
-  Sheen levels the AK-47 at the wounded Barnes, whom he knows is responsible for the death of Elias.  Barnes tells him in disgust to just "Do it!", so he does, shooting Barnes three times in the chest. Name the movie this climactic scene is from.
+  Sheen levels the AK-47 at the wounded Barnes, whom he knows is responsible for the death of Elias. Barnes tells him in disgust to just "Do it!", so he does, shooting Barnes three times in the chest. Name the movie this climactic scene is from.
 
 Answers:
   1: >
@@ -109602,7 +109603,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -109833,7 +109834,7 @@ SchemaVersion: 1
 ID: c1d9c464-e15e-474d-9204-af887717f9cb
 
 Question: |
-  James Bond is assigned what  weapon in the movie Dr. No?
+  James Bond is assigned what weapon in the movie Dr. No?
 
 Answers:
   1: >
@@ -109854,7 +109855,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -109928,34 +109929,6 @@ Answers:
     Warren Zevon
   4: >
     Randy Newman
-
-Correct: 3
-
-Explanation: |
-  None
-
-Active:
-  True
-
-Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
-
-SchemaVersion: 1
----
-ID: 3f02501f-1ae1-46cc-9836-2003b48d9cad
-
-Question: |
-  Considered by many to be the successor to Edgar Allan Poe, this author of early 20th century supernatural tales has been an inspiration to many a musician.  The heavy metal band, Metallica, has recorded songs inspired by his works, and the prog rock band, Caravan, recorded the song Cthlu Thlu (1973) which was also inspired by his horror fiction (audio clip).
-
-Answers:
-  1: >
-    Jorge Luis Borges
-  2: >
-    Algernon Blackwood
-  3: >
-    H. P. Lovecraft
-  4: >
-    Peter Straub
 
 Correct: 3
 
@@ -110101,34 +110074,6 @@ Answers:
     The Exorcist
 
 Correct: 4
-
-Explanation: |
-  None
-
-Active:
-  True
-
-Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
-
-SchemaVersion: 1
----
-ID: 22c43305-d2c4-4922-81d9-047897731ba7
-
-Question: |
-  With its vivid references to death, It would be hard to find a song more dark and haunting than the tune featured in the audio clip.  Which group recorded this hit back in 1976?
-
-Answers:
-  1: >
-    Santana
-  2: >
-    Blue Öyster Cult
-  3: >
-    Steely Dan
-  4: >
-    Foghat
-
-Correct: 2
 
 Explanation: |
   None
@@ -110452,7 +110397,7 @@ SchemaVersion: 1
 ID: 59947e77-6087-40e6-a140-371b434c8088
 
 Question: |
-  In James Bonds Goldfinger, 007 knows the name of the villains plan, and this saves his life.  What was the name?
+  In James Bond's Goldfinger, 007 knows the name of the villains plan, and this saves his life. What was the name?
 
 Answers:
   1: >
@@ -110473,7 +110418,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -110704,7 +110649,7 @@ SchemaVersion: 1
 ID: d2232153-d61b-4816-a15d-2bf34d339852
 
 Question: |
-  In the motion picture, Thunderball, she befriends James Bond and puts him on the trail of  the villain, who happens to be her guardian.
+  In the motion picture Thunderball, she befriends James Bond and puts him on the trail of the villain, who happens to be her guardian.
 
 Answers:
   1: >
@@ -110725,7 +110670,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -113779,7 +113724,7 @@ SchemaVersion: 1
 ID: dfb86dca-c36d-442b-9b6e-99ffeaa73669
 
 Question: |
-  What is the name of the artifact that Indiana Jones steals from the tomb raiders in the cave, loses it,  and then recovers it 26 years later off the Portuguese Coast?
+  What is the name of the artifact that Indiana Jones steals from the tomb raiders in the cave, loses it, and then recovers it 26 years later off the Portuguese Coast?
 
 Answers:
   1: >
@@ -113800,7 +113745,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -114549,38 +114494,10 @@ Notes: >
 
 SchemaVersion: 1
 ---
-ID: b5bbaf40-91c9-44f9-83d0-afa2caf95944
-
-Question: |
-  Gojira is the result of combining two Japanese words.  What do these two words mean in English?
-
-Answers:
-  1: >
-    Whale and Ape
-  2: >
-    Swim and Stomp
-  3: >
-    King and Monster
-  4: >
-    Lizard and Demon
-
-Correct: 1
-
-Explanation: |
-  None
-
-Active:
-  True
-
-Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
-
-SchemaVersion: 1
----
 ID: a319061a-0815-40a5-8d97-a3baaecf37fa
 
 Question: |
-  In Son of Godzilla (1967) the Big Guy has an offspring who looks nothing like him; in fact, his son is cute and cuddly.  What is the name of Godzillas son?
+  In Son of Godzilla (1967) the Big Guy has an offspring who looks nothing like him; in fact, his son is cute and cuddly. What is the name of Godzilla's son?
 
 Answers:
   1: >
@@ -114601,7 +114518,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -114664,7 +114581,7 @@ SchemaVersion: 1
 ID: c182ea80-3e58-45a9-b8b4-0d2ff438031c
 
 Question: |
-  In 1995, a new Godzilla movie was released with the tagline Godzilla Dies.  Who was the Big Guys enemy in this film?
+  In 1995, a new Godzilla movie was released with the tagline Godzilla Dies. Who was the Big Guy's enemy in this film?
 
 Answers:
   1: >
@@ -114685,14 +114602,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 91b531b4-42e4-42e5-b74b-a7a33024f189
 
 Question: |
-  In 2001, a Godzilla film was released, subtitled Giant Monsters All-Out Attack, which is considered one of the best of the series.  While many monsters appear in this movie, which monster is NOT featured in the film?
+  In 2001, a Godzilla film was released, subtitled Giant Monster's All-Out Attack, which is considered one of the best of the series. While many monsters appear in this movie, which monster is NOT featured in the film?
 
 Answers:
   1: >
@@ -114713,14 +114630,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 03d43a98-aa68-48fe-baee-2defc91bccb6
 
 Question: |
-  This movie released in 2004 has the following tag:  What's the worst thing you ever did?  It stars Kevin Bacon and Kyra Sedgwick.
+  This movie released in 2004 has the following tag: What's the worst thing you ever did? It stars Kevin Bacon and Kyra Sedgwick.
 
 Answers:
   1: >
@@ -114741,7 +114658,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -114772,7 +114689,7 @@ SchemaVersion: 1
 ID: 040635ce-802d-4b39-8216-b60462da1763
 
 Question: |
-  Name the 1985 movie about a bar-owner in Texas who's certain that his wife is cheating on him.  He hires a private detective to spy on her and discovers that she is.  He then asks the investigator to kill her and her lover.
+  Name the 1985 movie about a bar-owner in Texas who's certain that his wife is cheating on him. He hires a private detective to spy on her and discovers that she is. He then asks the investigator to kill her and her lover.
 
 Answers:
   1: >
@@ -114793,14 +114710,16 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: d0403109-1d4d-46de-a40b-180a55845e04
 
 Question: |
-  These are the last lines spoken in this 1992 movie by Robert Rodriguez which was set up as a prequel to Desperado.  All I wanted was to be a ***, like my ancestors. But the city I thought would bring me luck brought only a curse.  I lost my guitar, my hand, and her.  With this injury, I may never play the guitar again.  Without her, I have no love.  But with the dog and the weapons, I'm prepared for the future.
+  These are the last lines spoken in this 1992 movie by Robert Rodriguez which was set up as a prequel to Desperado:
+  
+  > All I wanted was to be a ***, like my ancestors. But the city I thought would bring me luck brought only a curse. I lost my guitar, my hand, and her. With this injury, I may never play the guitar again. Without her, I have no love. But with the dog and the weapons, I'm prepared for the future.
 
 Answers:
   1: >
@@ -114821,7 +114740,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -114852,7 +114771,7 @@ SchemaVersion: 1
 ID: 53a16d97-44e5-472f-83a2-8c351988c512
 
 Question: |
-  This 2002 movie revolves around the lives of 3 women who reach critical turning points in their lives.  The 3 women are played by Parker Posey, Kyra Sedgwick and Fairuza Balk.
+  This 2002 movie revolves around the lives of 3 women who reach critical turning points in their lives. The 3 women are played by Parker Posey, Kyra Sedgwick and Fairuza Balk.
 
 Answers:
   1: >
@@ -114873,7 +114792,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -116412,7 +116331,7 @@ SchemaVersion: 1
 ID: 96802f1b-d6c3-47f3-b770-19b564922547
 
 Question: |
-  The main characters from the movie Say Anything are Lloyd and Diane.  What are their last names?
+  The main characters from the movie Say Anything are Lloyd and Diane. What are their last names?
 
 Answers:
   1: >
@@ -116433,7 +116352,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -118787,34 +118706,6 @@ Notes: >
 
 SchemaVersion: 1
 ---
-ID: e4cca748-24af-4749-a156-f84dac8c505f
-
-Question: |
-  Which jazz musician sang  Weve Got  All The Time In The World, in On Her Majestys Secret Service?
-
-Answers:
-  1: >
-    Louis Armstrong
-  2: >
-    Nat King Cole
-  3: >
-    Perry Como
-  4: >
-    Smokey Robinson
-
-Correct: 1
-
-Explanation: |
-  None
-
-Active:
-  True
-
-Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
-
-SchemaVersion: 1
----
 ID: 5d1d93e3-8e80-43ff-a728-a72bd6c99fb3
 
 Question: |
@@ -119430,7 +119321,7 @@ SchemaVersion: 1
 ID: 0814e5bb-b615-43dc-906a-a9c9d8fbafc2
 
 Question: |
-  In the 2000 comedy movie Me, Myself  Irene, starring Jim Carrey and Renee Zellweger, Hank had plastic surgery to change this part of his body.
+  In the 2000 comedy movie Me, Myself & Irene, starring Jim Carrey and Renee Zellweger, Hank had plastic surgery to change this part of his body.
 
 Answers:
   1: >
@@ -119451,7 +119342,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -120394,8 +120285,8 @@ ID: 2466b189-056b-4e7d-a8e5-13722919f8b1
 
 Question: |
   The new recruits are taking turns introducing themselves in the barracks in the movie Stripes. Complete the following analogy:
-  John Winger:  I'm gonna volunteer my leadership to this platoon. An Army without leaders
-  is like....
+  
+  > John Winger: I'm gonna volunteer my leadership to this platoon. An Army without leaders is like...
 
 Answers:
   1: >
@@ -120416,7 +120307,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -121325,7 +121216,7 @@ SchemaVersion: 1
 ID: 0c735238-f0bd-43d3-b7e1-304670d89167
 
 Question: |
-  This 1967 Roman Polanski film has been produced as a musical called  Dance of the Vampires.
+  This 1967 Roman Polanski film has been produced as a musical called Dance of the Vampires.
 
 Answers:
   1: >
@@ -121346,7 +121237,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -122090,10 +121981,11 @@ ID: 6031b12b-18cb-4a4b-9166-3f36c47f836d
 
 Question: |
   What movie starring Ron Perlman is this exchange from?
-  X: [while stitching up  forearm] How long did he touch you?
-  Y: I don't know? About 5 seconds?
-  X: [pulls three eggs out of his forearm] Touched you five seconds, laid three eggs.
-  Y: Didn't even buy me a drink.
+  
+  > X: [while stitching up forearm] How long did he touch you?<br />
+  > Y: I don't know? About 5 seconds?<br />
+  > X: [pulls three eggs out of his forearm] Touched you five seconds, laid three eggs.<br />
+  > Y: Didn't even buy me a drink.
 
 Answers:
   1: >
@@ -122114,7 +122006,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -122177,7 +122069,7 @@ SchemaVersion: 1
 ID: e26fee57-02bf-4f99-9a46-1d2ce451da28
 
 Question: |
-  What is the initial purpose of Roul Dukes trip  to Las Vegas in the movie Fear and Loathing in Las Vegas?
+  What is the initial purpose of Roul Duke's trip to Las Vegas in the movie Fear and Loathing in Las Vegas?
 
 Answers:
   1: >
@@ -122198,7 +122090,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -122345,7 +122237,7 @@ SchemaVersion: 1
 ID: fe69693d-68a1-49c8-8601-94eae27bb860
 
 Question: |
-  In the beginning of  the movie Fear and Loathing in Las Vegas, the main characters pick up a hitch-hicker. He has a T-Shirt with artwork by the illustrator of the book, Ralph Steadman, printed on it. What is the drawing on his T-shirt of?
+  In the beginning of the movie Fear and Loathing in Las Vegas, the main characters pick up a hitchhiker. He has a T-Shirt with artwork by the illustrator of the book, Ralph Steadman, printed on it. What is the drawing on his T-shirt of?
 
 Answers:
   1: >
@@ -122366,7 +122258,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -124307,7 +124199,7 @@ SchemaVersion: 1
 ID: 1e3c6310-8173-46f7-a1e9-c6c81c911093
 
 Question: |
-  Which is  true about the final scene of Rabbit Test?
+  Which is true about the final scene of Rabbit Test?
 
 Answers:
   1: >
@@ -124315,7 +124207,7 @@ Answers:
   2: >
     It is staged as a Nativity scene.
   3: >
-    The United Nations declares the films star a World Citizen for saving  the world from starvation.
+    The United Nations declares the film's star a World Citizen for saving the world from starvation.
   4: >
     The rabbit farmer become President of the United States.
 
@@ -124328,7 +124220,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -124939,7 +124831,7 @@ SchemaVersion: 1
 ID: dbb92c42-07dd-4f89-9dc4-23f57779ca46
 
 Question: |
-  This 2004 movie is about a secret organization during the reign of the Tang dynasty in China that rises up and opposes the government.  Star Zhang Ziyi lived with a blind girl to prepare for her role as a blind dancer who is suspected of being the daughter of the organizations leader.
+  This 2004 movie is about a secret organization during the reign of the Tang dynasty in China that rises up and opposes the government. Star Zhang Ziyi lived with a blind girl to prepare for her role as a blind dancer who is suspected of being the daughter of the organizations leader.
 
 Answers:
   1: >
@@ -124960,7 +124852,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -124995,7 +124887,7 @@ SchemaVersion: 1
 ID: 866c8f2f-46d2-40b7-ab14-92c18de7dbe5
 
 Question: |
-  The 2001 Japanese animated movie Spirited Away is about  Chichiro and her parents being trapped in what seems to be a deserted amusement park.
+  The 2001 Japanese animated movie Spirited Away is about Chichiro and her parents being trapped in what seems to be a deserted amusement park.
 
 Answers:
   1: >
@@ -125012,14 +124904,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: ddf0b691-36d6-4439-aa8d-d912c49123be
 
 Question: |
-  What 1991 movie has this tag?  Each of us is matched somewhere in the world, by our exact double - someone who shares our thoughts and dreams
+  What 1991 movie has this tag? Each of us is matched somewhere in the world, by our exact double - someone who shares our thoughts and dreams.
 
 Answers:
   1: >
@@ -125040,14 +124932,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 1912ec65-c6cb-4c56-a934-cced0acff9bf
 
 Question: |
-  This 1972 Russian movie was the answer to Americas 2001:  A Space Odyssey. The Russian movie was later remade in 2002 with George Clooney.
+  This 1972 Russian movie was the answer to Americas 2001: A Space Odyssey. The Russian movie was later remade in 2002 with George Clooney.
 
 Answers:
   1: >
@@ -125068,7 +124960,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -125099,7 +124991,7 @@ SchemaVersion: 1
 ID: cfc884c5-48cb-4743-a763-18ea9dd82a27
 
 Question: |
-  This 1931 German film by Fritz Lang starred Peter Lorre and Ellen Widmann.  Lorre plays a psychotic murderer of children and is marked by other criminals who are feeling the fallout for his crimes.  Lang based the movie on an article he read about the serial killer Peter Kuerten from Duesseldorf.
+  This 1931 German film by Fritz Lang starred Peter Lorre and Ellen Widmann. Lorre plays a psychotic murderer of children and is marked by other criminals who are feeling the fallout for his crimes. Lang based the movie on an article he read about the serial killer Peter Kuerten from Duesseldorf.
 
 Answers:
   1: >
@@ -125120,7 +125012,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -128631,7 +128523,7 @@ SchemaVersion: 1
 ID: 5fa4b9b6-548d-46af-bb28-f554a57afc34
 
 Question: |
-  In the movie Appaloosa Jeremy Irons plays Randall Bragg, who claims to have a connection with a U.S. President.  Which president does he claim to know?
+  In the movie Appaloosa Jeremy Irons plays Randall Bragg, who claims to have a connection with a U.S. President. Which president does he claim to know?
 
 Answers:
   1: >
@@ -128652,7 +128544,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -128911,7 +128803,7 @@ SchemaVersion: 1
 ID: 500ef1ec-1fcd-4f4a-bba1-8fe38f3d3b0c
 
 Question: |
-  What did Mel Gibson, the director of  The Passion Of The Christ, intend initially concerning the language of the movie?
+  What did Mel Gibson, the director of The Passion Of The Christ, intend initially concerning the language of the movie?
 
 Answers:
   1: >
@@ -128932,7 +128824,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: movies. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -132879,6 +132771,30 @@ Answers:
     No
   2: >
     Yes
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: cee53265-79f5-4854-acd4-1523175c89f4
+
+Question: |
+  Director Oliver Stone appeared in his own movie, entitled The Doors.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
 
 Correct: 2
 

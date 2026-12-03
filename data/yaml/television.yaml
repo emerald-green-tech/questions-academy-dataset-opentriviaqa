@@ -4409,6 +4409,36 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 55abaa53-26c0-4cb0-a2f1-60cdc0d631c7
+
+Question: |
+  This line comes from the theme song of a television series about which famous American frontiersman?
+  
+  > What a _ _ _ _ _ what a doer, what a dream come a truer was he.
+
+Answers:
+  1: >
+    Bat Masterson
+  2: >
+    Daniel Boone
+  3: >
+    Davy Crockett
+  4: >
+    Wyatt Earp
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: fb422f34-dbbb-4f9a-b8f4-6541192e67bc
 
 Question: |

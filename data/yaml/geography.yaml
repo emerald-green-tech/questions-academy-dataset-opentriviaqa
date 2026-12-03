@@ -5374,6 +5374,86 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 8b847667-7f4a-4d6f-8165-58a9a53c28ff
+
+Question: |
+  The Atlantic Ocean has a greater average depth than the Indian Ocean.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: ac2e94fa-6ebe-4730-92fb-c1e0a98820d4
+
+Question: |
+  On September 13, 1922 a temperature of 135.9°F (57.7°C) was recorded in Al Aziziyah, a city in which African country?
+
+Answers:
+  1: >
+    Libya
+  2: >
+    Egypt
+  3: >
+    Morocco
+  4: >
+    Algeria
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 86274c31-80fc-4dcd-8167-0427c02fb9ae
+
+Question: |
+  What mountain, located in the Sentinel Range of the Ellesworth Mountains, is the highest mountain in Antarctica?
+
+Answers:
+  1: >
+    Vinson Massif
+  2: >
+    Mt. X
+  3: >
+    Mt. Cronas
+  4: >
+    Mt. South Pole
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 72b6072e-403b-46ac-9561-a18ab6b7f7d5
 
 Question: |
@@ -5390,6 +5470,34 @@ Answers:
     The Arctic Ocean
 
 Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 2da05d7d-e4ef-4127-a9cc-5fdbc6a7f1f8
+
+Question: |
+  This mega-city was originally a municipality, founded in 1521 by Fernán Cortés.
+
+Answers:
+  1: >
+    New York
+  2: >
+    Mexico City
+  3: >
+    Rio de Jenerio
+  4: >
+    New Delhi
+
+Correct: 2
 
 Explanation: |
   None
@@ -5430,6 +5538,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 8e71b3d4-dac6-4579-884c-f4e576f62e5b
+
+Question: |
+  Which one of the following countries borders Chile?
+
+Answers:
+  1: >
+    Brazil
+  2: >
+    Uraguay
+  3: >
+    Venezuela
+  4: >
+    Argentina
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 193d6778-6b5b-4874-9955-7b1b7cf65663
 
 Question: |
@@ -5446,6 +5582,271 @@ Answers:
     Russia
 
 Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 756f84c4-a805-49ab-bf08-fc7be0a289ed
+
+Question: |
+  Nepal is bordered by which of these countries?
+
+Answers:
+  1: >
+    Bangladesh
+  2: >
+    Laos
+  3: >
+    Myanmar
+  4: >
+    China
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 6106fd22-92ee-45f1-b778-c0569abbea09
+
+Question: |
+  Is there a country that borders Iceland?
+
+Answers:
+  1: >
+    No
+  2: >
+    Yes
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: f0840ab6-0add-45e5-882d-8650efcc3aed
+
+Question: |
+  Is there a country that borders Haiti?
+
+Answers:
+  1: >
+    No
+  2: >
+    Yes
+
+Correct: 2
+
+Explanation: |
+  The Dominican Republic shares a 391-kilometer land border with Haiti on the eastern side of the island of
+  Hispaniola.
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: a6775c11-eb7a-4f1f-9eb1-ffe79195f029
+
+Question: |
+  Which of these countries borders Belize?
+
+Answers:
+  1: >
+    Nicaragua
+  2: >
+    Panama
+  3: >
+    Honduras
+  4: >
+    Guatemala
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: eba70d3e-221c-4064-b146-8f779474ee74
+
+Question: |
+  New Zealand and Australia share a border.
+
+Answers:
+  1: >
+    True
+  2: >
+    False
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: c5cdc2fd-be0f-4de2-bda7-8d165920606e
+
+Question: |
+  Which of the following countries borders Djibouti?
+
+Answers:
+  1: >
+    Madagacar
+  2: >
+    Kenya
+  3: >
+    Ethiopia
+  4: >
+    Lestotho
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: c3bd4c2b-f72e-431a-b263-0aa863a3ff58
+
+Question: |
+  Which one of the following countries borders Uruguay?
+
+Answers:
+  1: >
+    Colombia
+  2: >
+    Paraguay
+  3: >
+    Chile
+  4: >
+    Brazil
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 0d672c96-7ad1-43c3-9349-f0b8c1b0c5d3
+
+Question: |
+  The Falkland Islands are in the South Pacific Ocean.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: e213217e-f6a2-468c-a46f-40deb2739de2
+
+Question: |
+  The Statue of Liberty, is one of the most widely known statues in history. What country is it in?
+
+Answers:
+  1: >
+    France
+  2: >
+    USA
+  3: >
+    Mexico
+  4: >
+    Canada
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 7b8fca80-3e31-4a18-9761-e3914695ff5b
+
+Question: |
+  Pharaoh Khufu was burried in the Great Pyramid of Giza. Where can we find that pyramid?
+
+Answers:
+  1: >
+    Mexico
+  2: >
+    Lebanon
+  3: >
+    Spain
+  4: >
+    Egypt
+
+Correct: 4
 
 Explanation: |
   None
@@ -5477,6 +5878,82 @@ Correct: 2
 
 Explanation: |
   None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: aa26100e-64a2-420d-a2b9-217fc594eba3
+
+Question: |
+  The Borobudur Temple is in what country?
+
+Answers:
+  1: >
+    Iran
+  2: >
+    Iraq
+  3: >
+    Indonesia
+  4: >
+    China
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 2b900bab-a679-4fe8-b51d-c42f09d2c275
+
+Question: |
+  Angkor Wat is in Cambodia.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: eb16d1b7-4405-44d3-8365-a6941b75dfb6
+
+Question: |
+  If I wanted to visit The Shwedagon Pagoda, would I go to France?
+
+Answers:
+  1: >
+    Yes
+  2: >
+    No
+
+Correct: 2
+
+Explanation: |
+  You would go to Yangon, Myanmar.
 
 Active:
   True
@@ -5634,6 +6111,426 @@ Answers:
     Indian
 
 Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 5f3102bd-3ab6-4572-9c2e-5467ecebcc46
+
+Question: |
+  On what continent is the highest mountain in the world located?
+
+Answers:
+  1: >
+    Antarctica
+  2: >
+    Asia
+  3: >
+    North America
+  4: >
+    Europe
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: b9cd1be1-a2a2-4161-9bf4-769230e0fe95
+
+Question: |
+  The name of the deepest lake in the world, Lake Baikal, derives from Tatar Bai-Kul, meaning this.
+
+Answers:
+  1: >
+    Dark Lake
+  2: >
+    Great Sea
+  3: >
+    Great Water
+  4: >
+    Rich Lake
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: c75fd8b1-1785-4541-9bda-5864c387a45d
+
+Question: |
+  The Bay of Pigs is located on the coast of this country.
+
+Answers:
+  1: >
+    Jamaica
+  2: >
+    Greece
+  3: >
+    Netherlands
+  4: >
+    Cuba
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 44a09c36-88ae-402e-8600-c16fba1efb2e
+
+Question: |
+  The Adriatic Sea separates these two peninsulas.
+
+Answers:
+  1: >
+    The Scandinavian Peninsula from the Balkan Peninsula
+  2: >
+    The Iberian Peninsula from the Apennine Peninsula
+  3: >
+    The Balkan Peninsula from the Iberian Peninsula
+  4: >
+    The Apennine Peninsula from the Balkan Peninsula
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 76d55ae4-c42e-4ebd-b6f1-e4a0590ff983
+
+Question: |
+  The Suez canal connects the Red Sea with this sea.
+
+Answers:
+  1: >
+    The Arabian Sea
+  2: >
+    The White Sea
+  3: >
+    The Sargasso Sea
+  4: >
+    The Mediterranean Sea
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: e977f302-f290-4bf1-b769-d40566fad3f0
+
+Question: |
+  The Bermuda Triangle is located in this ocean.
+
+Answers:
+  1: >
+    The Atlantic Ocean
+  2: >
+    The Arctic Ocean
+  3: >
+    The Indian Ocean
+  4: >
+    The Pacific Ocean
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 84948368-f3b5-4e9e-8021-6d3f33620e63
+
+Question: |
+  Which one of these rivers is not located in Asia?
+
+Answers:
+  1: >
+    Mekong
+  2: >
+    Segura
+  3: >
+    Huang He
+  4: >
+    Yangtze
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 63d4c1f5-2ff8-4cd3-9263-50f625738053
+
+Question: |
+  The city of Paris is built on an arc of this river.
+
+Answers:
+  1: >
+    Danube
+  2: >
+    Seine
+  3: >
+    Rhone
+  4: >
+    Thames
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 52e676e4-f091-42af-99ec-75c2501eaf5d
+
+Question: |
+  This Tibetan lake is located at the highest altitude.
+
+Answers:
+  1: >
+    Lhagba Pool
+  2: >
+    Titicaca
+  3: >
+    Lake Huron
+  4: >
+    Lake Balaton
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 06c069c4-ba58-4ac0-9e78-0b946fe5ed98
+
+Question: |
+  Prior to 1989, this county was bordered by three countries that do not exist anymore.
+
+Answers:
+  1: >
+    Panama
+  2: >
+    Peru
+  3: >
+    Poland
+  4: >
+    Portugal
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: ac5753f7-13bf-4658-ac8e-fa0f017f4a68
+
+Question: |
+  Which country is divided by a canal connecting the Pacific and Atlantic Oceans?
+
+Answers:
+  1: >
+    Peru
+  2: >
+    Poland
+  3: >
+    Panama
+  4: >
+    Portugal
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 744e6801-c865-458d-add5-551d112ebc12
+
+Question: |
+  The name of which country means Rich Harbour?
+
+Answers:
+  1: >
+    Panama
+  2: >
+    Puerto Rico
+  3: >
+    Portugal
+  4: >
+    Peru
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: fef6b612-9b3a-46ac-9e5d-83f9ded2c81b
+
+Question: |
+  Which of these countries is inhabited by the largest number of Muslims?
+
+Answers:
+  1: >
+    Persia
+  2: >
+    Pakistan
+  3: >
+    Panama
+  4: >
+    Poland
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: a701daef-3e7f-4527-ae62-49484e828c93
+
+Question: |
+  Which is the only mostly Christian country in Asia?
+
+Answers:
+  1: >
+    Palau
+  2: >
+    Philippines
+  3: >
+    Pakistan
+  4: >
+    Portugal
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 7b5cf98d-9337-4a67-872e-4a1d303af863
+
+Question: |
+  Which of the following is not an independent nation?
+
+Answers:
+  1: >
+    Palestine
+  2: >
+    Peru
+  3: >
+    Panama
+  4: >
+    Philippines
+
+Correct: 1
 
 Explanation: |
   None

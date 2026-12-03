@@ -2806,6 +2806,62 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 8866e723-9abf-479f-8f51-45cbccf4d6e9
+
+Question: |
+  On long trips you can prevent drowsiness by performing this.
+
+Answers:
+  1: >
+    Stopping at regular intervals for a rest.
+  2: >
+    Moving your eyes from side to side as you drive.
+  3: >
+    Turning on your car radio.
+  4: >
+    Slowing down so you can react better.
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 74e0cd9b-4f53-4277-81be-18fa9f776551
+
+Question: |
+  This is the only effective way to reduce your blood alcohol content (BAC).
+
+Answers:
+  1: >
+    Taking a cold shower.
+  2: >
+    Drinking coffee.
+  3: >
+    Allow your body time to get rid of alcohol.
+  4: >
+    Exercising.
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 6dadcad0-e6cc-4201-933f-0f6c6b4ec208
 
 Question: |

@@ -430,6 +430,286 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 74e94a41-5f3d-4012-9437-13abae40cab4
+
+Question: |
+  Japanese architect Kurokawa Kisho developed this style of hotel accommodation featuring modular plastic quarters.
+
+Answers:
+  1: >
+    Capsule hotel
+  2: >
+    Kisho
+  3: >
+    Umeda
+  4: >
+    Cave hotel
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 83d0224a-6106-494b-88cf-3b29d61d12fc
+
+Question: |
+  What conical tent is constructed by Native Americans, using buffalo hide?
+
+Answers:
+  1: >
+    Tert
+  2: >
+    Yurt
+  3: >
+    Wigwam
+  4: >
+    Tipi
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 445b7b15-e50b-47c4-9cdf-a20ab72867ee
+
+Question: |
+  Which dome-like Native American tent is made by the semi-nomadic tribes of the American West and Southwest?
+
+Answers:
+  1: >
+    Candar
+  2: >
+    Tipi
+  3: >
+    Wart
+  4: >
+    Wickiup
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 04de578d-b610-417f-bab2-8d3997264e23
+
+Question: |
+  Which term refers to a small, usually sometimes ruined building in the middle of the woods?
+
+Answers:
+  1: >
+    Shack
+  2: >
+    Shotgun house
+  3: >
+    Terraced house
+  4: >
+    Victorian house
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 073e3e91-b875-424c-9737-0e5129283f2c
+
+Question: |
+  What type of house was built using raw logs, particularly in the early years of United States and Canada?
+
+Answers:
+  1: >
+    Mansion
+  2: >
+    Log cabin
+  3: >
+    Raw house
+  4: >
+    Detached house
+
+Correct: 2
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 91219b4e-7201-48fd-8206-2bda760edf61
+
+Question: |
+  The British Airways London Eye, which opened in 1999, is what type of structure?
+
+Answers:
+  1: >
+    An observation wheel
+  2: >
+    A clock tower
+  3: >
+    An observatory
+  4: >
+    A chair lift
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 2ede17e5-9f60-4a09-b993-0e6dda512259
+
+Question: |
+  Buckingham Palace, the official home of the Queen of England, was built in what year?
+
+Answers:
+  1: >
+    1762
+  2: >
+    1913
+  3: >
+    1837
+  4: >
+    1703
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 3a896fe1-5254-44c5-951a-d5a46c3ad381
+
+Question: |
+  Designed by architect Norman Foster, this building has housed some of London's most important authorities since 2002.
+
+Answers:
+  1: >
+    City Hall
+  2: >
+    Clarence House
+  3: >
+    Somerset House
+  4: >
+    Royal Albert Hall
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 5a2c8540-5d70-4a64-9e2f-42e6cc3be5f9
+
+Question: |
+  The design of this London monument, situated near Speaker's Corner in Hyde Park, is based on the design of the triumphal arch of Constantine, located in Rome.
+
+Answers:
+  1: >
+    The Triumphant Arch
+  2: >
+    Tower 42
+  3: >
+    Black Gate
+  4: >
+    Marble Arch
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 876d4b5b-c68d-4bbe-8017-0791404dc188
+
+Question: |
+  This London building, sometimes referred to as Covent Garden, functions as a performing arts venue.
+
+Answers:
+  1: >
+    Lloyds building
+  2: >
+    National Gallery
+  3: >
+    Kensington Palace
+  4: >
+    The Royal Opera House
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: f818cb9e-3cd2-4e7c-bfbd-61d87f88fa23
 
 Question: |

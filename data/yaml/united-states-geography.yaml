@@ -2578,6 +2578,58 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: da3ff601-d2b2-4881-9078-a247b3602754
+
+Question: |
+  Which ocean does New York City border?
+
+Answers:
+  1: >
+    Indian
+  2: >
+    Baltic
+  3: >
+    Northern
+  4: >
+    Atlantic
+
+Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: ed21edc2-dd49-4b8b-8daf-7d13a5701ea9
+
+Question: |
+  Arkansas is west of Oklahoma.
+
+Answers:
+  1: >
+    False
+  2: >
+    True
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: b8937317-df86-4c7a-91b8-7c92667c9963
 
 Question: |
@@ -2625,6 +2677,34 @@ Correct: 3
 
 Explanation: |
   It is built around the former Lorraine Motel, where Dr. Martin Luther King Jr. was assassinated on April 4, 1968.
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: cb7da44d-e9a6-4f9c-9cca-939c76d30407
+
+Question: |
+  In which state was the first sales tax enacted?
+
+Answers:
+  1: >
+    Connecticut
+  2: >
+    Texas
+  3: >
+    West Virginia
+  4: >
+    New York
+
+Correct: 3
+
+Explanation: |
+  None
 
 Active:
   True

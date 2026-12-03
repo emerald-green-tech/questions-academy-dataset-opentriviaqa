@@ -590,6 +590,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: d9f1cb3b-9d26-4aaf-9144-8402f7ab9f24
+
+Question: |
+  In the musical Wicked, which premiered on Broadway in October 2003, Elphaba sings in all of the following numbers except one. Which one is it?
+
+Answers:
+  1: >
+    Thank Goodness
+  2: >
+    For Good
+  3: >
+    Something Bad
+  4: >
+    What Is This Feeling (Loathing)
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: f5d215c4-f5f2-4906-be41-69db3a8c5afb
 
 Question: |

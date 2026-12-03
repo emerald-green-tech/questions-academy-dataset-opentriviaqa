@@ -13374,6 +13374,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 3f02501f-1ae1-46cc-9836-2003b48d9cad
+
+Question: |
+  This author of early 20th century supernatural tales is considered by many to be the successor to Edgar Allan Poe. He has been an inspiration to many musicians. The heavy metal band, Metallica, has recorded songs inspired by his works, and the progressive rock band, Caravan, recorded the song Cthlu Thlu (1973) which was also inspired by his horror fiction.
+
+Answers:
+  1: >
+    Jorge Luis Borges
+  2: >
+    Algernon Blackwood
+  3: >
+    H. P. Lovecraft
+  4: >
+    Peter Straub
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 064974f2-d99f-4f17-8956-9ed3f72c4413
 
 Question: |
