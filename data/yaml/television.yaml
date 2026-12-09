@@ -43190,7 +43190,7 @@ SchemaVersion: 1
 ID: 54332366-455a-49d3-aa58-1f166c6e50d5
 
 Question: |
-  David Schwimmer from the television show "Friends played Michael (Karen Arnolds boyfriend and later husband) on the hit television show The Wonder Years.
+  David Schwimmer, best known for playing Ross in the television show Friends, played Michael (Karen Arnold's boyfriend and later husband) on the hit television show The Wonder Years.
 
 Answers:
   1: >
@@ -43207,7 +43207,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -121049,7 +121049,7 @@ SchemaVersion: 1
 ID: 5e99c235-e4c5-4073-aa7b-709805ca1839
 
 Question: |
-  In the TV series family Guy, Meg has a secret laboratory.
+  In the TV series Family Guy, Meg has a secret laboratory.
 
 Answers:
   1: >
@@ -121066,7 +121066,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
