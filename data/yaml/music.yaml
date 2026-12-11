@@ -38591,7 +38591,7 @@ SchemaVersion: 1
 ID: a766db06-aebd-4ead-8f90-551fa5043a54
 
 Question: |
-  Which Rogers and Hammerstein musical featured the comic lament  Pore Jud is Daid?
+  Which Rogers and Hammerstein musical featured the comic lament Pore Jud is Daid?
 
 Answers:
   1: >
@@ -38612,7 +38612,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -39207,7 +39207,7 @@ SchemaVersion: 1
 ID: cbcfb6b1-c29d-458c-b91e-e8fadb4180f4
 
 Question: |
-  Paul McCartney and his band mates (The Beatles)  founded a record label in 1968. What was the name of the record label?
+  Paul McCartney and his band mates (The Beatles) founded a record label in 1968. What was the name of the record label?
 
 Answers:
   1: >
@@ -39228,7 +39228,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -39451,7 +39451,7 @@ SchemaVersion: 1
 ID: 550ca898-7822-41f6-bb6f-c110cebdff03
 
 Question: |
-  What color dress was the devil wearing in Mitch Ryder  The Detroit Wheels 1966 song?
+  What color dress was the devil wearing in Mitch Ryder's The Detroit Wheels 1966 song?
 
 Answers:
   1: >
@@ -39472,7 +39472,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -39507,7 +39507,9 @@ SchemaVersion: 1
 ID: b2016d9c-1b39-4e69-96cd-3acbd05e5400
 
 Question: |
-  Complete this phrase form the Doors song, When the musics over.  For music is your:
+  Complete this phrase form the Doors song, When the music's over:
+  
+  > For music is your...
 
 Answers:
   1: >
@@ -39528,7 +39530,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -39775,7 +39777,7 @@ SchemaVersion: 1
 ID: 45fdab56-1116-4938-88fa-76881ed74d6f
 
 Question: |
-  How many people were in the band Green Day, when they released  American Idiot?
+  How many people were in the band Green Day, when they released American Idiot?
 
 Answers:
   1: >
@@ -39796,7 +39798,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -39959,7 +39961,7 @@ SchemaVersion: 1
 ID: c0ac8c65-87ab-446e-b2ca-f9a9d0b193dc
 
 Question: |
-  The first clarinetist in a symphonic orchestra was the father of  which famous man ?
+  The first clarinetist in a symphonic orchestra was the father of which famous man?
 
 Answers:
   1: >
@@ -39980,7 +39982,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -40067,7 +40069,7 @@ SchemaVersion: 1
 ID: a5c0d2bc-f632-40fa-9164-8f531351d9dd
 
 Question: |
-  The great opera about  Spain, Carmen, was written in which language?
+  The great opera about Spain, Carmen, was written in which language?
 
 Answers:
   1: >
@@ -40088,7 +40090,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -40601,7 +40603,7 @@ SchemaVersion: 1
 ID: 5a3754d3-44ea-40d8-a159-e6ebe1457f87
 
 Question: |
-  They may have driven every kind of rig that's ever been made been made from Tucson to Tucumcari but if you give them  weed, whites and wine. What is the name of the group, according to lead singer Lowell George, that will be Willin?
+  They may have driven every kind of rig that's ever been made been made from Tucson to Tucumcari but if you give them weed, whites and wine. What is the name of the group, according to lead singer Lowell George, that will be Willin?
 
 Answers:
   1: >
@@ -40622,7 +40624,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -40806,7 +40808,7 @@ SchemaVersion: 1
 ID: 0854e1ee-bbec-4304-829e-a2cd1d056073
 
 Question: |
-  This singer has been to Reno, Chicago, Fargo, Minnesota, Buffalo, Toronto, Winslow, Sarasota, Wichita, Tulsa, Ottawa, Oklahoma, Tampa, Panama, Mattawa, La Paloma, Chatanika, Chaska, Nebraska, Alaska and Opelika. He's been everywhere, man!  Who is this world traveler?
+  This singer has been to Reno, Chicago, Fargo, Minnesota, Buffalo, Toronto, Winslow, Sarasota, Wichita, Tulsa, Ottawa, Oklahoma, Tampa, Panama, Mattawa, La Paloma, Chatanika, Chaska, Nebraska, Alaska and Opelika. He's been everywhere, man! Who is this world traveler?
 
 Answers:
   1: >
@@ -40827,7 +40829,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -40892,8 +40894,7 @@ SchemaVersion: 1
 ID: 45c14899-5e16-4a09-bd61-4261d73f6739
 
 Question: |
-  Genre: Soft Rock
-  This artist formed a band called Wings in 1971 shortly after the breakup of the Beatles.  Notable songs include: Silly Love Songs, and Live and Let Die.
+  This Soft Rock artist formed a band called Wings in 1971 shortly after the breakup of the Beatles. Notable songs include: Silly Love Songs, and Live and Let Die.
 
 Answers:
   1: >
@@ -40914,15 +40915,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: e8db8d02-b61b-4aba-92c2-c15caeac2348
 
 Question: |
-  Genre: Gangsta Rap
-  This rapper began his career in the controversial rap group N.W.A.  After going solo he released a number of hits including It Was a Good Day and the album AmeriKKKas Most Wanted.  He has since toned it down considerably, starring in the family comedy movie Are We There Yet?
+  This Gangsta Rap rapper began his career in the controversial rap group N.W.A.  After going solo he released a number of hits including It Was a Good Day and the album AmeriKKKas Most Wanted. He has since toned it down considerably, starring in the family comedy movie Are We There Yet?
 
 Answers:
   1: >
@@ -40943,15 +40943,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: e1986730-75f1-4a7c-985a-da2cfdcd4850
 
 Question: |
-  Genre:British Rock
-  This group from Sheffield, England were one of the top selling bands of the 1980s.  Notable hits include: Photograph, Love Bites and Foolin.
+  This British Rock group from Sheffield, England were one of the top selling bands of the 1980s. Notable hits include: Photograph, Love Bites and Foolin.
 
 Answers:
   1: >
@@ -40972,7 +40971,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -41037,8 +41036,7 @@ SchemaVersion: 1
 ID: c4ff8a97-6782-4711-bec2-7f1c78f028bf
 
 Question: |
-  Genre: East Coast Rap
-  This hip-hop artist (Birth name: Christopher George Latore Wallace) was signed to Sean Puffy Combs Bad Boy Records in 1992.  Notable songs include: Mo Money Mo Problems and Hypnotize.
+  This East Coast Rap hip-hop artist (Birth name: Christopher George Latore Wallace) was signed to Sean Puffy Combs Bad Boy Records in 1992. Notable songs include: Mo Money Mo Problems and Hypnotize.
 
 Answers:
   1: >
@@ -41059,7 +41057,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -41153,8 +41151,7 @@ SchemaVersion: 1
 ID: 57700fba-1830-47e6-b196-45d5693c224d
 
 Question: |
-  Genre: Blues
-  This musician is considered the King of the Blues.  His trademark guitar is called Lucille, and he recorded The Thrill is Gone in 1969.
+  This musician is considered the King of the Blues. His trademark guitar is called Lucille, and he recorded The Thrill is Gone in 1969.
 
 Answers:
   1: >
@@ -41175,7 +41172,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -41327,8 +41324,7 @@ SchemaVersion: 1
 ID: ed1b7203-9d5b-4acc-a8a2-9e93a548fcec
 
 Question: |
-  Genre: Arena Rock
-  This artist/groups 1976 live album is an icon of the 1970s and contained the classic hits  Baby, I Love Your Way, Show Me the Way, and Do You Feel Like We Do.
+  This Arena Rock artist/groups 1976 live album is an icon of the 1970s and contained the classic hits Baby, I Love Your Way, Show Me the Way, and Do You Feel Like We Do.
 
 Answers:
   1: >
@@ -41349,7 +41345,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -41414,8 +41410,7 @@ SchemaVersion: 1
 ID: d0e2dccf-3185-40c3-b5d7-916bd4940fbe
 
 Question: |
-  Genre: Quiet Storm
-  This genre takes its name from a 1975 Smokey Robinson album. Its characterized by soulful slow jams that are laid back and intimate.  This artist, whose hits include Can't Get Enough of Your Love, Babe (1974) and You're the First, the Last, My Everything (1974), epitomizes the genre.
+  The Quiet Storm genre takes its name from a 1975 Smokey Robinson album. It's characterized by soulful slow jams that are laid back and intimate. This artist, whose hits include Can't Get Enough of Your Love, Babe (1974) and You're the First, the Last, My Everything (1974), epitomizes the genre.
 
 Answers:
   1: >
@@ -41436,7 +41431,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -41472,7 +41467,7 @@ SchemaVersion: 1
 ID: ef88b4b0-6b12-466b-89c8-8389ed0e940f
 
 Question: |
-  Smokey Robinson  The Miracles had a huge hit song in 1970 with the word Tears in the title. What is the name of this classic song?
+  Smokey Robinson & The Miracles had a huge hit song in 1970 with the word Tears in the title. What is the name of this classic song?
 
 Answers:
   1: >
@@ -41493,7 +41488,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -42140,7 +42135,7 @@ SchemaVersion: 1
 ID: 2bfa69ff-2873-489b-8d17-6e2955d60d56
 
 Question: |
-  In the country  song Red Dirt Road, what was Mary picking on the road?
+  In the country song Red Dirt Road, what was Mary picking on the road?
 
 Answers:
   1: >
@@ -42161,7 +42156,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -45187,7 +45182,7 @@ SchemaVersion: 1
 ID: 5894150f-3fee-4be1-9ca1-cab23b420e00
 
 Question: |
-  This artist recorded the song in the sound clip in 1982.  It describes an encounter with the ghost of Hank Williams.
+  This artist recorded a song in 1982 that describes an encounter with the ghost of Hank Williams.
 
 Answers:
   1: >
@@ -45208,7 +45203,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -45411,7 +45406,7 @@ SchemaVersion: 1
 ID: 10488e98-5b9e-4bd8-891a-b3c225851558
 
 Question: |
-  The recording featured in the sound clip was a track from this artists Wild  Blue album in 1982.
+  This artist released an album in 1982 titled Wild & Blue.
 
 Answers:
   1: >
@@ -45432,7 +45427,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -45631,7 +45626,7 @@ SchemaVersion: 1
 ID: 1c6cba8e-8e0a-47c3-85be-6226e15f4056
 
 Question: |
-  Which of these is not a song on horn bands Blood, Sweat  Tears second, self-titled album?
+  Which of these is not a song on horn bands Blood, Sweat & Tears second, self-titled album?
 
 Answers:
   1: >
@@ -45652,7 +45647,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -45799,7 +45794,7 @@ SchemaVersion: 1
 ID: 7b75cb9e-762b-459c-89d8-88e608ea59ed
 
 Question: |
-  Who was legendary vocalist of jazz-rock band Blood, Sweat  Tears?
+  Who was the vocalist of jazz-rock band Blood, Sweat & Tears?
 
 Answers:
   1: >
@@ -45820,7 +45815,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -46071,7 +46066,7 @@ SchemaVersion: 1
 ID: b2da10d0-24ae-42cc-8e2d-81d654e3e5f5
 
 Question: |
-  This band was initially called The Tradewinds.  They eventually settled upon the name of a mythological river.
+  This band was initially called The Tradewinds. They eventually settled upon the name of a mythological river.
 
 Answers:
   1: >
@@ -46092,7 +46087,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -46323,7 +46318,7 @@ SchemaVersion: 1
 ID: c28f97ac-267c-43b1-911f-d5fc74bf0cd4
 
 Question: |
-  This band was named after a common 1960s drug reference.  They released the song Black Water, a number one hit in 1974.
+  This band was named after a common 1960s drug reference. They released the song Black Water, a number one hit in 1974.
 
 Answers:
   1: >
@@ -46344,7 +46339,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -46687,7 +46682,7 @@ SchemaVersion: 1
 ID: 91c48748-e99d-40a4-88e1-fc67b1041c7e
 
 Question: |
-  The music of Jan  Dean is often confused with works of The Beach Boys.  Both had a similar surf music style.  Which of the following songs was originally a hit for Jan  Dean and not The Beach Boys?
+  The music of Jan & Dean is often confused with works of The Beach Boys. Both had a similar surf music style. Which of the following songs was originally a hit for Jan & Dean and not The Beach Boys?
 
 Answers:
   1: >
@@ -46708,7 +46703,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -46743,7 +46738,7 @@ SchemaVersion: 1
 ID: c8dfcecf-cebc-4895-b2fa-a634dba7e1a5
 
 Question: |
-  Simon  Garfunkel met in elementary school in 1953.  Just over ten years later, the duo was one of the most significant acts in the history of popular music.  Sadly, their collaboration ended in 1970.  Which of the following songs was recorded by Paul Simon after the split, as a solo artist?
+  Simon & Garfunkel met in elementary school in 1953. Just over ten years later, the duo was one of the most significant acts in the history of popular music. Sadly, their collaboration ended in 1970. Which of the following songs was recorded by Paul Simon after the split, as a solo artist?
 
 Answers:
   1: >
@@ -46751,7 +46746,7 @@ Answers:
   2: >
     Scarborough Fair
   3: >
-    Slip Slidin Away
+    Slip Slidin' Away
   4: >
     Mrs. Robinson
 
@@ -46764,7 +46759,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -46883,7 +46878,9 @@ SchemaVersion: 1
 ID: c219610d-f82b-4733-9f62-5ce15781631c
 
 Question: |
-  This duo had a big hit with Superstar, a song about a groupie who still holds a strong love for a rock star after a one night stand.  The hopelessly depressing lyrics include the lines: Don't you remember! You told me you loved me, baby.  You said you'd be coming back this way again, baby.
+  This duo had a big hit with Superstar, a song about a groupie who still holds a strong love for a rock star after a one night stand. The hopelessly depressing lyrics include the lines:
+  
+  > Don't you remember! You told me you loved me, baby. You said you'd be coming back this way again, baby.
 
 Answers:
   1: >
@@ -46904,7 +46901,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -46939,7 +46936,7 @@ SchemaVersion: 1
 ID: f7d0e410-3660-4f8c-b97a-804269df6e47
 
 Question: |
-  This hip-hop/RB duo consists of brothers DJ Minute Mix and Prince Be.  They scored an international hit in 1991 with Set Adrift on Memory Bliss.
+  This hip-hop/RB duo consists of brothers DJ Minute Mix and Prince Be. They scored an international hit in 1991 with Set Adrift on Memory Bliss.
 
 Answers:
   1: >
@@ -46960,7 +46957,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -47463,7 +47460,7 @@ SchemaVersion: 1
 ID: e67875cd-80d4-4127-81a0-db4e38c22c0a
 
 Question: |
-  Who was the lead singer of  The Temptations from 1968-1977?
+  Who was the lead singer of The Temptations from 1968-1977?
 
 Answers:
   1: >
@@ -47484,7 +47481,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -47547,7 +47544,7 @@ SchemaVersion: 1
 ID: f239b983-0156-435e-9191-fc6c7e8668b0
 
 Question: |
-  Disco become so popular in the late 70s that everyone had to get on the bandwagon.  What heavy metal act released the disco hit I Was Made for Lovin You?
+  Disco become so popular in the late '70s that everyone had to get on the bandwagon. What heavy metal act released the disco hit I Was Made for Lovin' You?
 
 Answers:
   1: >
@@ -47568,7 +47565,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -47812,7 +47809,7 @@ SchemaVersion: 1
 ID: 89ed17f4-ae46-440c-94ce-a3ff42333e1e
 
 Question: |
-  In what city  was Ludwig van Beethoven born?
+  In what city was Ludwig van Beethoven born?
 
 Answers:
   1: >
@@ -47833,7 +47830,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -49557,7 +49554,9 @@ SchemaVersion: 1
 ID: b0eddcf0-9db5-4319-b934-14d60341eea7
 
 Question: |
-  Its Wednesday afternoon. You are sitting at your desk looking blankly at your computer screen. Suddenly a loud sneeze interrupts your thoughts of Saturday night. Its Mario, the office flirt. You ask him what is wrong and he says to you... Its getting cold and I'm starting to sneeze. I wipe my nose on my sleeve. I got the sniffles, I'd better drink my tea. Oh dya wanna, wanna catch a cold with me?  You politely refuse. Later Lloyd tells you that Mario stole his line from a song by whom?
+  Can you identify the artist by these lyrics?
+  
+  > It's getting cold and I'm starting to sneeze. I wipe my nose on my sleeve. I got the sniffles, I'd better drink my tea. Oh dya wanna, wanna catch a cold with me?
 
 Answers:
   1: >
@@ -49578,7 +49577,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -49642,8 +49641,7 @@ SchemaVersion: 1
 ID: cf2f36d0-a600-4189-8b1a-778c4823fbbb
 
 Question: |
-  Over lunch your workmate Lloyd is telling you about his weekend.
-  Last night my kisses were banked in black hair. And in my bed, my lover, her hair was midnight black.  And all her mystery dwelled within her black hair. And her black hair framed a happy heart-shaped face.  You guess he has a thing for girls with black hair! However, as is always the case, Lloyds heart was broken by this raven-haired vixen. Where was the train she boarded going?
+  Over lunch your workmate Lloyd is telling you about his weekend. Last night my kisses were banked in black hair. And in my bed, my lover, her hair was midnight black. And all her mystery dwelt within her black hair. And her black hair framed a happy heart-shaped face. You guess he has a thing for girls with black hair! However, as is always the case, Lloyd's heart was broken by this raven-haired vixen. Where was the train she boarded going?
 
 Answers:
   1: >
@@ -49664,7 +49662,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -49699,7 +49697,7 @@ SchemaVersion: 1
 ID: 9d7f4802-c0c4-4805-b91a-f83f829a5a1f
 
 Question: |
-  You are called into your boss office. What have you done? She is looking out the window. Without turning to you she sings the following lines: I see a ship in the harbor. I can and shall obey.  But if it wasn't for your misfortune I'd be a heavenly person today. What sort of day is your boss having?
+  You are called into your boss office. What have you done? She is looking out the window. Without turning to you she sings the following lines: I see a ship in the harbor. I can and shall obey. But if it wasn't for your misfortune I'd be a heavenly person today. What sort of day is your boss having?
 
 Answers:
   1: >
@@ -49720,7 +49718,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -50119,8 +50117,7 @@ SchemaVersion: 1
 ID: ab53836c-857c-409d-9da1-7abb6b4f17d7
 
 Question: |
-  Advise. Down on 42nd Street You don't tug on Supermans cape and You don't pull the mask off the old Lone Ranger and most of all, you don't mess around with Big Jim Walker.
-  That is until a country boy from south Alabama named Willy McCoy came looking to get his money back.  What do they call Willy back home in South Alabama?
+  Advise. Down on 42nd Street You don't tug on Superman's cape and You don't pull the mask off the old Lone Ranger and most of all, you don't mess around with Big Jim Walker. That is until a country boy from south Alabama named Willy McCoy came looking to get his money back. What do they call Willy back home in South Alabama?
 
 Answers:
   1: >
@@ -50141,14 +50138,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: a0715767-fd58-4082-8d59-a7d506945888
 
 Question: |
-  So good night, you Moonlight Ladies croons the singer. Won't you let me go down in my dreams?  Who is told to rockabye?
+  So good night, you Moonlight Ladies croons the singer. Won't you let me go down in my dreams? Who is told to rockabye?
 
 Answers:
   1: >
@@ -50169,7 +50166,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -52296,7 +52293,7 @@ SchemaVersion: 1
 ID: 7f82c8a1-9eb6-4a3e-a9c2-dcdbc938e6e4
 
 Question: |
-  Which song by Madonna won the 2000 Grammy Award  for Best Song Written for Motion Picture, Television or Other Visual Media?
+  Which song by Madonna won the 2000 Grammy Award for Best Song Written for Motion Picture, Television or Other Visual Media?
 
 Answers:
   1: >
@@ -52317,14 +52314,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 09fc4cca-adff-4cdb-a9ee-0683a509b448
 
 Question: |
-  In 1998, this video by Madonna won the MTV Awards for  Video of the Year, Best Female Video, Best Direction, Best Choreography and Best Editing.
+  In 1998, this video by Madonna won the MTV Awards for Video of the Year, Best Female Video, Best Direction, Best Choreography and Best Editing.
 
 Answers:
   1: >
@@ -52345,7 +52342,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -52828,7 +52825,7 @@ SchemaVersion: 1
 ID: cc691365-f1d9-4ace-9510-884073ac5b74
 
 Question: |
-  Before becoming Vanity 6,  the ladies were to be named this.
+  Before becoming Vanity 6, the ladies were to be named this.
 
 Answers:
   1: >
@@ -52849,7 +52846,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -53248,7 +53245,9 @@ SchemaVersion: 1
 ID: 4d741f65-ab0b-4035-83eb-db27eca1e122
 
 Question: |
-  Which singer became best known for the 1972 hit opening with the line:  Shine on me sunshine, walk with me world?
+  Which singer became best known for the 1972 hit opening with the line:
+  
+  > Shine on me sunshine, walk with me world?
 
 Answers:
   1: >
@@ -53269,7 +53268,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -54436,7 +54435,7 @@ SchemaVersion: 1
 ID: de5afb74-2b58-43cf-902c-618b60bf7f4b
 
 Question: |
-  Which one  of these performers was not a drummer?
+  Which one of these performers was not a drummer?
 
 Answers:
   1: >
@@ -54446,7 +54445,7 @@ Answers:
   3: >
     Elvin Jones
   4: >
-    Papa  Jo Jones
+    Papa Jo Jones
 
 Correct: 1
 
@@ -54457,7 +54456,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -54548,7 +54547,7 @@ SchemaVersion: 1
 ID: 6b696a8f-e0f1-45bc-ad5c-3bac2d49f9a4
 
 Question: |
-  He was a prodigy on banjo and guitar. He was born to a Roma (Gypsy)  family in Belgium, but grew up outside of Paris. A fire caused partial paralysis of 2 fingers of his left hand, but he continued his career. Who was he?
+  He was a prodigy on banjo and guitar. He was born to a Roma (Gypsy) family in Belgium, but grew up outside of Paris. A fire caused partial paralysis of 2 fingers of his left hand, but he continued his career. Who was he?
 
 Answers:
   1: >
@@ -54569,18 +54568,18 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: a18e4e13-372c-41c0-a53a-14d293e2cf99
 
 Question: |
-  He a trombonist, famous for his duets with Louis Armstrong and his innovative popsitioning .. Though not a singer, he and  Armstrong often sang on their recordings. Who was he?
+  He was a trombonist, famous for his duets with Louis Armstrong and his innovative positioning... Though not a singer, he and Armstrong often sang on their recordings. Who was he?
 
 Answers:
   1: >
-    Jack  Teagarden
+    Jack Teagarden
   2: >
     Kid Ory
   3: >
@@ -54597,7 +54596,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -55136,7 +55135,7 @@ SchemaVersion: 1
 ID: 87723d1e-a844-49e0-baa4-27faebd8ca5c
 
 Question: |
-  This hip-hop artist has been an Army soldier, thief, pimp, and successful actor.  One of his biggest hits was for the 1988 film, Colors.
+  This hip-hop artist has been an Army soldier, thief, pimp, and successful actor. One of his biggest hits was for the 1988 film, Colors.
 
 Answers:
   1: >
@@ -55157,14 +55156,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 779a2154-ca62-4c75-beac-e688874bc1eb
 
 Question: |
-  This rap group was lead by the smooth Shock G and his clownish alter ego, Humpty Hump.  Their most successful album was their 1990 album, Sex Packets.
+  This rap group was lead by the smooth Shock G and his clownish alter ego, Humpty Hump. Their most successful album was their 1990 album, Sex Packets.
 
 Answers:
   1: >
@@ -55185,7 +55184,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -55276,7 +55275,7 @@ SchemaVersion: 1
 ID: 8b7727a1-acc1-469f-88f0-0f43e044f689
 
 Question: |
-  This hip-hop team is generally considered one of the most influential and groundbreaking groups in the history of rap.  Their albums include Paid in Full and Don't Sweat The Technique.
+  This hip-hop team is generally considered one of the most influential and groundbreaking groups in the history of rap. Their albums include Paid in Full and Don't Sweat The Technique.
 
 Answers:
   1: >
@@ -55284,7 +55283,7 @@ Answers:
   2: >
     Public Enemy
   3: >
-    Eric B.  Rakim
+    Eric B. & Rakim
   4: >
     Wu Tang Clan
 
@@ -55297,14 +55296,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 7affb5a2-77d2-40a8-b5b3-a9ff6b336670
 
 Question: |
-  This hip-hop group is unique in that they began as a punk band (called The Young Aborigines), and that they are Jewish.  Their albums include Pauls Boutique and Check Your Head.
+  This hip-hop group is unique in that they began as a punk band (called The Young Aborigines), and that they are Jewish. Their albums include Paul's Boutique and Check Your Head.
 
 Answers:
   1: >
@@ -55325,14 +55324,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 5e9e16db-c5ae-4d18-895a-da81b0e2a1fc
 
 Question: |
-  This rapper was known for his British accent and eye patch.  The song featured in the sound clip is his popular rap hit Children's Story.
+  This rapper was known for his British accent and eye patch. The song featured in the sound clip is his popular rap hit Children's Story.
 
 Answers:
   1: >
@@ -55353,7 +55352,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -55612,14 +55611,7 @@ SchemaVersion: 1
 ID: da40d9f4-0fdf-456e-a022-7dcbb0f03cf8
 
 Question: |
-  The following tracks are from this album.
-  Can't Stop
-  Spend the Night With Me
-  Melody Make Me Dance
-  Somebody (The Girls Got)
-  Moon Child James
-  Sha La La La La (Come Back Home)
-  Rock  Roll Control
+  What album are these tracks from? "Can't Stop", "Spend the Night With Me", "Melody Make Me Dance", "Somebody (The Girls Got)", "Moon Child James", "Sha La La La La (Come Back Home)", and "Rock & Roll Control".
 
 Answers:
   1: >
@@ -55640,7 +55632,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -55892,7 +55884,7 @@ SchemaVersion: 1
 ID: 75455a52-8df4-4404-b713-0e42baa261b7
 
 Question: |
-  Rapper Charles Shaw revealed the truth regarding Milli Vanillis lip syncing antics  to a reporter.
+  Rapper Charles Shaw revealed the truth regarding Milli Vanilli's lip syncing antics to a reporter.
 
 Answers:
   1: >
@@ -55909,7 +55901,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -55944,7 +55936,7 @@ SchemaVersion: 1
 ID: bcb6a817-d3fa-4f64-b929-d6486473d0b1
 
 Question: |
-  In 1993, Milli Vanilli released their self-titled Rob and Fab album.  How many copies of this album were pressed and sent to market?
+  In 1993, Milli Vanilli released their self-titled Rob and Fab album. How many copies of this album were pressed and sent to market?
 
 Answers:
   1: >
@@ -55965,7 +55957,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -58777,7 +58769,7 @@ SchemaVersion: 1
 ID: c167556f-b844-4b35-8601-6fee7b0e5bb3
 
 Question: |
-  In an attempt to outdo the Beatles Sgt. Pepper album this group released the particularly unsuccessful LP Their Satanic Majesties Request in 1967.  The 3-D album cover features hidden images of the Fab Four and contains trippy psychedelic songs like 2000 Light Years from Home (sound clip).
+  In an attempt to outdo the Beatles' Sgt. Pepper album this group released the particularly unsuccessful LP Their Satanic Majesties Request in 1967. The 3-D album cover features hidden images of the Fab Four and contains trippy psychedelic songs like 2000 Light Years from Home (sound clip).
 
 Answers:
   1: >
@@ -58798,14 +58790,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 43fda117-0e30-46a1-ae4f-dab1719dff31
 
 Question: |
-  This band would be among the first to pioneer the use of the moog synthesizer on their album Pisces, Aquarius, Capricorn  Jones Ltd (1967). Not even the Beatles had experimented with this revolutionary instrument yet. In fact, the vocalist on the highly psychedelic track Daily Nightly (sound clip) owned one of the first twenty synthesizers ever sold.
+  This band would be among the first to pioneer the use of the moog synthesizer on their album Pisces, Aquarius, Capricorn & Jones Ltd (1967). Not even the Beatles had experimented with this revolutionary instrument yet. In fact, the vocalist on the highly psychedelic track Daily Nightly (sound clip) owned one of the first twenty synthesizers ever sold.
 
 Answers:
   1: >
@@ -58826,7 +58818,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -59981,7 +59973,7 @@ SchemaVersion: 1
 ID: 2d0a7c8c-906c-4cf4-b238-e6c6ac515118
 
 Question: |
-  What  singular name did the lead singer of the Dominos use?
+  What singular name did the lead singer of the Dominos use?
 
 Answers:
   1: >
@@ -60002,7 +59994,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -60938,7 +60930,7 @@ SchemaVersion: 1
 ID: 36d3fb3c-6122-48c7-af40-ae684b3cec87
 
 Question: |
-  The song  I Love Rock n Roll was easily the BIGGEST song ever for this group in 1981.
+  The song I Love Rock n Roll was easily the BIGGEST song ever for this group in 1981.
 
 Answers:
   1: >
@@ -60948,7 +60940,7 @@ Answers:
   3: >
     Heart
   4: >
-    Joan Jett  the Blackhearts
+    Joan Jett & the Blackhearts
 
 Correct: 4
 
@@ -60959,7 +60951,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -61358,7 +61350,7 @@ SchemaVersion: 1
 ID: 696f7584-8d31-4259-8b40-2f9e747c3b5a
 
 Question: |
-  What novelty song was made famous by John  Ernest, the duo that brought us the song, Soul President Number 1?
+  What novelty song was made famous by John & Ernest, the duo that brought us the song Soul President Number 1?
 
 Answers:
   1: >
@@ -61379,7 +61371,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -61682,7 +61674,7 @@ SchemaVersion: 1
 ID: 846c7b25-fc92-4713-9878-f1da31b4f5d7
 
 Question: |
-  This band released Whatcha Gonna Do? in 1976, a  single from their A Place in the Sun album which reached #6 on the Billboard charts.
+  This band released Whatcha Gonna Do? in 1976, a single from their A Place in the Sun album which reached #6 on the Billboard charts.
 
 Answers:
   1: >
@@ -61703,7 +61695,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -61766,7 +61758,7 @@ SchemaVersion: 1
 ID: c379a052-d170-415a-80b8-c993357ef9a3
 
 Question: |
-  God Gave Rock n Roll to You was originally recorded by this band (before it became a hit for Kiss).  However, their biggest hit was Hold Your Head Up.
+  God Gave Rock n Roll to You was originally recorded by this band (before it became a hit for Kiss). However, their biggest hit was Hold Your Head Up.
 
 Answers:
   1: >
@@ -61787,7 +61779,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -62590,7 +62582,7 @@ SchemaVersion: 1
 ID: 98b6e3f7-7645-4c13-9f49-db651783f485
 
 Question: |
-  Which statement is true about  Mozart's date and place of birth?
+  Which statement is true about Mozart's date and place of birth?
 
 Answers:
   1: >
@@ -62611,7 +62603,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -62810,7 +62802,7 @@ SchemaVersion: 1
 ID: 98ac5874-a549-47b5-8ea7-a49892998522
 
 Question: |
-  Which of these statements regarding Mozart is definitely  true?
+  Which of these statements regarding Mozart is definitely true?
 
 Answers:
   1: >
@@ -62818,7 +62810,7 @@ Answers:
   2: >
     Salieri poisoned Mozart
   3: >
-    Mozart lived to be 72  years old
+    Mozart lived to be 72 years old
   4: >
     Mozart survived smallpox
 
@@ -62831,7 +62823,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -63226,7 +63218,7 @@ SchemaVersion: 1
 ID: 62084522-f29b-4c26-bd36-4e2306b63bbf
 
 Question: |
-  In what  movie did George Strait play the role of Dusty Wyatt Chandler?
+  In what movie did musician George Strait play the role of Dusty Wyatt Chandler?
 
 Answers:
   1: >
@@ -63247,7 +63239,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -63310,7 +63302,7 @@ SchemaVersion: 1
 ID: 78622f71-0a51-4363-b664-bcfdb0f68aa8
 
 Question: |
-  On October 3 in 2006, George Strait marked his 25th year in country music  with what album?
+  On October 3 in 2006, George Strait marked his 25th year in country music with what album?
 
 Answers:
   1: >
@@ -63331,7 +63323,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -63443,34 +63435,6 @@ Notes: >
 
 SchemaVersion: 1
 ---
-ID: 2fbf5371-adde-4d4c-94c6-86bdc006e170
-
-Question: |
-  The show stopper in Cabaret is the song Cabaret in which Sally advises Life is a Cabaret, old chum.  Come to the Cabaret . But Sally is following the advise of someone else. Who told Sally,  What good is sitting alone in your room? Come hear the music play.?
-
-Answers:
-  1: >
-    Elsie
-  2: >
-    Marie
-  3: >
-    Liza
-  4: >
-    Lise
-
-Correct: 1
-
-Explanation: |
-  None
-
-Active:
-  True
-
-Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
-
-SchemaVersion: 1
----
 ID: dafb1476-929c-4494-9fb9-1fbd280d83b5
 
 Question: |
@@ -63502,7 +63466,7 @@ SchemaVersion: 1
 ID: 7b7445db-8031-4a30-8f35-7eb042c7162b
 
 Question: |
-  In what musical does rouged knee Velma Kelly  brag, I know a whoopee spot, where the gin is cold and the pianos hot .?
+  In what musical does rouged knee Velma Kelly brag, I know a whoopee spot, where the gin is cold and the piano's hot?
 
 Answers:
   1: >
@@ -63523,15 +63487,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 720132fd-af70-4760-936b-7b842c661dca
 
 Question: |
-  The sailors in South Pacific love a woman whose skin is as tender as DiMaggios glove and is always chewin betel nuts. If anyone has objections,  Well ain't that too damn bad.
-  Who is the woman that can speak English as well as any damn marine?
+  The sailors in South Pacific love a woman whose skin is as tender as DiMaggio's glove and is always chewin' betel nuts. If anyone has objections, Well ain't that too damn bad. Who is the woman that can speak English as well as any damn marine?
 
 Answers:
   1: >
@@ -63552,7 +63515,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -65561,7 +65524,7 @@ SchemaVersion: 1
 ID: 5fae0eb6-f80f-488c-9bfd-071c02009719
 
 Question: |
-  He is often cited as the ideal rock drummer. He first became famous as the drummer for Led  Zeppelin. He later played with Band of Joy and Terry Web and the Spiders. Who is this drummer known as Bonzo?
+  He is often cited as the ideal rock drummer. He first became famous as the drummer for Led Zeppelin. He later played with Band of Joy and Terry Web and the Spiders. Who is this drummer known as Bonzo?
 
 Answers:
   1: >
@@ -65582,14 +65545,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: b60b4586-5408-4e9b-9e8b-8094003ec89a
 
 Question: |
-  He was the drummer for Nirvana. When Cobain died, he  formed The Foo Fighters.
+  He was the drummer for Nirvana. When Cobain died, he formed The Foo Fighters.
 
 Answers:
   1: >
@@ -65610,24 +65573,24 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: d6b024dd-f304-480f-ba6e-5ce219bccfc7
 
 Question: |
-  This sensational drummer is often called the hit maker for his work as a sessions drummer. He  claims that he over-dubbed the drums on all the early Beatles albums. Who is he?
+  This sensational drummer is often called the hit maker for his work as a sessions drummer. He claims that he over-dubbed the drums on all the early Beatles albums. Who is he?
 
 Answers:
   1: >
-    Chad  Smith
+    Chad Smith
   2: >
     Kenny Aronoff
   3: >
     Jim Keltner
   4: >
-    Bernie  Purdie
+    Bernie Purdie
 
 Correct: 4
 
@@ -65638,7 +65601,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -65673,7 +65636,7 @@ SchemaVersion: 1
 ID: bb5c3bee-2989-4daf-b35e-ac8ee9f3b650
 
 Question: |
-  Everyone who tries to be a rock drummer attempts to learn Wipe Out by the Surfaris. Who was their  drummer?
+  Everyone who tries to be a rock drummer attempts to learn Wipe Out by the Surfaris. Who was their drummer?
 
 Answers:
   1: >
@@ -65694,14 +65657,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: d3fd4fbf-70b2-48f7-b939-f8fefbf9158a
 
 Question: |
-  He was the drummer for Bruce Springsteen and for the E-Street Band. He also has been the leader of  Conan OBriens band on The Late  Show.
+  He was the drummer for Bruce Springsteen and for the E-Street Band. He also has been the leader of Conan O'Briens band on The Late Show.
 
 Answers:
   1: >
@@ -65711,7 +65674,7 @@ Answers:
   3: >
     Jim Keltner
   4: >
-    Max  Weinberg
+    Max Weinberg
 
 Correct: 4
 
@@ -65722,7 +65685,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -65785,7 +65748,7 @@ SchemaVersion: 1
 ID: 4ba08954-c229-47e3-9c1d-2d1061747c95
 
 Question: |
-  Jack Bruce played bass, Eric Clapton played lead  guitar, and this man played drums in the group Cream.
+  Jack Bruce played bass, Eric Clapton played lead guitar, and this man played drums in the group Cream.
 
 Answers:
   1: >
@@ -65806,7 +65769,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -65925,7 +65888,7 @@ SchemaVersion: 1
 ID: 754c40a9-e7cc-4ed4-9371-15cf218c1506
 
 Question: |
-  He was born in Philadelphia in 1965. His most famous group used his nickname as the name of the  group.
+  He was born in Philadelphia in 1965. His most famous group used his nickname as the name of the group.
 
 Answers:
   1: >
@@ -65946,7 +65909,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -68678,7 +68641,7 @@ SchemaVersion: 1
 ID: 1c8bfc7e-9b40-4a0d-923b-8e9a3c86f1be
 
 Question: |
-  Name the 1970 debut album of  jazz-rock fusion group, Mahavishnu Orchestra.
+  Name the 1970 debut album of jazz-rock fusion group, Mahavishnu Orchestra.
 
 Answers:
   1: >
@@ -68699,7 +68662,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -70982,7 +70945,7 @@ SchemaVersion: 1
 ID: f1cea864-9183-4724-baaa-73884eadee7f
 
 Question: |
-  Which of these songs was sung by Sonny  Cher?
+  Which of these songs was sung by Sonny & Cher?
 
 Answers:
   1: >
@@ -71003,7 +70966,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -71794,7 +71757,7 @@ SchemaVersion: 1
 ID: f904d744-2edb-4cb4-b705-65429ddcaf02
 
 Question: |
-  That Lady, Pt. 1  2 was a huge hit song for this RB group in 1973.
+  That Lady, Pt. 1 & 2 was a huge hit song for this RB group in 1973.
 
 Answers:
   1: >
@@ -71815,7 +71778,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -72270,7 +72233,7 @@ SchemaVersion: 1
 ID: 5cb13122-74b6-4743-9157-d0aac484d53d
 
 Question: |
-  What relationship did Stephen Stills of Crosby, Stills  Nash have with Judy Collins, for whom he wrote the song, Suite: Judy Blue Eyes?
+  What relationship did Stephen Stills of Crosby, Stills & Nash have with Judy Collins, for whom he wrote the song, Suite: Judy Blue Eyes?
 
 Answers:
   1: >
@@ -72291,7 +72254,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -73022,7 +72985,7 @@ SchemaVersion: 1
 ID: 9d58f10a-df06-4ab0-af1c-01d610cd179f
 
 Question: |
-  Stevie Wonder won a Grammy  in 2007 for Best Pop Collaboration with Vocals with what legendary crooner?
+  Stevie Wonder won a Grammy in 2007 for Best Pop Collaboration with Vocals with what legendary crooner?
 
 Answers:
   1: >
@@ -73043,7 +73006,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76106,7 +76069,7 @@ SchemaVersion: 1
 ID: 7da47746-5965-4839-b5a9-7d44511ad2ea
 
 Question: |
-  In Grand Funk's song We're An American Band, the band has been on the road for forty days and nights. But last night in Little Rock put me in a haze.  What sweet sweet girl was doin' her act.
+  In Grand Funk's song We're An American Band, the band has been on the road for forty days and nights. But last night in Little Rock put me in a haze. What sweet sweet girl was doin' her act.
 
 Answers:
   1: >
@@ -76127,7 +76090,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76393,7 +76356,7 @@ SchemaVersion: 1
 ID: 47522c53-1735-4542-896c-82c8f5017ac6
 
 Question: |
-  This band made a huge impact in the music industry in the year 1989 and were on a pace to go to the Hall of Fame. When all was said and done, they could have easily been voted into the Hall of Shame. Either way, they provided us with the  U.S. #1 song in 1989 called Baby, Don't Forget My Number.
+  This band made a huge impact in the music industry in the year 1989 and were on a pace to go to the Hall of Fame. When all was said and done, they could have easily been voted into the Hall of Shame. Either way, they provided us with the U.S. #1 song in 1989 called Baby, Don't Forget My Number.
 
 Answers:
   1: >
@@ -76403,7 +76366,7 @@ Answers:
   3: >
     Milli Vanilli
   4: >
-    Angelo Kostaris  The Gyros
+    Angelo Kostaris & The Gyros
 
 Correct: 3
 
@@ -76414,7 +76377,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76449,7 +76412,7 @@ SchemaVersion: 1
 ID: 544e6796-f8f2-4a53-a3e8-76e97b44ecf9
 
 Question: |
-  The song Amanda was the only ever  #1 U.S. hit for this band in 1986.
+  The song Amanda was the only ever #1 U.S. hit for this band in 1986.
 
 Answers:
   1: >
@@ -76470,7 +76433,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -76721,7 +76684,7 @@ SchemaVersion: 1
 ID: bac37011-270d-4795-874e-13aa7b5c428d
 
 Question: |
-  Who was a founding member of The Mamas  the Papas?
+  Who was a founding member of The Mamas & the Papas?
 
 Answers:
   1: >
@@ -76742,7 +76705,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77029,7 +76992,7 @@ SchemaVersion: 1
 ID: 3ff6935f-3776-422e-a71a-01833b0dc62a
 
 Question: |
-  This band  had a huge hit in 1968 with the U.S. #1 Green Tambourine.
+  This band had a huge hit in 1968 with the U.S. #1 Green Tambourine.
 
 Answers:
   1: >
@@ -77050,7 +77013,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77085,7 +77048,7 @@ SchemaVersion: 1
 ID: 47a66c6c-b3ce-4d64-9222-3de0bc3d6d8c
 
 Question: |
-  This singer is and was responsible for giving us not one but two #1 U.S. hit songs that start with the letter G. The songs were  Give Me Love (Give Me Peace on Earth) and Got My Mind Set on You . Can you name the singer that holds this dubious distinction?
+  This singer is and was responsible for giving us not one but two #1 U.S. hit songs that start with the letter G. The songs were Give Me Love (Give Me Peace on Earth) and Got My Mind Set on You . Can you name the singer that holds this dubious distinction?
 
 Answers:
   1: >
@@ -77106,7 +77069,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77197,7 +77160,7 @@ SchemaVersion: 1
 ID: 801319e8-8864-4fd1-80cf-4e443aabdd60
 
 Question: |
-  The  original name of the band Wang Chung was Huang Chung.
+  The original name of the band Wang Chung was Huang Chung.
 
 Answers:
   1: >
@@ -77214,7 +77177,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -77277,7 +77240,7 @@ SchemaVersion: 1
 ID: 8c0f06e2-f416-42e1-93a2-97e6dfd07ff3
 
 Question: |
-  Did Wang Chung appear on 2005s  U.S. TV show, Hit Me Baby, One More Time!?
+  Did Wang Chung appear on 2005s U.S. TV show, Hit Me Baby, One More Time!?
 
 Answers:
   1: >
@@ -77294,7 +77257,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -78514,7 +78477,7 @@ SchemaVersion: 1
 ID: df5a3005-2203-47c9-9187-006b423f9837
 
 Question: |
-  What is the highest ranking Loverboy  achieved on the U. S. charts for a single in the period 1980 -2007?
+  What is the highest ranking Loverboy achieved on the U. S. charts for a single in the period 1980 -2007?
 
 Answers:
   1: >
@@ -78535,7 +78498,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -78938,7 +78901,7 @@ SchemaVersion: 1
 ID: 8830ff1d-38b6-463b-aa8e-b998a009a4cc
 
 Question: |
-  Billy Joel had a # U.S.  #1 hit in 1983 with Tell Her About It. He had to wait 323 weeks before he got his next chart topper. Which one of the following hits was a #1 hit for him in 1989?
+  Billy Joel had a U.S. #1 hit in 1983 with Tell Her About It. He had to wait 323 weeks before he got his next chart topper. Which one of the following hits was a #1 hit for him in 1989?
 
 Answers:
   1: >
@@ -78959,7 +78922,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -79438,7 +79401,7 @@ SchemaVersion: 1
 ID: 91811ec9-10ff-4972-8962-778d2e9eb7ce
 
 Question: |
-  Who wrote  Where Never Lark or Eagle Flew, based on an inspiring poem written by an American pilot in World War II?
+  Who wrote Where Never Lark or Eagle Flew, based on an inspiring poem written by an American pilot in World War II?
 
 Answers:
   1: >
@@ -79459,7 +79422,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -79922,7 +79885,7 @@ SchemaVersion: 1
 ID: f30fd334-6dba-4828-bfce-5af1eb68ac42
 
 Question: |
-  Damn, I  Wish I Was Your Lover was a big hit song for this female singer in 1992.
+  Damn, I Wish I Was Your Lover was a big hit song for this female singer in 1992.
 
 Answers:
   1: >
@@ -79943,7 +79906,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -80402,7 +80365,7 @@ SchemaVersion: 1
 ID: ebbcea72-caa9-48b0-80fc-f4ca8b556ced
 
 Question: |
-  Beyonce is one of the original members of  Destinys Child.
+  Beyonce is one of the original members of Destiny's Child.
 
 Answers:
   1: >
@@ -80419,7 +80382,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -81442,17 +81405,17 @@ SchemaVersion: 1
 ID: 145b58ae-2e61-43bb-82bc-dda5f12f1673
 
 Question: |
-  Finish the lyrics from this 1982 song by Junior:  Mama used to say, . . .
+  Finish the lyrics from this 1982 song by Junior: Mama used to say, ...
 
 Answers:
   1: >
-    . . . drink your milk
+    ...drink your milk
   2: >
-    . . . finish school
+    ...finish school
   3: >
-    . . . hurry up young man
+    ...hurry up young man
   4: >
-    . . . take your time young man
+    ...take your time young man
 
 Correct: 4
 
@@ -81463,7 +81426,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -81946,7 +81909,7 @@ SchemaVersion: 1
 ID: bddd6354-3e5d-4779-89fb-6e73c5ac6eb7
 
 Question: |
-  Randy Travis released the album Always  Forever in 1987.
+  Randy Travis released the album Always & Forever in 1987.
 
 Answers:
   1: >
@@ -81963,7 +81926,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -83214,7 +83177,7 @@ SchemaVersion: 1
 ID: 9c692478-dc6b-49b6-a101-c727387cf581
 
 Question: |
-  Which album by  band Korn featured the songs Blind , Predictable, Shoots and Ladders?
+  Which album by band Korn featured the songs Blind, Predictable, Shoots and Ladders?
 
 Answers:
   1: >
@@ -83235,7 +83198,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -83243,8 +83206,9 @@ ID: 8cb76cba-dc9a-44a5-a6d9-eac86c1f059c
 
 Question: |
   Finish these lyrics form the song Predictable by  metal band Korn:
-  Too blind to see, emptiness and sorrow of their lives
-  You run away to the cover of their pointless...........................
+  
+  > Too blind to see, emptiness and sorrow of their lives<br />
+  > You run away to the cover of their pointless...
 
 Answers:
   1: >
@@ -83265,7 +83229,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -84706,7 +84670,9 @@ SchemaVersion: 1
 ID: 5798235c-b03c-405f-9aef-ea5345481d90
 
 Question: |
-  Fill in the blank with this Elvis Costello song title from his first album.  ______________, I know this world is killing you.  Oh, ____________, my aim is true.
+  Fill in the blank with this Elvis Costello song title from his first album:
+  
+  > _ _ _ _ _ _ _ _ _ _ , I know this world is killing you. Oh, _ _ _ _ _ _ _ _ _ _ _ , my aim is true.
 
 Answers:
   1: >
@@ -84727,7 +84693,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -85014,7 +84980,7 @@ SchemaVersion: 1
 ID: 4eafdcdc-ee60-450d-857c-c78845346452
 
 Question: |
-  Solomon Linda, an African Zulu, wrote and recorded this song in 1939 that The Tokens took to the top of the Billboard Hot 100 in 1961.  Can you name the African lullaby and Broadway tune that begins  A-Wimoweh, a-wimoweh?
+  Solomon Linda, an African Zulu, wrote and recorded this song in 1939 that The Tokens took to the top of the Billboard Hot 100 in 1961. Can you name the African lullaby and Broadway tune that begins A-Wimoweh, a-wimoweh?
 
 Answers:
   1: >
@@ -85035,7 +85001,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -85070,7 +85036,7 @@ SchemaVersion: 1
 ID: 7b9a5b9d-6622-42b4-85b9-e66c164d8c50
 
 Question: |
-  Domenico Modugno wrote Nel blu dipinto di blu.  Dean Martin sings, Volare, oh oh.  E Contare, oh, oh. oh oh.  In America we know this breezy song as  Volare .  What does Volare mean in Italian?
+  Domenico Modugno wrote Nel blu dipinto di blu. Dean Martin sings, Volare, oh oh. E Contare, oh, oh. oh oh. In America we know this breezy song as Volare. What does Volare mean in Italian?
 
 Answers:
   1: >
@@ -85091,14 +85057,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 68b92a54-cfc8-410d-ac90-78ec28e7e6de
 
 Question: |
-  One Love, One Heart.  Lets get together and feel alright.  The lyrics and music of this song brings to ones inner eye the beauty of the island of Jamaica.  Yet examine closely the lyrics of  One Love ,  and you will find the concern this artist had for the poor and repressed people of Jamaica.  Who is this artist that helped bring reggae music to the attention of the world?
+  One Love, One Heart. Let's get together and feel alright. The lyrics and music of this song brings to ones inner eye the beauty of the island of Jamaica. Yet examine closely the lyrics of One Love, and you will find the concern this artist had for the poor and repressed people of Jamaica. Who is this artist that helped bring reggae music to the attention of the world?
 
 Answers:
   1: >
@@ -85119,14 +85085,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 7b53fcb1-ce72-4337-bf40-38e1e1257e1b
 
 Question: |
-  The instrument is the bouzouki.  The song is Kritikos Horos.  What is the name of the movie that finds Anthony Quinn dancing on the beach at Stavros
+  The instrument is the bouzouki. The song is Kritikos Horos. What is the name of the movie that finds Anthony Quinn dancing on the beach?
 
 Answers:
   1: >
@@ -85147,14 +85113,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: bb7bbb62-e03c-4ce3-971d-d7a163739ee3
 
 Question: |
-  Tall and tan and young and lovely introduces The Girl from Ipanema.  One can picture the beaches of Brazil as each one she passes goes aahhh.  The Girl from Ipanema was an international hit and introduced the bossa nova to a world audience.  However, in the lyrics of the song, what dance does the singer compare her to as she swings so cool and sways so gentle?
+  Tall and tan and young and lovely introduces The Girl from Ipanema. One can picture the beaches of Brazil as each one she passes goes aahhh. The Girl from Ipanema was an international hit and introduced the bossa nova to a world audience. However, in the lyrics of the song, what dance does the singer compare her to as she swings so cool and sways so gentle?
 
 Answers:
   1: >
@@ -85175,14 +85141,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: d767c3ce-a406-4ea5-b33d-e276d10f1625
 
 Question: |
-  Now for the U.S.A.  Mr. Farber writes  razor sharp guitar riffs, driving beat and snarling vocal makes this 1969 Steppenwolf song the  biker rallying cry .  When I hear this song, I think of the movie  Easy Rider  as Captain America and Billy ride their bikes towards New Orleans and their destiny.   What is the name of the song that  listening to can make anyone feel like an outlaw?
+  Razor sharp guitar riffs, driving beat and snarling vocal makes this 1969 Steppenwolf song the biker rallying cry. When I hear this song, I think of the movie Easy Rider as Captain America and Billy ride their bikes towards New Orleans and their destiny. What is the name of the song that listening to can make anyone feel like an outlaw?
 
 Answers:
   1: >
@@ -85203,15 +85169,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: a07f693c-2100-4143-93dd-be0aad3c655d
 
 Question: |
-  This highway bisects the entire country.  It is where Route 45 crosses this highway that blues great , Robert Johnson,  sold his soul to the devil.  Elvis Presley was born along this highway and Bessie Smith died on this highway.  Bob Dylan wrote that on this highway you could find Georgia Sam, Mack the finger, Louie the king and the second mother with the seventh son.
-  What highway mentioned in the song also runs near Dylans home town of Duluth, MN.?
+  This highway bisects the entire USA. It is where Route 45 crosses this highway that blues great, Robert Johnson, sold his soul to the devil. Elvis Presley was born along this highway and Bessie Smith died on this highway. Bob Dylan wrote that on this highway you could find Georgia Sam, Mack the finger, Louie the king and the second mother with the seventh son.nWhat highway mentioned in the song also runs near Dylan's home town of Duluth, MN.?
 
 Answers:
   1: >
@@ -85232,14 +85197,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 3a76f99b-e903-4b13-9ad0-f771ee8502e2
 
 Question: |
-  Little cable cars climb halfway to the stars croons the singer of  I Left My Heart in San Francisco.  Who is the singer most closely identified with the city by the bay?
+  Little cable cars climb halfway to the stars croons the singer of I Left My Heart in San Francisco. Who is the singer most closely identified with the city by the bay?
 
 Answers:
   1: >
@@ -85260,7 +85225,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -85799,7 +85764,7 @@ SchemaVersion: 1
 ID: ba06d781-9d3a-4ce2-910d-9528ce07e0d9
 
 Question: |
-  Boogie Wonderland was just a colossal hit for this  band in the 1970s.
+  Boogie Wonderland was just a colossal hit for this band in the 1970s.
 
 Answers:
   1: >
@@ -85807,7 +85772,7 @@ Answers:
   2: >
     The Delfonics
   3: >
-    Earth, Wind  Fire
+    Earth, Wind & Fire
   4: >
     The Main Ingredient
 
@@ -85820,7 +85785,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -86180,7 +86145,9 @@ SchemaVersion: 1
 ID: 7d20f7b7-d60b-457e-bcab-20672b8a0fd5
 
 Question: |
-  What popular song by Sonny  Cher contain the following lyrics: Then put your little hand in mine, there ain't no hill or mountain we can't climb?
+  What popular song by Sonny & Cher contain the following lyrics?
+  
+  > Then put your little hand in mine, there ain't no hill or mountain we can't climb.
 
 Answers:
   1: >
@@ -86201,7 +86168,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -86631,7 +86598,7 @@ SchemaVersion: 1
 ID: 838165c9-899e-40a8-a892-9c974f4975dd
 
 Question: |
-  The song We Didn't Start the Fire was  a HUGE hit song for this singer in the year 1989.
+  The song We Didn't Start the Fire was a HUGE hit song for this singer in the year 1989.
 
 Answers:
   1: >
@@ -86652,7 +86619,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -86687,7 +86654,7 @@ SchemaVersion: 1
 ID: f2624ed8-1743-49e9-972c-992ce21ecca0
 
 Question: |
-  This singer had a big U.S. #1  hit song in 1980 called Woman in  Love.
+  This singer had a big U.S. #1 hit song in 1980 called Woman in Love.
 
 Answers:
   1: >
@@ -86708,14 +86675,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 02bce616-95b9-4e10-bcf5-9e10e57388e4
 
 Question: |
-  Uncle Albert  Admiral Halsey was a big #1 U.S. hit song for this singer in the 1970s.
+  *Uncle Albert / Admiral Halsey* was a big #1 U.S. hit song for this singer in the 1970s.
 
 Answers:
   1: >
@@ -86736,7 +86703,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -87519,7 +87486,7 @@ SchemaVersion: 1
 ID: 697d3ef0-a3c5-4a64-8c8b-336835751e48
 
 Question: |
-  Which member of  the English rock band Pink Floyd released a solo album entitled About Face?
+  Which member of the English rock band Pink Floyd released a solo album entitled About Face?
 
 Answers:
   1: >
@@ -87540,7 +87507,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -88159,7 +88126,7 @@ SchemaVersion: 1
 ID: 859d311a-cb04-457c-a0a1-2ea5a7970d39
 
 Question: |
-  Rolling Stone Magazine has Bitches Brew as their #95 greatest album of all time.  Who recorded it?
+  Rolling Stone Magazine has Bitches Brew as their #95 greatest album of all time. Who recorded it?
 
 Answers:
   1: >
@@ -88180,7 +88147,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -88327,7 +88294,7 @@ SchemaVersion: 1
 ID: 03de67df-b216-4d39-beb1-3f1bd83a6ef5
 
 Question: |
-  The song Kyrie was a U.S.  #1 song for this band from Los Angeles, California.
+  The song Kyrie was a U.S. #1 song for this band from Los Angeles, California.
 
 Answers:
   1: >
@@ -88348,7 +88315,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -88383,7 +88350,7 @@ SchemaVersion: 1
 ID: 440cf8b4-f747-484d-bd82-91a4c76fa57c
 
 Question: |
-  Marvin Gayes first  musical  jobs were singing and playing drums in his fathers church. What denomination was the church?
+  Marvin Gaye's first musical jobs were singing and playing drums in his father's church. What denomination was the church?
 
 Answers:
   1: >
@@ -88404,7 +88371,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -89107,7 +89074,7 @@ SchemaVersion: 1
 ID: bb286392-1611-46f1-a4a2-7303ef629cad
 
 Question: |
-  Gretchen Wilson is country music singer, whose debut album, Here for the Party,  was released in 2004.
+  Gretchen Wilson is a country music singer, whose debut album, Here for the Party, was released in 2004.
 
 Answers:
   1: >
@@ -89124,14 +89091,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: d5c6c7dd-d901-4f28-ac5d-4d84087ceab9
 
 Question: |
-  Gretchen Wilsons song The Bed, from her album Here for the Party, features country duo Big  Rich.
+  Gretchen Wilson's song The Bed, from her album Here for the Party, features country duo Big & Rich.
 
 Answers:
   1: >
@@ -89148,7 +89115,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -89274,7 +89241,7 @@ SchemaVersion: 1
 ID: 4e8961bb-c955-4771-a625-7ad511246fda
 
 Question: |
-  In 1955 Little Richard had his first charted hit. This song hit  #17 on the pop charts and #2 on the RB charts. What was the song?
+  In 1955 Little Richard had his first charted hit. This song hit #17 on the pop charts and #2 on the R&B charts. What was the song?
 
 Answers:
   1: >
@@ -89295,7 +89262,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -89358,7 +89325,7 @@ SchemaVersion: 1
 ID: b7d05660-9a57-4a23-9768-0fe5b27becc3
 
 Question: |
-  Why did Little Richard briefly quit  music in 1957?
+  Why did Little Richard briefly quit music in 1957?
 
 Answers:
   1: >
@@ -89379,7 +89346,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -90767,7 +90734,7 @@ SchemaVersion: 1
 ID: 407e0b85-a5db-4981-b58a-ee44f1eda736
 
 Question: |
-  The Rock  Roll Hall of Fame lists Princes first album as Minneapolis Genius.
+  The Rock & Roll Hall of Fame lists Prince's first album as Minneapolis Genius.
 
 Answers:
   1: >
@@ -90784,7 +90751,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -90927,13 +90894,13 @@ SchemaVersion: 1
 ID: f096665e-201c-4609-8f72-dd408336f708
 
 Question: |
-  This group had a  U.S. #1 hit in 1979 with Love You Inside Out
+  This group had a U.S. #1 hit in 1979 with Love You Inside Out.
 
 Answers:
   1: >
     The Pointer Sisters
   2: >
-    Captain  Tennille
+    Captain & Tennille
   3: >
     Ohio Players
   4: >
@@ -90948,7 +90915,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -91231,7 +91198,7 @@ SchemaVersion: 1
 ID: 6bd7f1ba-baac-43df-a1f4-26b864bedc2c
 
 Question: |
-  This group had a big hit  in 1975 with the chart topping Sister Golden Hair.
+  This group had a big hit in 1975 with the chart topping Sister Golden Hair.
 
 Answers:
   1: >
@@ -91252,7 +91219,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -91423,7 +91390,7 @@ SchemaVersion: 1
 ID: 9ba4d803-cec6-4cba-b3fe-4767df509254
 
 Question: |
-  The song La Bamba by Ritchie Valens was released  in 1959.
+  The song La Bamba by Ritchie Valens was released in 1959.
 
 Answers:
   1: >
@@ -91440,7 +91407,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -91583,7 +91550,7 @@ SchemaVersion: 1
 ID: f78dbbdb-8e09-4334-b238-fe73e8bf49e6
 
 Question: |
-  The hip hop hit, Rappers Delight  uses the bass line from what other well known dance tune?
+  The hip hop hit, Rappers Delight uses the bass line from what other well known dance tune?
 
 Answers:
   1: >
@@ -91604,7 +91571,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -92275,7 +92242,7 @@ SchemaVersion: 1
 ID: 9ce33b67-c378-478f-8519-5d70cc083af7
 
 Question: |
-  This album is ranked #58 on Rolling Stone magazines list of the greatest albums of all time. The album name is Beggars Banquet.  Who recorded it?
+  This album is ranked #58 on Rolling Stone magazine's list of the greatest albums of all time. The album name is Beggars Banquet. Who recorded it?
 
 Answers:
   1: >
@@ -92296,7 +92263,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -92471,7 +92438,7 @@ SchemaVersion: 1
 ID: 45026055-1bde-466b-a9e0-7ef38bb352b4
 
 Question: |
-  Tommy is ranked #97 on Rolling Stone magazines list of the top 500 albums of all time.  Who released this album?
+  Tommy is ranked #97 on Rolling Stone magazine's list of the top 500 albums of all time. Who released this album?
 
 Answers:
   1: >
@@ -92492,7 +92459,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -93543,7 +93510,7 @@ SchemaVersion: 1
 ID: bb62474c-5b66-49c1-8e95-8c916939ee9c
 
 Question: |
-  This Oklahoma band has been around since 1983, but it wasn't until their 1999 album, The Soft Bulletin, that their true genius was recognized.  Since then, Wayne Coyne and his bandmates have received Grammy awards and critical acclaim (not to mention a degree of commercial success) with their follow up LPs.
+  This Oklahoma band has been around since 1983, but it wasn't until their 1999 album, The Soft Bulletin, that their true genius was recognized. Since then, Wayne Coyne and his bandmates have received Grammy awards and critical acclaim (not to mention a degree of commercial success) with their follow up LPs.
 
 Answers:
   1: >
@@ -93564,14 +93531,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: ac107099-c0f5-436a-8df0-d066362aa8e3
 
 Question: |
-  This indie pop band from Scotland composed the soundtrack to the movie Storytelling (2002).  Their other albums Tigermilk (1996) and The Boy with the Arab Strap (1998) exhibit their trademark baroque pop sound with enigmatic and literate lyrics reminiscent of The Smiths.
+  This indie pop band from Scotland composed the soundtrack to the movie Storytelling (2002). Their other albums Tigermilk (1996) and The Boy with the Arab Strap (1998) exhibit their trademark baroque pop sound with enigmatic and literate lyrics reminiscent of The Smiths.
 
 Answers:
   1: >
@@ -93581,7 +93548,7 @@ Answers:
   3: >
     The Ravonettes
   4: >
-    Belle  Sebastian
+    Belle & Sebastian
 
 Correct: 4
 
@@ -93592,14 +93559,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 462c98f7-bea4-4930-b780-324863e1638a
 
 Question: |
-  Slow Hands and Evil were modern rock hits for this NYC band formed in 1998.  Their critically acclaimed debut album was titled Turn on the Bright Lights.
+  Slow Hands and Evil were modern rock hits for this NYC band formed in 1998. Their critically acclaimed debut album was titled Turn on the Bright Lights.
 
 Answers:
   1: >
@@ -93620,7 +93587,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -93739,7 +93706,7 @@ SchemaVersion: 1
 ID: d70a2ccd-fcc1-42f6-ae52-84bd53e520bf
 
 Question: |
-  Upon the release of their 2001 album Is This It?, they were hailed as the saviors of rock.  Their image was on every conceivable rock magazine, and it would seem that the very fate of rock and roll was in their hands.  Which band, fronted by Julian Casablancas, had such lofty expectations put on them?
+  Upon the release of their 2001 album Is This It?, they were hailed as the saviors of rock. Their image was on every conceivable rock magazine, and it would seem that the very fate of rock and roll was in their hands. Which band, fronted by Julian Casablancas, had such lofty expectations put on them?
 
 Answers:
   1: >
@@ -93760,7 +93727,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -93795,7 +93762,7 @@ SchemaVersion: 1
 ID: ea697d38-cebc-44b8-9947-711fc15f9592
 
 Question: |
-  This Leicestershire bands signature song Club Foot has been featured in several sports video games.  They continue to produce hits in the UK with songs like Empire and L.S.F.
+  This Leicestershire bands signature song Club Foot has been featured in several sports video games. They continue to produce hits in the UK with songs like Empire and L.S.F.
 
 Answers:
   1: >
@@ -93816,14 +93783,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 7b90ebe0-4ed7-4962-901e-cf28f306f480
 
 Question: |
-  This artist was nominated for an Oscar for his composition Miss Misery for the film Good Will Hunting.  Sadly, the resulting critical acclaim and worldwide fame would be shortlived - this artist was found dead from two stab wounds in 2003.
+  This artist was nominated for an Oscar for his composition Miss Misery for the film Good Will Hunting. Sadly, the resulting critical acclaim and worldwide fame would be shortlived - this artist was found dead from two stab wounds in 2003.
 
 Answers:
   1: >
@@ -93844,14 +93811,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: ed57d52e-4f55-4049-bf5e-cf825567516e
 
 Question: |
-  In 1993 this artist left the independent labels behind in favor of Geffen Records.  Of all the record companies that courted him, Geffen offered him the least amount of money, but the greatest amount of creative freedom.
+  In 1993 this artist left the independent labels behind in favor of Geffen Records. Of all the record companies that courted him, Geffen offered him the least amount of money, but the greatest amount of creative freedom.
 
 Answers:
   1: >
@@ -93872,7 +93839,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -94075,7 +94042,7 @@ SchemaVersion: 1
 ID: 57d29464-dae6-44aa-9d31-b0324b450ac3
 
 Question: |
-  Rapper Jay-Z recorded the 2002 song 03 Bonnie  Clyde together with this popular female musician.
+  Rapper Jay-Z recorded the 2002 song 03 Bonnie & Clyde together with this popular female musician.
 
 Answers:
   1: >
@@ -94096,7 +94063,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -94263,15 +94230,15 @@ SchemaVersion: 1
 ID: baaa7c76-632e-410f-86a3-b2c13f99332e
 
 Question: |
-  What is the  name of Dolly Partons literacy program that mails books to children?
+  What is the name of Dolly Parton's literacy program that mails books to children?
 
 Answers:
   1: >
     Imagination Library
   2: >
-    Dollys Books
+    Dolly's Books
   3: >
-    Parton  Kids
+    Parton & Kids
   4: >
     Rainbow Library
 
@@ -94284,7 +94251,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -94931,15 +94898,15 @@ SchemaVersion: 1
 ID: f4df5b2d-32e0-4066-89c6-523e9d6ce93d
 
 Question: |
-  The songs, written by this team include: Sweets for My Sweet, Viva Las Vegas, This Magic  Moment , Turn Me Loose and Suspicion.
+  The songs, written by this team include: Sweets for My Sweet, Viva Las Vegas, This Magic Moment, Turn Me Loose and Suspicion.
 
 Answers:
   1: >
-    Bacharach and  David
+    Bacharach and David
   2: >
     Goffin and King
   3: >
-    Mercer and  Feyne
+    Mercer and Feyne
   4: >
     Schuman and Pomus
 
@@ -94952,7 +94919,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -95071,7 +95038,7 @@ SchemaVersion: 1
 ID: 218f22c2-c9c5-4c08-93ec-8979fa34484d
 
 Question: |
-  Who wrote Jailhouse  Rock, Love Potion #9 and There Goes My Baby?
+  Who wrote Jailhouse Rock, Love Potion #9 and There Goes My Baby?
 
 Answers:
   1: >
@@ -95092,14 +95059,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 01c1b7b7-4777-42fa-a1eb-9ac4d790d3f9
 
 Question: |
-  Who wrote  these  songs: Blame It on the Bossa Nova, Kicks, Who Put  the Bomp, Uptown and Walking in the Rain?
+  Who wrote these songs: Blame It on the Bossa Nova, Kicks, Who Put the Bomp, Uptown and Walking in the Rain?
 
 Answers:
   1: >
@@ -95120,7 +95087,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -97241,7 +97208,7 @@ SchemaVersion: 1
 ID: 419b35d8-bfcf-46f0-94b5-482505431a41
 
 Question: |
-  What is the title of the popular song released by Sonny  Cher in 1965?
+  What is the title of the popular song released by Sonny & Cher in 1965?
 
 Answers:
   1: >
@@ -97262,7 +97229,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -97381,7 +97348,7 @@ SchemaVersion: 1
 ID: 84cf733e-a37c-4368-b1a6-d043b5a495d6
 
 Question: |
-  This symphony was composed by Beethoven while he was at a health spa in Teplitz in Bohemia. It is Opus 92, in A -Major. Beethoven conducted it at its premiere at a concert to aide soldiers injured at the  Battle of Hanau, against Napoleons troops.
+  This symphony was composed by Beethoven while he was at a health spa in Teplitz in Bohemia. It is Opus 92, in A -Major. Beethoven conducted it at its premiere at a concert to aide soldiers injured at the Battle of Hanau, against Napoleon's troops.
 
 Answers:
   1: >
@@ -97402,7 +97369,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -97773,7 +97740,7 @@ SchemaVersion: 1
 ID: 3e8cfbc0-b083-4f3c-8590-d0708b0bdd0c
 
 Question: |
-  This former member of The Fugees was  born in Haiti, lived for a short time in Brooklyn, NY and then moved to New Jersey.
+  This former member of The Fugees was born in Haiti, lived for a short time in Brooklyn, NY and then moved to New Jersey.
 
 Answers:
   1: >
@@ -97794,7 +97761,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -97881,7 +97848,7 @@ SchemaVersion: 1
 ID: b250208c-c1b0-4d77-ae9f-e31d288f9ea0
 
 Question: |
-  This famous drummer had a pop hit with Topsy Part 2. He played with Cab Calloway, The Louis Armstrong All Stars, and many other famous  jazz  orchestras.
+  This famous drummer had a pop hit with Topsy Part 2. He played with Cab Calloway, The Louis Armstrong All Stars, and many other famous jazz orchestras.
 
 Answers:
   1: >
@@ -97902,7 +97869,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -98581,7 +98548,7 @@ SchemaVersion: 1
 ID: 7332ad16-51a6-4943-9df3-02ccf78026fd
 
 Question: |
-  There are several versions of this traditional song but two facts never change: Lordy, how they could love and He was her man but he was doing her wrong.  Can you name the song that  ends with her man hitting the floor with a little help from a 44?
+  There are several versions of this traditional song but two facts never change: Lordy, how they could love and He was her man but he was doing her wrong. Can you name the song that ends with her man hitting the floor with a little help from a 44?
 
 Answers:
   1: >
@@ -98602,7 +98569,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -98637,7 +98604,7 @@ SchemaVersion: 1
 ID: 1f51d3b2-f5d9-4631-8ed4-2f15526a87a9
 
 Question: |
-  That little trashy blonde is saying I'm drunk  and he's thinking he's lucky and pouring on three dollars worth of bathroom Polo. Little does he know the singer has keyed his 4-wheel drive, carved her name in his leather seats and taken a Louisville slugger to his headlights. What American Idol winner had a hit with Before He Cheats ?
+  That little trashy blonde is saying I'm drunk and he's thinking he's lucky and pouring on three dollars worth of bathroom Polo. Little does he know the singer has keyed his 4-wheel drive, carved her name in his leather seats and taken a Louisville slugger to his headlights. What American Idol winner had a hit with Before He Cheats?
 
 Answers:
   1: >
@@ -98658,7 +98625,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -98759,16 +98726,18 @@ SchemaVersion: 1
 ID: ce0c6b4e-a352-4437-a2da-efeab043fb50
 
 Question: |
-  The singer questions,
-  Girl, why you calling so late?
-  Well my girls in the next room
-  Sometimes I wish she was you
-  I guess we never really moved on.
-  According to Hinder, what sweet  memory keeps his ex on his mind?
+  The singer questions:
+  
+  > Girl, why you calling so late?<br />
+  > Well my girls in the next room<br />
+  > Sometimes I wish she was you<br />
+  > I guess we never really moved on.
+  
+  According to Hinder, what sweet memory keeps his ex on his mind?
 
 Answers:
   1: >
-    Angel  Eyes
+    Angel & Eyes
   2: >
     Lips of an Angel
   3: >
@@ -98785,7 +98754,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -100437,11 +100406,12 @@ SchemaVersion: 1
 ID: 235f6d53-6dd6-4f20-ae36-643eef9d4177
 
 Question: |
-  What song from the album Get a Grip contains the lines,
-  If chicken little tells you that the sky is fallin'
-  Even if it wasn't would you still come crawling
-  Back again... I betchoo would my friend
-  Again  again  again  again  again?
+  What song from the album Get a Grip contains these lines:
+  
+  > If chicken little tells you that the sky is fallin'<br />
+  > Even if it wasn't would you still come crawling<br />
+  > Back again... I betchoo would my friend<br />
+  > Again & again & again & again & again?
 
 Answers:
   1: >
@@ -100462,7 +100432,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -100637,7 +100607,7 @@ SchemaVersion: 1
 ID: 81856a6b-a250-4591-93a8-f8bf8b95bf39
 
 Question: |
-  The song One of These Nights was a  U.S. #1 hit for these guys in the year 1975.
+  The song One of These Nights was a U.S. #1 hit for these guys in the year 1975.
 
 Answers:
   1: >
@@ -100647,7 +100617,7 @@ Answers:
   3: >
     The Eagles
   4: >
-    Hall  Oates
+    Hall & Oates
 
 Correct: 3
 
@@ -100658,7 +100628,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -100693,7 +100663,7 @@ SchemaVersion: 1
 ID: 086ac5e0-68da-45f8-8147-07fcb68776a8
 
 Question: |
-  What group had a U.S. #1 hit  in 1972 with Oh Girl?
+  What group had a U.S. #1 hit in 1972 with Oh Girl?
 
 Answers:
   1: >
@@ -100714,7 +100684,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -100945,7 +100915,7 @@ SchemaVersion: 1
 ID: d71f00f5-1242-4a06-8d85-4c9dc1fac794
 
 Question: |
-  Who had his first hit with Sticks  Stones?
+  Who had his first hit with Sticks & Stones?
 
 Answers:
   1: >
@@ -100966,7 +100936,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -102681,7 +102651,7 @@ SchemaVersion: 1
 ID: 12c603e4-435b-4327-b994-64663d08e631
 
 Question: |
-  By the mid-1960s Burt Bacharach was commuting between London and New York producing songs. In 1965 he had a hit with What the World Needs Now Is Love. Who sang the  original?
+  By the mid-1960s Burt Bacharach was commuting between London and New York producing songs. In 1965 he had a hit with What the World Needs Now Is Love. Who sang the original?
 
 Answers:
   1: >
@@ -102702,7 +102672,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -102737,13 +102707,13 @@ SchemaVersion: 1
 ID: eddcfa1f-1af3-4b89-95b4-2e2186fd38cc
 
 Question: |
-  In 1969 Burt Bacharach and Hal David had one of their biggest hits with Raindrops Keep Falling on My  Head. For which film was this the theme song?
+  In 1969 Burt Bacharach and Hal David had one of their biggest hits with Raindrops Keep Falling on My Head. For which film was this the theme song?
 
 Answers:
   1: >
     Butch Cassidy and the Sundance Kid
   2: >
-    Angel in  My Pocket
+    Angel in My Pocket
   3: >
     The Sterile Cuckoo
   4: >
@@ -102758,14 +102728,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: cd68f96d-7d94-4df4-a8a7-a218a02154f3
 
 Question: |
-  In 1968 Burt Bacharach and Hal David had a hit with I'll Never Fall in Love Again, sung by  Dionne Warwick. The song was written for this very popular musical that originally starred Jerry Orbach, Edward Winter, and Jill OHara.
+  In 1968 Burt Bacharach and Hal David had a hit with I'll Never Fall in Love Again, sung by Dionne Warwick. The song was written for this very popular musical that originally starred Jerry Orbach, Edward Winter, and Jill O'Hara.
 
 Answers:
   1: >
@@ -102786,7 +102756,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -102821,7 +102791,7 @@ SchemaVersion: 1
 ID: 23b4ec51-8563-451d-9919-f17e0ddb2f3d
 
 Question: |
-  In 1970 Burt Bacharach and Hal David had a big hit with One Less Bell to Answer. The title was  suggested by Burts wife at that time. Who was this blonde beauty?
+  In 1970 Burt Bacharach and Hal David had a big hit with One Less Bell to Answer. The title was suggested by Burt's wife at that time. Who was this blonde beauty?
 
 Answers:
   1: >
@@ -102842,7 +102812,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -103913,7 +103883,7 @@ SchemaVersion: 1
 ID: d6315684-3647-4080-a4a3-0a0253cd3b05
 
 Question: |
-  The motto of  alternative rock band 30 Seconds to Mars is Provehito In Altum, which means what?
+  The motto of alternative rock band 30 Seconds to Mars is Provehito In Altum, which means what?
 
 Answers:
   1: >
@@ -103934,7 +103904,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -104109,7 +104079,7 @@ SchemaVersion: 1
 ID: bfce92d5-f2fa-4f2b-910b-94be88507e02
 
 Question: |
-  How many Grammy Awards did Celine Dions power ballad  The Power of Love receive?
+  How many Grammy Awards did Celine Dion's power ballad The Power of Love receive?
 
 Answers:
   1: >
@@ -104130,7 +104100,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -105013,7 +104983,7 @@ SchemaVersion: 1
 ID: 6ebb93e0-217b-4f1e-95df-b3a8bf2558dc
 
 Question: |
-  This artist had his first number 1 hit  in 1997 with Running Out of Reasons to Run.
+  This artist had his first number 1 hit in 1997 with Running Out of Reasons to Run.
 
 Answers:
   1: >
@@ -105034,7 +105004,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -106309,13 +106279,13 @@ SchemaVersion: 1
 ID: 8aaae1fb-db11-43a2-875d-80c60f88438b
 
 Question: |
-  In the original version of The Secret Garden singer Marni Nixon did her first  off-screen singing voice. She dubbed the singing voice of which famous actress?
+  In the original version of The Secret Garden singer Marni Nixon did her first off-screen singing voice. She dubbed the singing voice of which famous actress?
 
 Answers:
   1: >
     Deborah Kerr
   2: >
-    Margaret OBrien
+    Margaret O'Brien
   3: >
     Susan Hayworth
   4: >
@@ -106330,7 +106300,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -106393,7 +106363,7 @@ SchemaVersion: 1
 ID: 4142b6ac-de4b-42d4-afa8-c6c8950c3db8
 
 Question: |
-  Marni Nixon did all the singing of which character in the film version of  West Side Story?
+  Marni Nixon did all the singing of which character in the film version of West Side Story?
 
 Answers:
   1: >
@@ -106414,7 +106384,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -106533,7 +106503,7 @@ SchemaVersion: 1
 ID: fe9e8016-b14a-4c0e-956c-24878e0cbf91
 
 Question: |
-  The song I Could Have Danced All Night, that was voted  #17 in AFIs list of the top movie songs, was dubbed by Marni Nixon for what actress?
+  The song I Could Have Danced All Night, that was voted #17 in AFIs list of the top movie songs, was dubbed by Marni Nixon for what actress?
 
 Answers:
   1: >
@@ -106554,7 +106524,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -108389,7 +108359,7 @@ SchemaVersion: 1
 ID: 490269a1-318a-46e0-b068-80c29284c249
 
 Question: |
-  John Hammond began playing piano at age 4 but  switched to violin by age 8. He studied violin and viola at this Ivy League college.
+  John Hammond began playing piano at age 4 but switched to violin by age 8. He studied violin and viola at this Ivy League college.
 
 Answers:
   1: >
@@ -108410,24 +108380,24 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: e389f41d-b402-493e-bb91-307244696a59
 
 Question: |
-  In his  high school years, John Hammond often sneaked out of his house at night to listen to music at this famous location.
+  In his high school years, John Hammond often sneaked out of his house at night to listen to music at this famous location.
 
 Answers:
   1: >
-    Chicagos South Side
+    Chicago's South Side
   2: >
-    New Yorks Harlem
+    New York's Harlem
   3: >
-    Philadelphias South Street
+    Philadelphia's South Street
   4: >
-    Clevelands Beale Street
+    Cleveland's Beale Street
 
 Correct: 2
 
@@ -108438,7 +108408,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -108613,7 +108583,7 @@ SchemaVersion: 1
 ID: bd477664-bf93-408e-b2de-eb19ea353bd9
 
 Question: |
-  John Hammond heard a really fine Kansas City -based band and immediately brought the band  to  New York and signed them to his record label. Whose band did he sign?
+  John Hammond heard a really fine Kansas City -based band and immediately brought the band to New York and signed them to his record label. Whose band did he sign?
 
 Answers:
   1: >
@@ -108634,14 +108604,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: f504c989-9754-49bf-b8cc-108ef41e0396
 
 Question: |
-  In 1938 John Hammond organized a series of concerts that promoted Black music. What was the  name of this famous series of concerts?
+  In 1938 John Hammond organized a series of concerts that promoted Black music. What was the name of this famous series of concerts?
 
 Answers:
   1: >
@@ -108662,7 +108632,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -108697,7 +108667,7 @@ SchemaVersion: 1
 ID: 8037ea84-49e8-466f-a8d7-c0950c545fe3
 
 Question: |
-  In the very early 1960s John Hammond signed a Canadian-born baritone singer/poet/author. Who is  this composer of Suzanne?
+  In the very early 1960s John Hammond signed a Canadian-born baritone singer/poet/author. Who is this composer of Suzanne?
 
 Answers:
   1: >
@@ -108718,7 +108688,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -108781,7 +108751,7 @@ SchemaVersion: 1
 ID: c59d6573-a1b3-4f21-8d85-bb15272aaa3c
 
 Question: |
-  One of John Hammonds sons, John Paul Hammond, is a fine guitarist and composer. He wrote the  music to the Western Little Big Man. Who starred in this 1970 movie?
+  One of John Hammond's sons, John Paul Hammond, is a fine guitarist and composer. He wrote the music to the Western Little Big Man. Who starred in this 1970 movie?
 
 Answers:
   1: >
@@ -108802,7 +108772,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -108965,7 +108935,7 @@ SchemaVersion: 1
 ID: 01dabd81-dc89-4bc6-9647-77caa18ff8cb
 
 Question: |
-  During the recording of  the album In Love and Death by The Used, Kate, ex-girlfriend of band member Bert, died of an overdose.
+  During the recording of the album In Love and Death by The Used, Kate, ex-girlfriend of band member Bert, died of an overdose.
 
 Answers:
   1: >
@@ -108982,7 +108952,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -109325,7 +109295,7 @@ SchemaVersion: 1
 ID: 1891651e-2c33-4376-bace-19d8276b2377
 
 Question: |
-  This singer gave us the hit song from 1977 called  Its Ecstasy When You Lay Down Next to Me.
+  This singer gave us the hit song from 1977 called It's Ecstasy When You Lay Down Next to Me.
 
 Answers:
   1: >
@@ -109346,7 +109316,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -109805,7 +109775,7 @@ SchemaVersion: 1
 ID: 9c962301-bb40-49ff-95e9-e2b7324303e0
 
 Question: |
-  What author of fine plays and screenplays stated, If Beethoven had been killed in a plane crash at age 22 it  would have changed  the history of music ... and  of aviation.?
+  What author of fine plays and screenplays stated, If Beethoven had been killed in a plane crash at age 22 it would have changed the history of music ... and of aviation.?
 
 Answers:
   1: >
@@ -109826,14 +109796,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 46c72b25-8c68-4aca-9694-b1a31cde5a06
 
 Question: |
-  This musician said, I don't like country music, but I don't mean to denigrate those who do. And for those people who like  country music, denigrate means put  down.
+  This musician said, I don't like country music, but I don't mean to denigrate those who do. And for those people who like country music, denigrate means put down.
 
 Answers:
   1: >
@@ -109854,7 +109824,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -109945,7 +109915,7 @@ SchemaVersion: 1
 ID: 918f96c3-9774-485a-b240-56b710c4c63a
 
 Question: |
-  This talented jazz musician, who died way too young, said: Music is your own experience, your own thoughts, your wisdom. If you don't live it, it won't come out of  your horn. They teach you there's a boundary line to music. But man, there's no boundary line to art.
+  This talented jazz musician, who died way too young, said: Music is your own experience, your own thoughts, your wisdom. If you don't live it, it won't come out of your horn. They teach you there's a boundary line to music. But man, there's no boundary line to art.
 
 Answers:
   1: >
@@ -109966,14 +109936,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 4bd3e177-662c-4eff-80cd-331d4bc5c021
 
 Question: |
-  What composer stated: Too many pieces of music finish  too long after the end.?
+  What composer stated: Too many pieces of music finish too long after the end.?
 
 Answers:
   1: >
@@ -109994,7 +109964,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -110141,7 +110111,7 @@ SchemaVersion: 1
 ID: 24783a3f-5996-46a3-8f9a-f080879e8bf8
 
 Question: |
-  Select the  Bob Dylan quote.
+  Select the Bob Dylan quote.
 
 Answers:
   1: >
@@ -110162,7 +110132,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -111794,7 +111764,7 @@ SchemaVersion: 1
 ID: 57c2168e-c495-46e3-bccd-01cf4d45cc16
 
 Question: |
-  What performer said, Its much too late  to  do anything about  rock  roll now.?
+  What performer said, It's much too late to do anything about rock & roll now.?
 
 Answers:
   1: >
@@ -111815,7 +111785,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -111850,7 +111820,7 @@ SchemaVersion: 1
 ID: 692f4491-f621-430e-a8bf-fd80c4509d22
 
 Question: |
-  What musician said, There are more bad musicians than bad  music.?
+  What musician said, There are more bad musicians than bad music.?
 
 Answers:
   1: >
@@ -111871,7 +111841,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -112070,7 +112040,7 @@ SchemaVersion: 1
 ID: 89bfa9f5-e44d-4b39-8193-002d00c11e63
 
 Question: |
-  Jesse McCartney guest-starred  as himself in an episode of the The Suite Life of Zack and Cody.
+  Jesse McCartney guest-starred as himself in an episode of the The Suite Life of Zack and Cody.
 
 Answers:
   1: >
@@ -112087,7 +112057,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -112894,7 +112864,7 @@ SchemaVersion: 1
 ID: 39ad3f72-7ba9-409b-97c8-1f48c77c1b22
 
 Question: |
-  This jazz great lived 1919-1956. He is remembered for his virtuosity and creativity yet many called his style unjazzlike.  He was legally blind in both eyes.
+  This jazz great lived 1919-1956. He is remembered for his virtuosity and creativity yet many called his style unjazzlike. He was blind in both eyes.
 
 Answers:
   1: >
@@ -112915,7 +112885,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -115120,7 +115090,7 @@ SchemaVersion: 1
 ID: ebf4ed61-cf35-4c87-ad56-508a0b944ac1
 
 Question: |
-  This group has the same name as a famous figure in history .  They sang the song They Are Coming to Take Me Away, Haa Haa.
+  This group has the same name as a famous figure in history . They sang the song They Are Coming to Take Me Away, Haa Haa.
 
 Answers:
   1: >
@@ -115141,14 +115111,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 7da91eeb-31f7-4def-a11e-71ca5bd28691
 
 Question: |
-  The Rivingtons brought  us which of these crazy songs?
+  The Rivingtons brought us which of these crazy songs?
 
 Answers:
   1: >
@@ -115169,7 +115139,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -115232,7 +115202,7 @@ SchemaVersion: 1
 ID: afa612bc-500b-4c1b-880a-36a7e709fcd6
 
 Question: |
-  David Seville  the Chipmunks sang this bird song in 1958.
+  David Seville & the Chipmunks sang this bird song in 1958.
 
 Answers:
   1: >
@@ -115253,7 +115223,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -116183,7 +116153,7 @@ SchemaVersion: 1
 ID: faba8da0-1931-40bd-8fd2-6486cf08c3ba
 
 Question: |
-  Blur were an important part of the alternative music scene in England in the 90ties.Unlike many alternative bands that remain obscure they also enjoyed considerable commercial success. Girls  Boys was the opening track of which of their albums?
+  Blur were an important part of the alternative music scene in England in the '90s. Unlike many alternative bands that remain obscure they also enjoyed considerable commercial success. Girls & Boys was the opening track of which of their albums?
 
 Answers:
   1: >
@@ -116204,7 +116174,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -116627,7 +116597,7 @@ SchemaVersion: 1
 ID: fad29759-92a6-4ac1-b777-084fbe2257e6
 
 Question: |
-  In the key of C Major, the RELATIVE MINOR is __  Minor.
+  In the key of C Major, the *relative minor* is _ _ _ Minor.
 
 Answers:
   1: >
@@ -116648,7 +116618,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -118123,7 +118093,9 @@ SchemaVersion: 1
 ID: ec8179e7-2e31-4201-97da-1c30fb3107e7
 
 Question: |
-  There's only two types of people in the world; the ones that entertain and the ones that observe. Well baby I'm a  put on a show kinda girl. Don't like the backseat gotta be first. I'm like the ring-leader; I call the shots. I'm like a firecracker; I make it hot. What song are these lyrics from?
+  What song are these lyrics from?
+  
+  > There's only two types of people in the world; the ones that entertain and the ones that observe. Well baby I'm a put on a show kinda girl. Don't like the backseat gotta be first. I'm like the ring-leader; I call the shots. I'm like a firecracker; I make it hot.
 
 Answers:
   1: >
@@ -118144,7 +118116,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -119003,7 +118975,7 @@ SchemaVersion: 1
 ID: c72f8927-6325-43fc-82b4-99af604821dd
 
 Question: |
-  What album by Tito Puente was declared by The New York Times one of the 25 most influential albums of the  twentieth century?
+  What album by Tito Puente was declared by The New York Times one of the 25 most influential albums of the twentieth century?
 
 Answers:
   1: >
@@ -119024,7 +118996,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -119507,7 +119479,7 @@ SchemaVersion: 1
 ID: 4f334e10-fc09-4ced-810d-d46d5cf67de1
 
 Question: |
-  This great jazz trombonist and vibraphonist was playing with prominent groups by the mid-1930s, when he was just hitting his twenties. From 1947-1951 he played with Duke Ellington and his wah-wah trombone work was featured in The  Liberian Suite. He is famous for writing Sultry Serenade, now a jazz standard.
+  This great jazz trombonist and vibraphonist was playing with prominent groups by the mid-1930s, when he was just hitting his twenties. From 1947-1951 he played with Duke Ellington and his wah-wah trombone work was featured in The Liberian Suite. He is famous for writing Sultry Serenade, now a jazz standard.
 
 Answers:
   1: >
@@ -119528,7 +119500,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -119563,7 +119535,7 @@ SchemaVersion: 1
 ID: d87e5621-4afd-4517-a131-0a18a96fce4d
 
 Question: |
-  This Indiana-born virtuoso, widely regarded as the most important trombonist of all time, is most famous for his compositions Wee Dot, Lament,  and Enigma. His career spanned 1942-1996.
+  This Indiana-born virtuoso, widely regarded as the most important trombonist of all time, is most famous for his compositions Wee Dot, Lament, and Enigma. His career spanned 1942-1996.
 
 Answers:
   1: >
@@ -119584,7 +119556,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -119647,7 +119619,7 @@ SchemaVersion: 1
 ID: cb9568e4-8596-4929-ba5d-41adf34052db
 
 Question: |
-  This Detroit-born musician started out as a guitarist and switched to the trombone at 14. After WWII he played with many of the top bands and musicians. He was closely associated  with the group SuperSax. In 1978 he committed suicide in Los Angeles. The International Trombone Association has an award named for him.
+  This Detroit-born musician started out as a guitarist and switched to the trombone at 14. After WWII he played with many of the top bands and musicians. He was closely associated with the group SuperSax. In 1978 he committed suicide in Los Angeles. The International Trombone Association has an award named for him.
 
 Answers:
   1: >
@@ -119668,14 +119640,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: c1d80254-578f-44b7-b1c2-3119b1be6537
 
 Question: |
-  This jazz great is a second generation  trombonist. His career really took off in the 1960s. Most people know him for his work in the Merv Griffin Show orchestra and with the group Ten Wheel Drive. Jazz aficionados know him for his rendition of Sam Nesticos arrangement of  A Time To Love.
+  This jazz great is a second generation trombonist. His career really took off in the 1960s. Most people know him for his work in the Merv Griffin Show orchestra and with the group Ten Wheel Drive. Jazz aficionados know him for his rendition of Sam Nestico's arrangement of A Time To Love.
 
 Answers:
   1: >
@@ -119696,7 +119668,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -120739,7 +120711,7 @@ SchemaVersion: 1
 ID: dbb4e564-de50-4104-baf2-a5e571c49278
 
 Question: |
-  What was the name of the first album recorded by  My Chemical Romance?
+  What was the name of the first album recorded by My Chemical Romance?
 
 Answers:
   1: >
@@ -120760,7 +120732,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -122161,7 +122133,7 @@ SchemaVersion: 1
 ID: a8354d1b-0f95-48bd-8fe4-0e82806d8ca1
 
 Question: |
-  Who wrote the march Hail to the Chief  which we often hear when the the President of the United States makes an appearance?
+  Who wrote the march Hail to the Chief which we often hear when the the President of the United States makes an appearance?
 
 Answers:
   1: >
@@ -122182,7 +122154,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -122778,7 +122750,9 @@ SchemaVersion: 1
 ID: 9fb6b776-0c49-40b9-86ad-297e4d524460
 
 Question: |
-  The following lyrics are from the song Used Heart for Sale: Cindy picked up where Peggy left off,  whoa how she make it sine..soon after then, some mutual friend robbed miss Cindy blind.
+  The following lyrics are from the song Used Heart for Sale:
+  
+  > Cindy picked up where Peggy left off, whoa how she make it shine... soon after then, some mutual friend robbed miss Cindy blind.
 
 Answers:
   1: >
@@ -122795,7 +122769,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -123549,7 +123523,7 @@ SchemaVersion: 1
 ID: 558b39eb-d696-4d91-9c0e-11766da2bcbd
 
 Question: |
-  His father Earl played banjo with Lester Flatt and he sang You Can Lock Me Up In Jail  Throw Away the Key, But You Can't Keep My Face From Breaking Out. He made his first recording at the age of 13. What is his name?
+  His father Earl played banjo with Lester Flatt and he sang You Can Lock Me Up In Jail & Throw Away the Key, But You Can't Keep My Face From Breaking Out. He made his first recording at the age of 13. What is his name?
 
 Answers:
   1: >
@@ -123570,7 +123544,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -125113,7 +125087,7 @@ SchemaVersion: 1
 ID: 33b3252a-7a50-4138-954e-a9d75e775d9f
 
 Question: |
-  Who said You don't need  brains  to like music. ?
+  Who said "You don't need brains to like music"?
 
 Answers:
   1: >
@@ -125134,7 +125108,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -125253,11 +125227,11 @@ SchemaVersion: 1
 ID: 1ea4cc04-fb42-49df-9c61-184b9205f465
 
 Question: |
-  Who said Silence is  more musical than any song?
+  Who said Silence is more musical than any song?
 
 Answers:
   1: >
-    Elizabeth  B. Browning
+    Elizabeth B. Browning
   2: >
     Emily Dickinson
   3: >
@@ -125274,14 +125248,16 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: dc6c278f-6da1-4d45-98ca-c993d2aa7631
 
 Question: |
-  It seems like musicians want to sell a few records and put out a perfume line, and I think its so sad that there are so many musicians, who don't want to change  the world... Music has  been so much more. Which of these performers said this?
+  Which of these performers said this?
+  
+  > It seems like musicians want to sell a few records and put out a perfume line, and I think its so sad that there are so many musicians, who don't want to change the world... Music has been so much more.
 
 Answers:
   1: >
@@ -125302,7 +125278,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -125393,7 +125369,7 @@ SchemaVersion: 1
 ID: 250ab739-dea1-4123-8992-68ae6297433b
 
 Question: |
-  I am not handsome but when  women hear me play they come  crawling. Who said this?
+  I am not handsome but when women hear me play they come crawling. Who said this?
 
 Answers:
   1: >
@@ -125414,7 +125390,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -125449,7 +125425,7 @@ SchemaVersion: 1
 ID: 590681ac-9fe3-4b4b-ac9d-5d194e0e7719
 
 Question: |
-  The following quote belongs to this famous musician: Whenever society gets  too stifling and the rules get too complex, there's some sort of musical explosion.
+  The following quote belongs to this famous musician: Whenever society gets too stifling and the rules get too complex, there's some sort of musical explosion.
 
 Answers:
   1: >
@@ -125470,7 +125446,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -125589,7 +125565,7 @@ SchemaVersion: 1
 ID: 018a21df-a8c1-4553-a774-5e80c7e72aec
 
 Question: |
-  Which of these artists does the following quote belong to: Jazz came to America three hundred  years ago in chains.?
+  Which of these artists does the following quote belong to: Jazz came to America three hundred years ago in chains?
 
 Answers:
   1: >
@@ -125610,14 +125586,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 055d15c6-a1c4-4aee-af8a-0c10f58115c3
 
 Question: |
-  The memory of things  gone is important to a  jazz musician. Things like old  folks singing in the moonlight in the backyard on a hot   night or  something said  long ago. This quote belongs to which of these performers?
+  The memory of things gone is important to a jazz musician. Things like old folks singing in the moonlight in the backyard on a hot night or something said long ago. This quote belongs to which of these performers?
 
 Answers:
   1: >
@@ -125638,14 +125614,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: ecaae9fc-3b38-4b3d-81aa-5821bec495f7
 
 Question: |
-  Which legendary musician said the following: I always wanted the  sound of Muddy Waters early records - only louder.?
+  Which legendary musician said the following: I always wanted the sound of Muddy Waters' early records - only louder?
 
 Answers:
   1: >
@@ -125666,7 +125642,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -126137,7 +126113,7 @@ SchemaVersion: 1
 ID: 552d2858-dcf4-4018-bbe7-220a832189af
 
 Question: |
-  What number was Mandy Moore ranked in Stuff magazines 102 Sexiest  Women in the World?
+  What number was Mandy Moore ranked in Stuff magazine's 102 Sexiest Women in the World?
 
 Answers:
   1: >
@@ -126158,7 +126134,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -127057,7 +127033,7 @@ SchemaVersion: 1
 ID: 1749e772-3741-4005-a4c5-e04ce23117d8
 
 Question: |
-  He sang bass for this family. His mom and dad sang, too, as did his two sisters and his brother Ben.  His first name was Jackson, but everyone knew him by his middle name, Brock. What was the name of the family?
+  He sang bass for this family. His mom and dad sang, too, as did his two sisters and his brother Ben. His first name was Jackson, but everyone knew him by his middle name, Brock. What was the name of the family?
 
 Answers:
   1: >
@@ -127078,7 +127054,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -127697,7 +127673,7 @@ SchemaVersion: 1
 ID: 1395de25-03e1-4ed9-8585-447927a8b7ee
 
 Question: |
-  You just pick a chord, go twang, and  you've got music. Which of these performers said this?
+  You just pick a chord, go twang, and you've got music. Which of these performers said this?
 
 Answers:
   1: >
@@ -127718,14 +127694,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: da127175-9ea1-4ec1-a6e7-35da82cf638e
 
 Question: |
-  The following quote belongs to this man: Music hath charms  to soothe the savage breast.
+  The following quote belongs to this man: Music hath charms to soothe the savage breast.
 
 Answers:
   1: >
@@ -127746,7 +127722,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---

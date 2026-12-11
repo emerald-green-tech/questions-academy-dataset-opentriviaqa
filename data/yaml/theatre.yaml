@@ -618,6 +618,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 2fbf5371-adde-4d4c-94c6-86bdc006e170
+
+Question: |
+  The show stopper in Cabaret is the song Cabaret in which Sally advises Life is a Cabaret, old chum. Come to the Cabaret . But Sally is following the advise of someone else. Who told Sally, What good is sitting alone in your room? Come hear the music play.?
+
+Answers:
+  1: >
+    Elsie
+  2: >
+    Marie
+  3: >
+    Liza
+  4: >
+    Lise
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: f5d215c4-f5f2-4906-be41-69db3a8c5afb
 
 Question: |
