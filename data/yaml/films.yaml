@@ -132809,6 +132809,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 3c3e12dd-4e08-436d-baff-0d241f5ca277
+
+Question: |
+  In the film Cannibal! The Musical, the miners run into Cyclops and tell him that they are from Nashville. How does Cyclops know that they are lying?
+
+Answers:
+  1: >
+    They didn't know how to country line dance.
+  2: >
+    None of them know how to start up a John Deere tractor.
+  3: >
+    They can't finish the lyrics to Dixie.
+  4: >
+    They can't ride and rope broncos.
+
+Correct: 3
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 27e0827d-f97f-472c-96b0-bf1ef942ba6e
 
 Question: |
@@ -132825,6 +132853,34 @@ Answers:
     The Chase
 
 Correct: 4
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: edbb4726-c199-47a7-8e0e-900b2d217971
+
+Question: |
+  Why does Ollie climb a ladder to the roof of the house in the movie Hog Wild?
+
+Answers:
+  1: >
+    to replace the tiles
+  2: >
+    to put up an aerial
+  3: >
+    to clean the guttering
+  4: >
+    to fix the chimney
+
+Correct: 2
 
 Explanation: |
   None
@@ -155134,6 +155190,34 @@ Answers:
     James Krasinski
 
 Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
+ID: 0aa4f749-1950-4eaf-918e-c60bf30a094a
+
+Question: |
+  This independent horror film tells the story of 3 student filmmakers who get lost in the woods and are tormented by a legend witch.
+
+Answers:
+  1: >
+    The Amityville Curse
+  2: >
+    Bad Moon
+  3: >
+    Army of Darkness
+  4: >
+    The Blair Witch Project
+
+Correct: 4
 
 Explanation: |
   None

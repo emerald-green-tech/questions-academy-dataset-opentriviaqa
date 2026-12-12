@@ -5526,6 +5526,34 @@ Notes: >
 
 SchemaVersion: 1
 ---
+ID: 50928057-aabf-4852-b54e-bda0ff0aad9a
+
+Question: |
+  The following quote belongs to this man: When music and courtesy are better understood and appreciated , there will be no war.
+
+Answers:
+  1: >
+    Confucius
+  2: >
+    Frank Zappa
+  3: >
+    Plato
+  4: >
+    Shakespeare
+
+Correct: 1
+
+Explanation: |
+  None
+
+Active:
+  True
+
+Notes: >
+  None
+
+SchemaVersion: 1
+---
 ID: 3ad25937-3ccf-4280-a299-a8f5f2549a8a
 
 Question: |

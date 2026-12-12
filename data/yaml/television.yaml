@@ -7306,7 +7306,7 @@ SchemaVersion: 1
 ID: 4f4a74e7-2ed2-42c1-9246-2d6e63e83a4d
 
 Question: |
-  This TV character and her spouse Tim The Tool Man were the parents of  Brad, Randy and Mark.
+  This TV character and her spouse Tim The Tool Man were the parents of Brad, Randy and Mark.
 
 Answers:
   1: >
@@ -7327,7 +7327,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -7418,7 +7418,7 @@ SchemaVersion: 1
 ID: 7ef2d6c2-1fd6-48e4-9a15-20d75aa2f46c
 
 Question: |
-  This TV character, who is a trained biochemist, and her husband John are the parents of  Judy, Penny and Will.
+  This TV character, who is a trained biochemist, and her husband John are the parents of Judy, Penny and Will.
 
 Answers:
   1: >
@@ -7439,7 +7439,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -7778,7 +7778,7 @@ SchemaVersion: 1
 ID: ee4ebb70-5dce-4ba0-a7cc-83a1764c33bc
 
 Question: |
-  What was the name of the oldest Cunningham brother on the show  Happy Days?
+  What was the name of the oldest Cunningham brother on the show Happy Days?
 
 Answers:
   1: >
@@ -7799,7 +7799,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -7858,7 +7858,7 @@ SchemaVersion: 1
 ID: 84e1bf7b-43d9-4ed9-892a-5c64de04b558
 
 Question: |
-  Who played the role of  Police Officer Jon Baker on the hit show CHiPs, which hit the airwaves in 1977?
+  Who played the role of Police Officer Jon Baker on the hit show CHiPs, which hit the airwaves in 1977?
 
 Answers:
   1: >
@@ -7879,7 +7879,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -7914,7 +7914,7 @@ SchemaVersion: 1
 ID: 994e0776-bfc2-455b-927f-e7f5f1dd415a
 
 Question: |
-  Which Emmy-winning actor portrayed detective Dan Tanna on the 70s show  Vegas?
+  Which Emmy-winning actor portrayed detective Dan Tanna on the 70s show Vegas?
 
 Answers:
   1: >
@@ -7935,7 +7935,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -8102,7 +8102,7 @@ SchemaVersion: 1
 ID: 346eb357-42e9-4a73-9589-b87890fe7a29
 
 Question: |
-  Who played the role of  Lori Beth Allen on the sitcom Happy Days, that debuted on ABC in 1974?
+  Who played the role of Lori Beth Allen on the sitcom Happy Days, that debuted on ABC in 1974?
 
 Answers:
   1: >
@@ -8123,20 +8123,20 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 41748b3e-d9ad-47fb-a4b2-f82d40f14875
 
 Question: |
-  In episode #48 of the sitcom The Brady Bunch, entitled  Alices September Song, Alice gets a visit from an old boyfriend whose name is what?
+  In episode #48 of the sitcom The Brady Bunch, entitled Alice's September Song, Alice gets a visit from an old boyfriend whose name is what?
 
 Answers:
   1: >
     Mark Millard
   2: >
-    Sam  Dabutcher
+    Sam Dabutcher
   3: >
     Mike Gregory
   4: >
@@ -8151,7 +8151,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -8270,7 +8270,7 @@ SchemaVersion: 1
 ID: 68d5a23c-13b8-4c2f-b381-5ceaa69f96c5
 
 Question: |
-  This character, played by Robbie Rist is Carols nephew, who appeared in the final season of  The Brady Bunch.
+  This character, played by Robbie Rist is Carol's nephew, who appeared in the final season of The Brady Bunch.
 
 Answers:
   1: >
@@ -8291,14 +8291,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: ed5df131-c90e-494d-a82c-015cc1b3b9f5
 
 Question: |
-  In 54-40 and Fight, an episode of The Brady Bunch,  the kids collect trading stamps and decide who will keep control over all stamps, using what type of contest?
+  In 54-40 and Fight, an episode of The Brady Bunch, the kids collect trading stamps and decide who will keep control over all stamps, using what type of contest?
 
 Answers:
   1: >
@@ -8319,7 +8319,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -8410,7 +8410,7 @@ SchemaVersion: 1
 ID: c7a68ca7-e7d8-421c-b39d-4075a30e2eab
 
 Question: |
-  What year did the long-running television show Cheers  first hit the airwaves?
+  What year did the long-running television show Cheers first hit the airwaves?
 
 Answers:
   1: >
@@ -8431,7 +8431,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -8546,7 +8546,7 @@ SchemaVersion: 1
 ID: 764e0cd9-a791-4638-a09d-d095b47a63dd
 
 Question: |
-  What was the name of  Woody Boyds girlfriend on the show Cheers?
+  What was the name of Woody Boyd's girlfriend on the show Cheers?
 
 Answers:
   1: >
@@ -8567,7 +8567,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -8850,7 +8850,7 @@ SchemaVersion: 1
 ID: 5e7a3d7a-004c-405c-b412-b1870432f575
 
 Question: |
-  In season four of  All in the family, Betty Garrett and Vincent Gardenia played the Bunkers new next-door neighbors, whose last name was what?
+  In season four of All in the family, Betty Garrett and Vincent Gardenia played the Bunkers new next-door neighbors, whose last name was what?
 
 Answers:
   1: >
@@ -8871,7 +8871,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -8962,17 +8962,17 @@ SchemaVersion: 1
 ID: 1f11c4f2-b2c1-4ef8-aee2-a0aea3b135e5
 
 Question: |
-  Amy has one brother, but he has been called two different names.  He is mentioned and seen once in an early season. In later seasons he appears with a different name.  What are the two names he has been referred to as?
+  In Everybody Loves Raymond, Amy has one brother, but he has been called two different names. He is mentioned and seen once in an early season. In later seasons he appears with a different name. What are the two names he has been referred to as?
 
 Answers:
   1: >
-    A. Peter  Rusty
+    A. Peter & Rusty
   2: >
-    C. Rusty  Russell
+    C. Rusty & Russell
   3: >
-    B. Peter  Russell
+    B. Peter & Russell
   4: >
-    D. Russell  Ryan
+    D. Russell & Ryan
 
 Correct: 3
 
@@ -8983,20 +8983,20 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 3f4861e8-3307-4146-b55e-e2e9ed8ccb38
 
 Question: |
-  After Deborahs parents divorce, they visit for Thanksgiving.  What does Ray witness that creeps him out?
+  In Everybody Loves Raymond, after Deborah's parents divorce, they visit for Thanksgiving. What does Ray witness that creeps him out?
 
 Answers:
   1: >
     Warren watching an adult movie.
   2: >
-    Warren  Lois in bed together.
+    Warren & Lois in bed together.
   3: >
     Lois kissing Robert.
   4: >
@@ -9011,7 +9011,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -11806,7 +11806,7 @@ SchemaVersion: 1
 ID: 4973395f-df3d-4c67-affe-929746453ed1
 
 Question: |
-  Jerry Seinfeld had a mountain bike made by a popular manufacturer hanging up in his hallway for most of the series. At some point  the original bike was swapped out for a new one, made by this manufacturer.
+  Jerry Seinfeld had a mountain bike made by a popular manufacturer hanging up in his hallway for most of the series. At some point the original bike was swapped out for a new one, made by this manufacturer.
 
 Answers:
   1: >
@@ -11827,7 +11827,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -11890,7 +11890,7 @@ SchemaVersion: 1
 ID: 142af339-965c-4a75-8341-23f9f1bcec87
 
 Question: |
-  In the Seinfeld episode where Kramer is mistaken as mentally challenged, he is invited to sit at the head table at a charity benefit.  What led to this error being maintained at the benefit?
+  In the Seinfeld episode where Kramer is mistaken as mentally challenged, he is invited to sit at the head table at a charity benefit. What led to this error being maintained at the benefit?
 
 Answers:
   1: >
@@ -11911,7 +11911,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -13099,7 +13099,7 @@ SchemaVersion: 1
 ID: 731fd03c-a3f5-4684-8f37-1b4581b424ff
 
 Question: |
-  Elizabeth Montgomery, who played Samantha Stephens on the sitcom Bewitched, was married in real life to the producer/director of  Bewitched, William Asher.
+  Elizabeth Montgomery, who played Samantha Stephens on the sitcom Bewitched, was married in real life to the producer/director of Bewitched, William Asher.
 
 Answers:
   1: >
@@ -13116,7 +13116,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -15095,7 +15095,7 @@ SchemaVersion: 1
 ID: 1067af32-ec36-4882-8f00-84e6937fb21b
 
 Question: |
-  When Monica and Chandler of TV sitcom, Friends, went to the hospital to watch the birth of their child from a surrogate mother, which if these were they  not expecting?
+  When Monica and Chandler of TV sitcom Friends, went to the hospital to watch the birth of their child from a surrogate mother, which if these were they not expecting?
 
 Answers:
   1: >
@@ -15116,7 +15116,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -15287,7 +15287,7 @@ SchemaVersion: 1
 ID: 57a81716-d7c7-40b2-b688-52da2e25a167
 
 Question: |
-  Charlie Sheen starred in a TV series together with Jon Cryer, where Charlies character was a selfish jingle writer.  Name the character.
+  Charlie Sheen starred in a TV series together with Jon Cryer, where Charlie's character was a selfish jingle writer. Name the character.
 
 Answers:
   1: >
@@ -15308,7 +15308,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -16223,7 +16223,7 @@ SchemaVersion: 1
 ID: 59e4ebde-7f36-4048-a836-7719b5f739ca
 
 Question: |
-  What was the theme song of  Family Ties, sung by Johnny Mathis and Deniece Williams?
+  What was the theme song of Family Ties, sung by Johnny Mathis and Deniece Williams?
 
 Answers:
   1: >
@@ -16244,7 +16244,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -16935,7 +16935,7 @@ SchemaVersion: 1
 ID: 1791d0ab-d0db-4538-ad98-72937b4ec6ea
 
 Question: |
-  Actor Michael J. Fox  is the common bond between Family Affair and Spin City.
+  Actor Michael J. Fox is the common bond between Family Affair and Spin City.
 
 Answers:
   1: >
@@ -16952,7 +16952,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -117266,34 +117266,6 @@ Answers:
     Queen Victoria
 
 Correct: 1
-
-Explanation: |
-  None
-
-Active:
-  True
-
-Notes: >
-  OpenTriviaQA Category was: television. Pending category review.
-
-SchemaVersion: 1
----
-ID: edbb4726-c199-47a7-8e0e-900b2d217971
-
-Question: |
-  Why does Ollie climb a ladder to the roof of the house in the movie Hog Wild?
-
-Answers:
-  1: >
-    to replace the tiles
-  2: >
-    to put up an aerial
-  3: >
-    to clean the guttering
-  4: >
-    to fix the chimney
-
-Correct: 2
 
 Explanation: |
   None

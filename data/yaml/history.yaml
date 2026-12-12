@@ -29592,34 +29592,6 @@ Notes: >
 
 SchemaVersion: 1
 ---
-ID: 0aa4f749-1950-4eaf-918e-c60bf30a094a
-
-Question: |
-  This independent horror film tells the story of 3 student filmmakers who get lost in the woods and are tormented by a legend witch.
-
-Answers:
-  1: >
-    The Amityville Curse
-  2: >
-    Bad Moon
-  3: >
-    Army of Darkness
-  4: >
-    The Blair Witch Project
-
-Correct: 4
-
-Explanation: |
-  None
-
-Active:
-  True
-
-Notes: >
-  OpenTriviaQA Category was: history. Pending category review.
-
-SchemaVersion: 1
----
 ID: 353af2ba-e0d6-446b-864d-dd709211bc40
 
 Question: |

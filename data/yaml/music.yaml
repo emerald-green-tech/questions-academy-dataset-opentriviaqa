@@ -127782,34 +127782,6 @@ Notes: >
 
 SchemaVersion: 1
 ---
-ID: 50928057-aabf-4852-b54e-bda0ff0aad9a
-
-Question: |
-  The following quote belongs to this man: When music and  courtesy are better understood and appreciated , there will be no war.
-
-Answers:
-  1: >
-    Confucius
-  2: >
-    Frank Zappa
-  3: >
-    Plato
-  4: >
-    Shakespeare
-
-Correct: 1
-
-Explanation: |
-  None
-
-Active:
-  True
-
-Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
-
-SchemaVersion: 1
----
 ID: 3825a785-36fc-4fb3-8c69-0420cfdcb0c2
 
 Question: |
@@ -127897,7 +127869,7 @@ SchemaVersion: 1
 ID: 5ca710d0-e194-462f-84de-a1d633379ad9
 
 Question: |
-  I've always wanted the sound of Muddy Waters early recordings  - only louder. Who said this?
+  I've always wanted the sound of Muddy Waters early recordings - only louder. Who said this?
 
 Answers:
   1: >
@@ -127918,7 +127890,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -128037,7 +128009,7 @@ SchemaVersion: 1
 ID: a8daf616-f6f5-47fe-b47e-d6edc2ce2c31
 
 Question: |
-  Jazz will endure just as long as people hear it through their feet  instead of through their brains. Which of these men does this quote belong to?
+  Jazz will endure just as long as people hear it through their feet instead of through their brains. Which of these men does this quote belong to?
 
 Answers:
   1: >
@@ -128058,7 +128030,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -129584,34 +129556,6 @@ Notes: >
 
 SchemaVersion: 1
 ---
-ID: 3c3e12dd-4e08-436d-baff-0d241f5ca277
-
-Question: |
-  In the film Cannibal! The Musical, the miners run into Cyclops and tell him that they are from Nashville.  How does Cyclops know that they are lying?
-
-Answers:
-  1: >
-    They didn't know how to country line dance.
-  2: >
-    None of them know how to start up a John Deere tractor.
-  3: >
-    They can't finish the lyrics to Dixie.
-  4: >
-    They can't ride and rope broncos.
-
-Correct: 3
-
-Explanation: |
-  None
-
-Active:
-  True
-
-Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
-
-SchemaVersion: 1
----
 ID: 04186467-08d8-4db7-abee-bce8e2265c14
 
 Question: |
@@ -130963,7 +130907,7 @@ SchemaVersion: 1
 ID: 5f1c3561-b7fd-4e97-a984-64e339fc75db
 
 Question: |
-  In the The Light in the Piazza song Say It Somehow, Clara proposes to Fabrizio and he says  ...It is mine to ask and then he proposes to her.
+  In the The Light in the Piazza song Say It Somehow, Clara proposes to Fabrizio and he says ...It is mine to ask and then he proposes to her.
 
 Answers:
   1: >
@@ -130980,7 +130924,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -133355,7 +133299,9 @@ SchemaVersion: 1
 ID: 535fe2cf-1cea-4059-915e-dce51478cffa
 
 Question: |
-  Finish this line from Beyonce and Jay-Z’s song ‘03 Bonnie  Clyde’: ‘I’d be there for you, if somebody hurt you, even if that somebody was …’.
+  Finish this line from Beyonce and Jay-Z’s song ‘03 Bonnie & Clyde:
+  
+  > I'd be there for you, if somebody hurt you, even if that somebody was ...
 
 Answers:
   1: >
@@ -133376,7 +133322,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -134677,7 +134623,7 @@ SchemaVersion: 1
 ID: 9b807b7f-afe6-4e1c-a52a-99fb3f0ebdac
 
 Question: |
-  Sergei Rachmaninoff (1873-1943) was a Russian composer who toured the world giving concerts.  Which one of the following composers did Rachmaninoff know personally?
+  Sergei Rachmaninoff (1873-1943) was a Russian composer who toured the world giving concerts. Which one of the following composers did Rachmaninoff know personally?
 
 Answers:
   1: >
@@ -134698,7 +134644,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -134733,7 +134679,7 @@ SchemaVersion: 1
 ID: c95b79a3-370b-4d08-8fef-8fbcf16e00ea
 
 Question: |
-  This composer ran away from home at the age of 12, giving piano concerts to support himself.  Later in life he composed a masterwork for the piano which was highly regarded, but which many performers considered too difficult to play.
+  This composer ran away from home at the age of 12, giving piano concerts to support himself. Later in life he composed a masterwork for the piano which was highly regarded, but which many performers considered too difficult to play.
 
 Answers:
   1: >
@@ -134754,7 +134700,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -136465,7 +136411,11 @@ SchemaVersion: 1
 ID: f6fccd5c-9011-4284-ba35-aa8479e9bc82
 
 Question: |
-  Complete these lines from Allan Shermans song Harvey and Sheila: Harveys a CPA, He works for IBM, He went to ________  and got his ____________.  Fill in the blanks with the school and what he received from that school.
+  Complete these lines from Allan Sherman's song Harvey and Sheila:
+  
+  > Harvey's a CPA, He works for IBM, He went to _ _ _ _ _ and got his _ _ _ _ _ .
+  
+  Fill in the blanks with the school and what he received from that school.
 
 Answers:
   1: >
@@ -136486,7 +136436,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -136577,7 +136527,9 @@ SchemaVersion: 1
 ID: 3964ce2e-ae63-454d-93e1-2353c3010f77
 
 Question: |
-  Complete the lines from the song Harvey and Sheila: Sheila shopped at  _______. Harvey bought a used  ______.
+  Complete the lines from the song Harvey and Sheila:
+  
+  > Sheila shopped at _ _ _ _ _ . Harvey bought a used _ _ _ _ _ .
 
 Answers:
   1: >
@@ -136598,7 +136550,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -137305,7 +137257,7 @@ SchemaVersion: 1
 ID: af6b9233-3749-4ec5-8e75-ff4f618aa56c
 
 Question: |
-  The rule requiring countries to sing in their own national language in the Eurovision Song Contest was  abolished in 1973, but after several years the restriction was reimposed. When was this restriction lifted for the second time?
+  The rule requiring countries to sing in their own national language in the Eurovision Song Contest was abolished in 1973, but after several years the restriction was reimposed. When was this restriction lifted for the second time?
 
 Answers:
   1: >
@@ -137326,7 +137278,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -138579,7 +138531,7 @@ SchemaVersion: 1
 ID: d80db6fd-85d2-4cf4-b73e-568bbb1911d2
 
 Question: |
-  Which set of  lyrics aren't in a Collin Raye song?
+  Which set of lyrics aren't in a Collin Raye song?
 
 Answers:
   1: >
@@ -138598,7 +138550,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -140105,7 +140057,7 @@ SchemaVersion: 1
 ID: f330df39-2d66-4400-9d40-4917ca3337c0
 
 Question: |
-  Its the summer of 1976, and you're listening to one of your favorite songs on the radio. One of the lines in the song is, we got the munchies, so I made some spaghetti.  What song are you listening to?
+  It's the summer of 1976, and you're listening to one of your favorite songs on the radio. One of the lines in the song is, we got the munchies, so I made some spaghetti. What song are you listening to?
 
 Answers:
   1: >
@@ -140126,14 +140078,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 53f0fbb9-0cc2-4456-8141-cb2740d2057b
 
 Question: |
-  In their smash hit, Hotel California, The Eagles make reference to steely knives (They stab them with their steely knives, but they stll can't kill the beast!).  What musical group might they be referring to?
+  In their smash hit, Hotel California, The Eagles make reference to steely knives (They stab them with their steely knives, but they still can't kill the beast!). What musical group might they be referring to?
 
 Answers:
   1: >
@@ -140154,7 +140106,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -140329,7 +140281,9 @@ SchemaVersion: 1
 ID: b6a78505-0fc7-4776-b892-3ab67b91b27d
 
 Question: |
-  This one reaches a bit further back, but it should prove easy to you, fans of beach music!  In their hit song, Beach Baby, The First Class sing: We couldn't wait for graduation day, we took the car and drove to _______
+  In their hit song Beach Baby, The First Class sing:
+  
+  > We couldn't wait for graduation day, we took the car and drove to _ _ _ _ _
 
 Answers:
   1: >
@@ -140350,7 +140304,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -140385,7 +140339,7 @@ SchemaVersion: 1
 ID: c4227aa6-baf8-4a49-808f-0de1a111da2d
 
 Question: |
-  Ian Anderson  was frontman of which world-famous rock band?
+  Ian Anderson was frontman of which world-famous rock band?
 
 Answers:
   1: >
@@ -140406,7 +140360,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -140665,7 +140619,7 @@ SchemaVersion: 1
 ID: 8b29acbb-f8da-4eb4-8437-36ad6708e9f5
 
 Question: |
-  Well, after about 3 or 4 episodes of Kotter, you and your friends decide to check out what else is going on in the house. You head downstairs to the rec room, (isn't that what we called them in the 70s?)  Folks are cutting rugs into the Shag carpeting, doing a dance step that was all the rage in the Mid 70s!  What dance is everyone most likely doing?
+  This style of dance was all the rage in the mid-70s.
 
 Answers:
   1: >
@@ -140686,14 +140640,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: c68a22bc-31c7-4080-8744-645aee4bc7f5
 
 Question: |
-  Your cellphone starts ringing (well, actually playing your favorite 70s tune).  Its one of your friends next door at the 80s house. They want you to come over right away!  When you get there,  they're in a quandary. See, they have to name that tune from one-hit-wonder artist, Staci Q. It was popular around 1986. Which one was it?
+  Name the tune from one-hit-wonder artist Staci Q. It was popular around 1986.
 
 Answers:
   1: >
@@ -140714,14 +140668,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 7fc1b345-900e-4b9e-83b8-4b6a7a7fff6f
 
 Question: |
-  An argument ensues amidst the Fondue, about when the Old School rap group Sugar Hill Gang released their hit Rappers Delight. You seem to vaguely recall that it was released sometime in the 70s, but your friend is insistent on the fact that it was released in the early 80s!  After some debate, you both agree that it was probably released in the early 80s,since that's when it was receiving a lot of airplay. Is this True or False?
+  The old school rap group Sugar Hill Gang released their hit Rappers Delight in the early '80s.
 
 Answers:
   1: >
@@ -140738,14 +140692,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 718c97e0-d79a-469d-94dd-24c46b65fa40
 
 Question: |
-  You see the crowds really thinning at Place du la 70s, so you thank your hosts and head on back over to the House of 80s for one last look!  When you trek back in, you see things are winding down here as well. But wait, someones stuck yet another tape in the VCR (it IS an 80s party, after all! Only, not Beta!) Holy smokes! Its a 90s tape of P.T. Andersons 70s Era film Boogie Nights!  You and your friends are too tired to stay and watch this masterpiece, but on the drive home, you seem to recall that it did have a couple of 80s groups and their songs on it!  What were two of the more memorable Artists/ Tunes in this film?
+  Which of these memorable artists and their tunes where in P.T. Anderson's '70s era film Boogie Nights?
 
 Answers:
   1: >
@@ -140766,7 +140720,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -141287,7 +141241,7 @@ SchemaVersion: 1
 ID: a0750d35-df58-4d33-9f78-334f444da507
 
 Question: |
-  Kurt Cobain, guitarist and singer of Nirvana, left a suicide note that ended with a quoted lyric from a song he did not write.  What song did he quote?
+  Kurt Cobain, guitarist and singer of Nirvana, left a suicide note that ended with a quoted lyric from a song he did not write. What song did he quote?
 
 Answers:
   1: >
@@ -141308,7 +141262,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -142659,7 +142613,7 @@ SchemaVersion: 1
 ID: 827b6e85-40a7-476a-a8e0-adae9a147537
 
 Question: |
-  What  would you find at the end of Lonely Street where the bellmans always dressed in black?
+  What would you find at the end of Lonely Street where the bellman's always dressed in black?
 
 Answers:
   1: >
@@ -142680,7 +142634,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -142883,7 +142837,10 @@ SchemaVersion: 1
 ID: 771b0bbf-46af-42f9-bb19-19f20be9a905
 
 Question: |
-  The song Summertime (1991) contains the lyrics: It's time to cruise, so you go to the summertime hangout.  It looks like a car show. Everybody come lookin' real fine, fresh from the barber shop or fly from the beauty salon. Every moment frontin' and maxin', chillin' in the car they spent all day waxin'.
+  The song Summertime (1991) contains the lyrics:
+  
+  > It's time to cruise, so you go to the summertime hangout. It looks like a car show. Everybody come lookin' real fine, fresh from the barber shop or fly from the beauty salon. Every moment frontin' and maxin', chillin' in the car they spent all day waxin'.
+  
   Who performed the song?
 
 Answers:
@@ -142905,7 +142862,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -143793,7 +143750,7 @@ SchemaVersion: 1
 ID: c13808f3-4f0c-41c0-9f6b-f915e62924ef
 
 Question: |
-  What is Edwin Starrs answer to the question:  WAR, what is it good for?
+  What is Edwin Starr's answer to the question: War, what is it good for?
 
 Answers:
   1: >
@@ -143803,7 +143760,7 @@ Answers:
   3: >
     masters of War
   4: >
-    absolutely nothing.
+    absolutely nothing
 
 Correct: 4
 
@@ -143814,7 +143771,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -143850,13 +143807,12 @@ SchemaVersion: 1
 ID: 073b29c5-85ba-4f13-ae70-5e536ba59630
 
 Question: |
-  Bob Dylan was a major spokesman for the young people growing up in the 60s and 70s.
-  The following are some of Dylans most scathing lyrics.
-   I think you will find
-    When your death takes its toll
-    All the money you made
-    Will never buy back your soul.
-  Can you name the title of this song?
+  Can you name the Bob Dylan song that includes these scathing lyrics?
+  
+  > I think you will find<br />
+  > When your death takes its toll<br />
+  > All the money you made<br />
+  > Will never buy back your soul.
 
 Answers:
   1: >
@@ -143877,14 +143833,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 7e343a95-d657-4a2e-b7a8-d555e9a83466
 
 Question: |
-  The great Merle Haggard recorded this song in 1970. He sang I don't mind them switchin' sides and standing up for things they believe in.  But, best be careful because when you start to put our country down.  Where would you find yourself in regards to Merle Haggard?
+  The great Merle Haggard recorded this song in 1970. He sang I don't mind them switchin' sides and standing up for things they believe in. But, best be careful because when you start to put our country down. Where would you find yourself in regards to Merle Haggard?
 
 Answers:
   1: >
@@ -143905,7 +143861,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -143944,8 +143900,7 @@ SchemaVersion: 1
 ID: 4d7eed41-3c2b-486d-b241-ef8782893fc9
 
 Question: |
-  In 1971 Paul Revere and the Raiders sang a song that highlights the plight of the American Indians.  Some of the lyrics are the following:  Took away our native tongue and taught their English to our young.  And all the beads we made by hand are nowadays made in Japan.
-  What Native American tribe does John D. Loudermilk reference in the title of his song?
+  In 1971 Paul Revere and the Raiders sang a song that highlights the plight of the American Indians. Some of the lyrics are the following: Took away our native tongue and taught their English to our young. And all the beads we made by hand are nowadays made in Japan. What Native American tribe does John D. Loudermilk reference in the title of his song?
 
 Answers:
   1: >
@@ -143966,16 +143921,17 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: d07d9051-1a4a-41d8-a745-fd349d19283c
 
 Question: |
-  We are sick and tired of your ism and schism game
-  Die and go to heaven in Jesus name
-  are lines from the song Stir It Up  recorded by this reggae legend.  What singer was calling for the poor and impoverished people of the world to unite for their rights?
+  > We are sick and tired of your ism and schism game<br />
+  > Die and go to heaven in Jesus name
+  
+  ...are lines from the song Stir It Up recorded by this reggae legend. What singer was calling for the poor and impoverished people of the world to unite for their rights?
 
 Answers:
   1: >
@@ -143996,14 +143952,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 3acb19ba-d027-4f6e-9aa0-b03e42a6c036
 
 Question: |
-  I don't think he's been listening to this one was Bruce Springsteens reply to a reporters question on how Springsteen felt about a certain Presidential candidate using his song Born in the USA as the theme song for the Presidential candidates campaign.  What Presidential candidate used Springsteens song Born in the USA as his campaigns theme song?
+  I don't think he's been listening to this one was Bruce Springsteen's reply to a reporters question on how Springsteen felt about a certain Presidential candidate using his song Born in the USA as the theme song for the Presidential candidates campaign. What Presidential candidate used Springsteen's song Born in the USA as his campaigns theme song?
 
 Answers:
   1: >
@@ -144024,7 +143980,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -144611,7 +144567,7 @@ SchemaVersion: 1
 ID: 3e15ee8e-b4f2-46f9-a21d-1ddd5d62d7fd
 
 Question: |
-  McFadden  Whitehead wrote the popular song Ain't No Stopping Us Now.
+  McFadden & Whitehead wrote the popular song Ain't No Stopping Us Now.
 
 Answers:
   1: >
@@ -144628,7 +144584,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -144687,7 +144643,7 @@ SchemaVersion: 1
 ID: a9e5b8ff-71e1-4306-b78c-11e0b7497827
 
 Question: |
-  This groups incredible song Would? was featured in the Cameron Crowe film Singles (1992).  Other songs by this band include: Rooster and Them Bones.
+  This group's incredible song Would? was featured in the Cameron Crowe film Singles (1992). Other songs by this band include: Rooster and Them Bones.
 
 Answers:
   1: >
@@ -144708,7 +144664,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -144743,7 +144699,7 @@ SchemaVersion: 1
 ID: b7c191ee-795f-4709-b2df-88f29c7fca98
 
 Question: |
-  This band recorded what has been called the anthem for generation X.  Other songs by this Seattle band include: In Bloom and Lithium.
+  This band recorded what has been called the anthem for generation X. Other songs by this Seattle band include: In Bloom and Lithium.
 
 Answers:
   1: >
@@ -144764,7 +144720,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -144827,7 +144783,7 @@ SchemaVersion: 1
 ID: d92bb992-0977-49a3-af42-4a83054bb4e5
 
 Question: |
-  This grunge act never achieved the level of success as many of their fellow bands coming out of Washington state.  However, their single Nearly Lost You did achieve moderate chart success.
+  This grunge act never achieved the level of success as many of their fellow bands coming out of Washington state. However, their single Nearly Lost You did achieve moderate chart success.
 
 Answers:
   1: >
@@ -144848,7 +144804,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -144942,7 +144898,7 @@ SchemaVersion: 1
 ID: 79ef2503-3d0d-4fc9-8dd0-a77c3bd2e641
 
 Question: |
-  After the downfall of grunge, a more radio-friendly and tame offshoot emerged called post-grunge.  Which of the following post-grunge bands released the hit song Blurry?
+  After the downfall of grunge, a more radio-friendly and tame offshoot emerged called post-grunge. Which of the following post-grunge bands released the hit song Blurry?
 
 Answers:
   1: >
@@ -144963,7 +144919,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -145370,8 +145326,9 @@ SchemaVersion: 1
 ID: 49d08205-21ff-4700-9e7f-dd684a476b91
 
 Question: |
-  She met him at the candy store, you get the picture. Her folks were always putting him down, said he came from the wrong side of town. Betty had to tell him they were through.
-  As he kissed her and drove off into the rainy night, Betty begged him to go slow . Look Out. Look OUT!!  Oh, no. Ohhh NO!! Who did Betty sob for when she cried Now he's gone.?
+  > She met him at the candy store, you get the picture. Her folks were always putting him down, said he came from the wrong side of town. Betty had to tell him they were through. As he kissed her and drove off into the rainy night, Betty begged him to go slow. Look Out. Look OUT!! Oh, no. Ohhh NO!!
+  
+  Who did Betty sob for when she cried Now he's gone.?
 
 Answers:
   1: >
@@ -145392,7 +145349,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -145400,16 +145357,18 @@ ID: e38f90ae-e585-4d5b-ad15-8078de39fd6e
 
 Question: |
   In the movie Dirty Dancing  Johnny and Baby lip-sync the song Love Is Strange:
-  How do you call your loverboy?
-  Come ere loverboy!
-  And if he doesn't answer?
-  Ohh, loverboy!
-  And if he STILL doent answer?
-  I simply say,
-  Baby
-  Oohh, baby
-  My sweet baby
-  Your the one!
+  
+  > How do you call your loverboy?<br />
+  > Come ere loverboy!<br />
+  > And if he doesn't answer?<br />
+  > Ohh, loverboy!<br />
+  > And if he STILL doesn't answer?<br />
+  > I simply say,<br />
+  > Baby<br />
+  > Oohh, baby<br />
+  > My sweet baby<br />
+  > You're the one!
+  
   Who recorded the song used in the movie Dirty Dancing ?
 
 Answers:
@@ -145431,7 +145390,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -145499,7 +145458,7 @@ SchemaVersion: 1
 ID: ae88e8ee-4f99-4a83-824f-0dbdcde974fe
 
 Question: |
-  Who, according to Kitty,  looks cute in his mohair suit and keeps his pockets full of spending loot?
+  Who, according to Kitty, looks cute in his mohair suit and keeps his pockets full of spending loot?
 
 Answers:
   1: >
@@ -145520,7 +145479,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -146255,7 +146214,7 @@ SchemaVersion: 1
 ID: 4370c9d9-ebd0-4b3a-8110-d187596b4ad3
 
 Question: |
-  In what year did Ice-Ts Cop Killer  debut?
+  In what year did Ice-T's Cop Killer debut?
 
 Answers:
   1: >
@@ -146276,7 +146235,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -146367,7 +146326,7 @@ SchemaVersion: 1
 ID: 6f2b1d53-e71e-4cb4-8952-e388c0eb6c78
 
 Question: |
-  This is an easy one from Jimi Hendrix's Purple Haze.  The often misheard lyric is 'scuse me , while I kiss this guy! What is the correct lyric?
+  This is an easy one from Jimi Hendrix's Purple Haze. The often misheard lyric is 'scuse me , while I kiss this guy! What is the correct lyric?
 
 Answers:
   1: >
@@ -146388,14 +146347,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 912c65b4-d8cc-432a-8501-cc32ce9df7bb
 
 Question: |
-  From Totos Africa:  I miss the waves down in Africa!   Give the correct lyric.
+  Frequently misheard from Toto's Africa: I miss the waves down in Africa! Give the correct lyric.
 
 Answers:
   1: >
@@ -146416,14 +146375,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: d232d894-3a26-4948-9b76-6cb951316e3b
 
 Question: |
-  From Wang Chungs Dancehall Days:  We were cool on Christ.  Select the correct lyric.
+  Frequently misheard from Wang Chung's Dancehall Days: We were cool on Christ. Select the correct lyric.
 
 Answers:
   1: >
@@ -146444,14 +146403,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 3c7d9b78-011b-437a-83ab-5331e2abdad6
 
 Question: |
-  This one is from Nightrangers Sister Christian.  Here is the misheard lyric:  At the motor inn, what's your price for fright?  Now, select the correct lyric.
+  A frequently misheard lyric from from Nightranger's Sister Christian: At the motor inn, what's your price for fright? Now, select the correct lyric.
 
 Answers:
   1: >
@@ -146472,14 +146431,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: f743fc0e-eda3-45d0-abb7-01b463d04850
 
 Question: |
-  This one is a classic.  From The Eagles seminal hit Hotel California, give the correct lyric.   This is the misheard lyric:  Renting a room at the Hotel California.  Choose the correct lyric.
+  From The Eagles seminal hit Hotel California, give the correct lyric. This is the misheard lyric: Renting a room at the Hotel California.
 
 Answers:
   1: >
@@ -146500,14 +146459,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 57b3f9cc-6105-422f-93e6-b3b5a135adcd
 
 Question: |
-  Here's a well known misheard lyric from a mostly 70's group, Steely Dan:  Are you reelin' in the eaves, throwin' away some fun?  Choose the correct lyric..
+  Here's a well known misheard lyric from a mostly 70's group, Steely Dan: Are you reelin' in the eaves, throwin' away some fun? Choose the correct lyric..
 
 Answers:
   1: >
@@ -146528,14 +146487,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 972c2723-ea04-404e-b72a-37e7ec48db5b
 
 Question: |
-  Lets go way back to 1981.  Kim Carnes is spinning a yarn, something about Bette Davis Eyes. One of the lyrics sounds like:  What it takes to make a crow blush, but certainly that can't be right!  What is the correct lyric from this song?
+  Let's go way back to 1981. Kim Carnes is spinning a yarn, something about Bette Davis's Eyes. One of the lyrics sounds like: What it takes to make a crow blush, but certainly that can't be right! What is the correct lyric from this song?
 
 Answers:
   1: >
@@ -146556,14 +146515,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 87d0be70-e03b-4cd7-9d35-12ec0828a781
 
 Question: |
-  These lyrics are excerpted from Frankie Smiths one-hit single Double Dutch Bus. People often mishear this lyric as:  Get on the bus, pay your fare. Tell the driver that your dogs going to a Double Dutch Affair.  Which of the following is the proper lyric?
+  These lyrics are excerpted from Frankie Smith's one-hit single Double Dutch Bus. People often mishear this lyric as: Get on the bus, pay your fare. Tell the driver that your dogs going to a Double Dutch Affair. Which of the following is the proper lyric?
 
 Answers:
   1: >
@@ -146584,14 +146543,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 6c34ab50-9d66-431c-a29b-8b23b2dad006
 
 Question: |
-  This one is from the album Frampton Comes Alive, by Peter Frampton:  Do you feel like a dude?  Whether you do or not,  please give the correct lyric.
+  This one is from the album Frampton Comes Alive, by Peter Frampton: Do you feel like a dude? Whether you do or not, please give the correct lyric.
 
 Answers:
   1: >
@@ -146612,20 +146571,20 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 6cd1ac6f-1419-4e3b-ac16-1bf910015286
 
 Question: |
-  This mondegreen comes all the way live out of the mists of 1983.  The group is Men at Work. The song is Overkill.  Heres the misheard lyric:  Day after day, I drink a beer. Night after night, my heartbeat shows the beer. Toast to beer and fade away.  Quite a mouthful, but so is the correct lyric, listed below. Which one is it?
+  This mondegreen comes all the way live out of the mists of 1983. The group is Men at Work. The song is Overkill. Here's the misheard lyric: Day after day, I drink a beer. Night after night, my heartbeat shows the beer. Toast to beer and fade away. Quite a mouthful, but so is the correct lyric, listed below. Which one is it?
 
 Answers:
   1: >
     Day after day, it reappears. Night after night, I'm feeling oh, so clean. Oh so clean and fade away.
   2: >
-    Day after day, it reappears. Night after night, my heartbeat shows the fear.  Ghosts appear and fade away.
+    Day after day, it reappears. Night after night, my heartbeat shows the fear. Ghosts appear and fade away.
   3: >
     Day after day, it reappears. Night after night, I'm feeling Josephine, Jose, those feelings fade away.
   4: >
@@ -146640,7 +146599,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -146759,7 +146718,7 @@ SchemaVersion: 1
 ID: f27b94c6-ac80-4e16-acbd-18c84415764e
 
 Question: |
-  He was  the bands bass guitar player for 14 years. He joined Metallica on 28 October 1986 and left it on 17 January 2001 due to personal reasons.
+  He was the band's bass guitar player for 14 years. He joined Metallica on 28 October 1986 and left it on 17 January 2001 due to personal reasons.
 
 Answers:
   1: >
@@ -146780,7 +146739,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -146863,7 +146822,7 @@ SchemaVersion: 1
 ID: 11537fbc-0036-4fcc-886e-ca607840adc0
 
 Question: |
-  This metal band played a cover of  One on the MTV Icon: Metallica concert. One is probably Metallicas most popular song.
+  This metal band played a cover of One on the MTV Icon: Metallica concert. One is probably Metallica's most popular song.
 
 Answers:
   1: >
@@ -146884,7 +146843,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -146919,7 +146878,7 @@ SchemaVersion: 1
 ID: ebad607f-e0db-47cb-b349-3beaf7613dd7
 
 Question: |
-  Which song by the Beatles, released in 1969, was covered by Aerosmith in 1978  and by Michael Jackson in 1988?
+  Which song by the Beatles, released in 1969, was covered by Aerosmith in 1978 and by Michael Jackson in 1988?
 
 Answers:
   1: >
@@ -146940,14 +146899,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 14b30b6f-147f-43a5-82a4-13ef8a5716f0
 
 Question: |
-  Which classic hit single by The  Animals  was actually a cover version of  a song, recorded by Clarence Ashley and Gwen Foster in 1934?
+  Which classic hit single by The Animals was actually a cover version of a song, recorded by Clarence Ashley and Gwen Foster in 1934?
 
 Answers:
   1: >
@@ -146968,18 +146927,18 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 7e869c26-0063-48c9-9e1f-e381a3b7c96e
 
 Question: |
-  Geri Halliwells cover version of  the Weather Girls single Its Raining Men appeared on the soundtrack of which 2001 movie?
+  Geri Halliwell's cover version of the Weather Girls single Its Raining Men appeared on the soundtrack of which 2001 movie?
 
 Answers:
   1: >
-    Bridget Joness Diary
+    Bridget Jones's Diary
   2: >
     Polar Express
   3: >
@@ -146996,7 +146955,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -147059,7 +147018,7 @@ SchemaVersion: 1
 ID: 1c3e1917-1ac9-490e-a20b-ce38696c4043
 
 Question: |
-  Which band covered The Rolling Stones hit  Sympathy for the Devil for the soundtrack of the 1994 movie Interview with a Vampire?
+  Which band covered The Rolling Stones hit Sympathy for the Devil for the soundtrack of the 1994 movie Interview with a Vampire?
 
 Answers:
   1: >
@@ -147080,7 +147039,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -147227,7 +147186,9 @@ SchemaVersion: 1
 ID: c42e0de6-8fd0-43f6-8585-4f018f700bb7
 
 Question: |
-  Complete the lyrics to this 1976 hit by Wild Cherry: And just when it hit me somebody turned around and shouted - Play that funky music white boy. Play that funky music right. Play that funky music white boy. Lay down  _______ and play that funky music till you die.
+  Complete the lyrics to this 1976 hit by Wild Cherry:
+  
+  > And just when it hit me somebody turned around and shouted - Play that funky music white boy. Play that funky music right. Play that funky music white boy. Lay down _ _ _ _ _ and play that funky music till you die.
 
 Answers:
   1: >
@@ -147248,7 +147209,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -147395,7 +147356,7 @@ SchemaVersion: 1
 ID: 70467b4c-6459-491f-bc9f-483cbe3c30de
 
 Question: |
-  This group first hit the charts in 1961.  Fifteen years later they scored a #2 Billboard hit with the song featured in the sound clip.
+  This group first hit the charts in 1961. Fifteen years later they scored a #2 Billboard hit with the song featured in the sound clip.
 
 Answers:
   1: >
@@ -147416,7 +147377,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -147535,7 +147496,7 @@ SchemaVersion: 1
 ID: 31b158cd-df50-4134-ae43-b038bdfe7add
 
 Question: |
-  I say Sunday in the South  you say ________.
+  I say Sunday in the South you say _ _ _ _ _ .
 
 Answers:
   1: >
@@ -147556,7 +147517,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -147703,7 +147664,7 @@ SchemaVersion: 1
 ID: e1c30f1a-5268-4d72-9422-321f8f2d2b1f
 
 Question: |
-  Now that he has turned twenty one Smokeys mother is full of advice: The women come and the women gonna go.  Don't be sold on the very first one. Pretty girls come a dime to the dozen.  What did his mom advice him to do before saying, I do?
+  Now that he has turned twenty one Smokey's mother is full of advice: The women come and the women gonna go. Don't be sold on the very first one. Pretty girls come a dime to the dozen. What did his mom advice him to do before saying, I do?
 
 Answers:
   1: >
@@ -147724,14 +147685,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 93815caf-f42c-4613-9079-ab486f95ad76
 
 Question: |
-  Steve Goodman wrote the perfect country and western song for David Allen Coe. Coe said that a perfect country and western song had to have something about: Mama, trains, trucks, prison and getting drunk.  What was Mamas fate in the perfect country and western song?
+  Steve Goodman wrote the perfect country and western song for David Allen Coe. Coe said that a perfect country and western song had to have something about: Mama, trains, trucks, prison and getting drunk. What was Mama's fate in the perfect country and western song?
 
 Answers:
   1: >
@@ -147752,7 +147713,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -147871,7 +147832,7 @@ SchemaVersion: 1
 ID: b128657f-45a0-442b-a9b9-9f868b140481
 
 Question: |
-  Levon was a song named after Levon Helm, the drummer from The Band.  Who recorded this song in 1971?
+  Levon was a song named after Levon Helm, the drummer from The Band. Who recorded this song in 1971?
 
 Answers:
   1: >
@@ -147892,7 +147853,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -148171,7 +148132,7 @@ SchemaVersion: 1
 ID: 1300cf0f-4bd7-4f5c-a5af-d0451f68a0a3
 
 Question: |
-  Which of these ladies released  the song The Night the Lights Went out in Georgia in 1973?
+  Which of these ladies released the song The Night the Lights Went out in Georgia in 1973?
 
 Answers:
   1: >
@@ -148192,7 +148153,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -148307,7 +148268,7 @@ SchemaVersion: 1
 ID: 96f7b420-b44e-4ec5-bf54-b45aca904682
 
 Question: |
-  This group was big rock singers with golden fingers who sang about truth and beauty for ten thousand dollars a show. But there was one  thrill we have never known.  What group couldn't get their picture on the cover of the Rolling Stone?
+  This group was big rock singers with golden fingers who sang about truth and beauty for ten thousand dollars a show. But there was one thrill we have never known. What group couldn't get their picture on the cover of the Rolling Stone?
 
 Answers:
   1: >
@@ -148328,7 +148289,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -148368,7 +148329,7 @@ SchemaVersion: 1
 ID: fbd079e3-0233-4e59-a5ef-4b69d5ed1161
 
 Question: |
-  James Taylors song  Fire and Rain  tells of the death of a close friend, his struggles with drugs and his depression at the disbandment of a musical group in which he was part.  What was the name of  the musical group mentioned in this song?
+  James Taylor's song Fire and Rain tells of the death of a close friend, his struggles with drugs and his depression at the disbandment of a musical group in which he was part. What was the name of the musical group mentioned in this song?
 
 Answers:
   1: >
@@ -148389,7 +148350,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -148424,7 +148385,7 @@ SchemaVersion: 1
 ID: 63028455-6783-42c4-9015-feeaee486bc8
 
 Question: |
-  On New Year Day, 1953, after announcing the death of this singer, a single spotlight lit the empty stage and behind closed curtains this singers back-up band, the Drifting Cowboys sang his song  I saw the Light . What legend died the night before in the backseat of a Cadillac on his way to perform in Canton, Ohio?
+  On New Year Day, 1953, after announcing the death of this singer, a single spotlight lit the empty stage and behind closed curtains this singers back-up band, the Drifting Cowboys sang his song I saw the Light . What legend died the night before in the backseat of a Cadillac on his way to perform in Canton, Ohio?
 
 Answers:
   1: >
@@ -148445,14 +148406,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: ad8e9047-df66-4a1c-a352-98525aad363c
 
 Question: |
-  Booze and ladies keep me right as long as we can make it to the show tonight , bragged this band.  What band was an  American Band  coming to your town, we will help you party down ?
+  Booze and ladies keep me right as long as we can make it to the show tonight , bragged this band. What band was an American Band coming to your town, we will help you party down?
 
 Answers:
   1: >
@@ -148473,17 +148434,20 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: f244335f-0ca8-44d7-9207-c7fafd6ab30e
 
 Question: |
-  A member of a band hears the phone ringing and knows it's his girlfriend calling because she is lonely. But unfortunately for the girlfriend,  I hope you'll be alright
-                                                                                 Cause me and the boys
-                                                                                  Will be playing
-                                                                                  All night.
+  A member of a band hears the phone ringing and knows it's his girlfriend calling because she is lonely. But unfortunately for the girlfriend:
+  
+  > I hope you'll be alright<br />
+  > Cause me and the boys<br />
+  > Will be playing<br />
+  > All night.
+  
   What is the name of the girlfriend?
 
 Answers:
@@ -148505,7 +148469,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -148545,7 +148509,7 @@ SchemaVersion: 1
 ID: c17af996-a30c-4842-9ebe-51a0da436f19
 
 Question: |
-  Kid Rock and Sheryl Crow sing a duet about a musician and his girlfriend.  His version:  Different girl every night at the hotel.  Ain't seen the sunshine in three damn days.  Her version:  I put your picture away.  I wonder where you've been.  I can't look at you while I'm lying next to him.  What is the name of the song?
+  Kid Rock and Sheryl Crow sing a duet about a musician and his girlfriend. His version: Different girl every night at the hotel. Ain't seen the sunshine in three damn days. Her version: I put your picture away. I wonder where you've been. I can't look at you while I'm lying next to him. What is the name of the song?
 
 Answers:
   1: >
@@ -148566,7 +148530,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -148909,7 +148873,7 @@ SchemaVersion: 1
 ID: 302c09bb-db18-47f0-a782-eaf50658a496
 
 Question: |
-  The roots of  Quiet Storm radio lie in which musical genre?
+  The roots of Quiet Storm radio lie in which musical genre?
 
 Answers:
   1: >
@@ -148930,7 +148894,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -148965,7 +148929,7 @@ SchemaVersion: 1
 ID: 06de544f-7f23-4255-829f-274c00634177
 
 Question: |
-  Originally, who was the targeted demographic of  Quiet Storm radio?
+  Originally, who was the targeted demographic of Quiet Storm radio?
 
 Answers:
   1: >
@@ -148986,7 +148950,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -149125,7 +149089,7 @@ SchemaVersion: 1
 ID: 34b180a9-8d53-4e39-8f0d-25dc24552910
 
 Question: |
-  Which famous work  by Mozart was left unfinished ?
+  Which famous work by Mozart was left unfinished ?
 
 Answers:
   1: >
@@ -149146,7 +149110,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -149237,13 +149201,13 @@ SchemaVersion: 1
 ID: 033ff8d8-517b-44ec-b0f9-bc787394660f
 
 Question: |
-  Which of these composers had no influence on  Mozart?
+  Which of these composers had no influence on Mozart?
 
 Answers:
   1: >
     Hayden
   2: >
-    Beethovan
+    Beethoven
   3: >
     Johann C. Bach
   4: >
@@ -149258,7 +149222,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -150413,7 +150377,7 @@ SchemaVersion: 1
 ID: 29c62bac-a02b-4c3e-9732-8d6b902ab8b7
 
 Question: |
-  What band released the albums Master of Reality, Sabotage and Heaven  Hell?
+  What band released the albums Master of Reality, Sabotage and Heaven & Hell?
 
 Answers:
   1: >
@@ -150434,7 +150398,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -151073,7 +151037,7 @@ SchemaVersion: 1
 ID: 82a1dbee-6a5e-4157-9204-1366534b1b8f
 
 Question: |
-  His slap bass technique is heard on many of the hits of  Sly and the Family Stone.
+  His slap bass technique is heard on many of the hits of Sly and the Family Stone.
 
 Answers:
   1: >
@@ -151094,7 +151058,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -151381,7 +151345,7 @@ SchemaVersion: 1
 ID: e1666034-5ad5-4073-88fc-0b0c34d5ffaf
 
 Question: |
-  Anthony Jackson is a great sessions bassist who he has played with many of the famous musicians  and groups. What else is he known for?
+  Anthony Jackson is a great sessions bassist who he has played with many of the famous musicians and groups. What else is he known for?
 
 Answers:
   1: >
@@ -151402,7 +151366,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -151737,7 +151701,7 @@ SchemaVersion: 1
 ID: 12bbccfc-517f-4984-82a5-a80d47a3d510
 
 Question: |
-  Who replaced  Florence Ballard in The Supremes?
+  Who replaced Florence Ballard in The Supremes?
 
 Answers:
   1: >
@@ -151758,7 +151722,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -151793,7 +151757,7 @@ SchemaVersion: 1
 ID: 40416e19-2009-4b88-a8d3-c9faf867dc86
 
 Question: |
-  This great tenor player, born in 1904, was famous for his sweet yet soulful sound, most notably on his rendition of Body and  Soul.
+  This great tenor player, born in 1904, was famous for his sweet yet soulful sound, most notably on his rendition of Body and Soul.
 
 Answers:
   1: >
@@ -151814,7 +151778,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -152855,7 +152819,7 @@ SchemaVersion: 1
 ID: 22992388-f368-4c6d-829e-dab10547eb0e
 
 Question: |
-  In the 1930s this music company began buying up smaller labels such as Okeh and became the major recording company for  jazz and blues records.
+  In the 1930s this music company began buying up smaller labels such as Okeh and became the major recording company for jazz and blues records.
 
 Answers:
   1: >
@@ -152876,14 +152840,14 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
 ID: 4b70cd2a-8a4f-41e8-9582-1327b320c56e
 
 Question: |
-  King Oliver, Sidney Bechet, Bessie Smith, Jelly Roll Morton, Mamie Smiths Jazz Hounds, and Coleman  Hawkins all made their first recordings in what year?
+  King Oliver, Sidney Bechet, Bessie Smith, Jelly Roll Morton, Mamie Smiths Jazz Hounds, and Coleman Hawkins all made their first recordings in what year?
 
 Answers:
   1: >
@@ -152904,7 +152868,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
@@ -154703,7 +154667,7 @@ SchemaVersion: 1
 ID: dc5e0118-e429-47ba-9bf3-d3f0de21d84b
 
 Question: |
-  Complete the lyric from the Billy Talent song Surrender: I'd travel time  confess to her....
+  Complete the lyric from the Billy Talent song Surrender: I'd travel time confess to her....
 
 Answers:
   1: >
@@ -154724,7 +154688,7 @@ Active:
   True
 
 Notes: >
-  OpenTriviaQA Category was: music. Pending category review.
+  None
 
 SchemaVersion: 1
 ---
